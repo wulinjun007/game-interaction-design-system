@@ -1,0 +1,1032 @@
+# 游戏交互组件规范（Game Interaction Design System）v0.1.0
+
+> 来源：Figma《交互组件》组件库（73 个组件集 / 72 个文档条目）逐个还原。
+> 用途：让 AI 按本规范直接生成 MOBA 游戏 UI 的交互原型稿（React + 纯 CSS）。
+> 站点：https://wulinjun007.github.io/game-interaction-design-system/ · 完整规范：https://wulinjun007.github.io/game-interaction-design-system/llms-full.txt · 结构化清单：https://wulinjun007.github.io/game-interaction-design-system/ai/manifest.json
+
+## 全局约束（必须遵守）
+1. 设计分辨率 1280×720（窄屏）；宽屏 1560×720 仅左右各扩展 140px；所有尺寸单位 px，不使用 rem / 响应式断点。
+2. 组件从 "@/components/game-ui" 导入（源码：src/components/game-ui/），样式文件 game-ui.css；根节点 className="g-root"，整屏容器用 <Screen>。
+3. 颜色只能使用 Token（CSS 变量 --g-*）：
+   背景 #0D0E2C(bg-screen) / #14142D(panel) / #241E4B(panel-2) / #0D1027(input) / #0C0D2A(dialog)
+   主色蓝 #4A4AFF(500) / #4D67F3(450) / #4A5CFD(pay) / #3856FD(nav-glow)
+   文字 白(primary) / #A3BBFF(secondary) / #808CCD(tertiary) / #838591(muted) / #5B84FB(link)
+   金色 #CDB047(500) / #CDAD48(400) / #D1C39C(300) / #FFD553(glow)
+   语义 成功 #55E591 · 使用中 #7797D2 · 危险 #AD2E2C / #F4526C · 强调 #B3FFFA
+   禁用 #838591 / #797A89 / #918E83 / #7A7B8A
+4. 字体：中文 FZYouHei_GBK 509R(500) / 512B(700)（Web 回退 PingFang SC / Noto Sans SC），数字 Bebas。
+   字号：显示 48/44/38/36/34 · 标题 32/30/28 · 一级按钮 26/700 · 正文 24/20 · 副标题 22 · 说明 18 · 数字 24/22。
+   文字阴影 0 4px 4px rgba(0,0,0,.25) 用于一级按钮、弹窗标题、道具数量。
+5. 圆角：标签 2 · 道具 2.25 · 控件 4 · 选项 5 · 小胶囊 12/16 · 中胶囊 20 · 大胶囊 24 · 胶囊 100px / 圆 9999px。
+6. 间距：2 / 4 / 8 / 12 / 16 / 25 / 33。投影：0 4px 4px .25 · 0 3px 10px .22 · 0 8px 24px .35。
+7. 弹窗：S 786×403 / M 786×518（窄屏位置 247,101），L 1154×630（位置 63,45）；新手教学 1057×657（位置 112,32）；Toast 宽 1137 居中。
+8. 遮罩：linear-gradient(180deg,#1C1A42,#201F4A 55%,#322F61)。
+
+## 已知限制（生成时必须保留 TODO）
+- 切图纹理未还原（按钮高光、弹窗底板、导航选中光效、提示背景），当前为渐变 / 纯色近似。
+- 品质色（白 #F2F1FA / 绿 #00F71D / 蓝 #0E90ED / 紫 #8400FF / 红 #FF0000）为推断值。
+- Figma 未定义 Hover / Pressed / 弹窗出入场动效；代码里的交互反馈为默认补充。
+- 美术类组件（头像 / 头像框 / 段位框 / 召唤师技能 / 卡面 / 铭牌 / 底板 / 货币图标 / 空状态插图 / 奖励展示等）为占位。
+- 标注「待补充」的细节请按占位处理，并在 JSX 中写 {/* TODO: ... */}。
+
+## 组件状态
+- 已还原：尺寸、圆角、颜色、字重均来自 Figma 导出数据，可直接使用。
+- 部分还原：结构与尺寸已还原，部分子样式为推断，以「待补充」为准。
+- 待补充：Figma 中只有切图或未导出内部结构，仅为按真实尺寸的占位。
+
+## 组件清单（72）
+
+## 基础控件（controls）
+
+### 按钮 · <GameButton />  [部分还原]
+五级按钮：一级 54px 圆角大按钮、二级 46px 三段式立体按钮、三级 40px 胶囊按钮、四级 36px 描边按钮、五级 32px 文字按钮。颜色分蓝色 / 黄色，状态含默认、置灰、高亮、进行中、使用中。
+- 尺寸：240×54 px
+- 导入：import { GameButton } from "@/components/game-ui";
+- 用法：
+  <GameButton level={1} color="blue">确定</GameButton>
+  <GameButton level={3} color="yellow">确定</GameButton>
+  <GameButton level={2} color="blue" disabled>确定</GameButton>
+- CSS：.g-btn
+- Token：--g-btn-blue --g-gold --g-text-primary --g-radius-pill --g-font-button-1
+- 变体属性：
+  - 按钮类型：五级按钮 / 四级按钮 / 三级按钮 / 二级按钮 / 一级按钮
+  - 颜色：蓝色 / 黄色 / 特殊
+  - 按钮状态：默认状态 / 置灰状态 / 进行中 / 使用中 / 高亮状态
+- 待补充：
+  - TODO 一、二级按钮切图的高光与倒角仅用渐变近似；如需完全一致请提供切图或九宫格参数
+  - TODO 四级 / 五级按钮的底图颜色未能采样，当前为半透明蓝底推断
+  - TODO Figma 未定义 Hover / Pressed 态，代码里补了默认反馈，需要你确认是否保留
+
+### 确认取消 · <ConfirmCancel />  [部分还原]
+胶囊形图标按钮 112×36，默认态 #4D67F3，置灰态 #838591。用于弹窗底部的确认 / 取消快捷操作。
+- 尺寸：112×36 px
+- 导入：import { ConfirmCancel } from "@/components/game-ui";
+- 用法：
+  <ConfirmCancel type="confirm" />
+  <ConfirmCancel type="cancel" disabled />
+- CSS：.g-confirm
+- Token：--g-primary-450 --g-disabled-pill
+- 变体属性：
+  - 确认和取消：确认 / 取消
+  - 默认和置灰状态：默认状态 / 置灰状态
+- 待补充：
+  - TODO 「Icon 操作图标」内部图形未被导出，当前按 确认=对勾 / 取消=叉号 推断
+
+### 付费按钮 · <PayButton />  [部分还原]
+付费按钮：一级 240×54、二级 180×46，胶囊形。颜色分黄色（主推）与蓝色，内容支持「货币图标 + 价格」「图标 + 文本」「折扣价 + 划线原价」，含禁用态，共 40 个变体。
+- 尺寸：240×54 px
+- 导入：import { PayButton } from "@/components/game-ui";
+- 用法：
+  <PayButton level={1} color="yellow" currency="gem" price={999} />
+  <PayButton level={2} color="blue" icon originalPrice={233} price={5} currency="coupon" />
+- CSS：.g-pay
+- Token：--g-gold-500 --g-primary-pay --g-font-button-1 --g-font-num-24
+- 变体属性：
+  - 按钮等级和颜色：一级按钮黄色 / 二级按钮黄色 / 二级按钮蓝色 / 一级按钮蓝色
+  - 禁用和默认：禁用 / 默认
+  - 具体样式：抽1次5个宝石或者294点券，打折少233 / 抽1次5点券 / 图标+999，打折少233 / 999，打折少233 / 图标+文本
+- 待补充：
+  - TODO 左右两半切图（图层 1737 / 1738）的质感未还原
+  - TODO 「打折少233」样式的现价 / 原价排版需核对
+  - TODO 禁用态的去色与透明度需确认
+
+### 图标按钮 · <IconButton />  [部分还原]
+带文字说明的图标按钮：大 92×78（图标区 53）、中 92×73（图标区 48）、小 30×30（图标插槽 22）。文字 18px，颜色 #C8E0FE。
+- 尺寸：92×78 px
+- 导入：import { IconButton } from "@/components/game-ui";
+- 用法：
+  <IconButton size="large" icon={<Gift />} label="查看活动" />
+  <IconButton size="small" icon={<Plus />} />
+- CSS：.g-icon-btn
+- Token：--g-text-icon-label --g-font-label-18
+- 变体属性：
+  - 按钮尺寸大中小：大按钮 / 中按钮 / 小按钮
+- 待补充：
+  - TODO 图标区 53 / 48 的底框样式未导出，当前为透明底推断
+  - TODO 小按钮 30×30 的底色未导出
+
+### 横向按钮 · <HorizontalButton />  [部分还原]
+横向胶囊按钮，高 41，左右内边距 26。常规态底色 #241E4B；「有新内容」态底色 #282E5E + 蓝紫渐变描边 2px + 投影。
+- 尺寸：自适应×41 px
+- 导入：import { HorizontalButton } from "@/components/game-ui";
+- 用法：
+  <HorizontalButton>好友</HorizontalButton>
+  <HorizontalButton hasNewContent icon={<User />}>好友</HorizontalButton>
+- CSS：.g-hbtn
+- Token：--g-bg-panel-2 --g-radius-pill --g-pad-hbtn
+- 变体属性：
+  - 有新内容和常规状态：有新内容状态 / 常规状态
+- 待补充：
+  - TODO 按钮内部内容行（高 37，间距 6）的字号与图标未导出
+  - TODO 「有新内容」态的渐变描边颜色为近似值
+
+### CMP-BTN-TOP-HORIZONTAL  横向顶部按钮 · <TopHorizontalButton />  [待补充]
+CMP-BTN-TOP-HORIZONTAL 横向顶部按钮，变体：Status=Unseen、State=Default。
+- 尺寸：未导出
+- 导入：import { TopHorizontalButton } from "@/components/game-ui";
+- 用法：
+  <TopHorizontalButton label="按钮" unseen />
+- CSS：.g-top-btn
+- 变体属性：
+  - Status：Unseen
+  - State：Default
+- 待补充：
+  - TODO 该组件的内部结构未被导出：需要你补充尺寸、底色、图标，以及「Unseen 未读」的标记样式
+  - TODO 当前实现仅为占位，不可作为规范使用
+
+### 复选 · <Checkbox />  [部分还原]
+复选框 29×29，未选中 / 选中两态。选中态为蓝色渐变底 + 浅青对勾。
+- 尺寸：29×29 px
+- 导入：import { Checkbox } from "@/components/game-ui";
+- 用法：
+  <Checkbox checked onChange={fn} />
+- CSS：.g-check
+- Token：--g-primary-check --g-primary-check-2 --g-semantic-check-mark
+- 变体属性：
+  - 复选勾选和未勾选状态：未选中状态 / 选中状态
+- 待补充：
+  - TODO 未选中态的底色与描边未能采样，当前为深底 + 蓝灰描边推断
+
+### 单选 · <Radio />  [部分还原]
+单选框 34×34，未选中 / 选中两态。
+- 尺寸：34×34 px
+- 导入：import { Radio } from "@/components/game-ui";
+- 用法：
+  <Radio checked onChange={fn} />
+- CSS：.g-radio
+- Token：--g-primary-check --g-primary-check-2
+- 变体属性：
+  - 单选勾选和未勾选状态：未选中状态 / 选中状态
+- 待补充：
+  - TODO 未选中态的底色与描边未能采样；选中态的内圆样式为推断
+
+### 开关 · <Switch />  [已还原]
+开关 88×36：轨道 88×28，滑块 38×36。开启态轨道与滑块为蓝色渐变，关闭态为深底 + 灰蓝滑块。
+- 尺寸：88×36 px
+- 导入：import { Switch } from "@/components/game-ui";
+- 用法：
+  <Switch checked onChange={fn} />
+- CSS：.g-switch
+- Token：--g-primary-switch --g-primary-switch-2
+- 变体属性：
+  - 开关开启和关闭状态：开启 / 关闭
+
+### 切换按钮 / 切换标签 · <SegmentedControl />  [部分还原]
+分段切换按钮（含子组件「切换标签」）：大号标签 129×40 圆角 20、内边距 16；小号标签 88×32 圆角 12。容器底色 #14142D，选中标签 #4A4AFF。支持两个 / 三个标签。
+- 尺寸：自适应×40 px
+- 导入：import { SegmentedControl } from "@/components/game-ui";
+- 用法：
+  <SegmentedControl size="large" options={["规则", "教程"]} value="规则" onChange={fn} />
+- CSS：.g-seg
+- Token：--g-bg-panel --g-primary-500 --g-radius-pill-m
+- 变体属性：
+  - Property 1：大 / 小
+  - Property 2：三个标签 / 两个标签
+  - 大切换和小切换：大 / 小
+  - 选中和未选中：未选中 / 选中
+- 待补充：
+  - TODO 标签文字的选中 / 未选中颜色未被导出，当前为白 / 浅蓝推断
+
+### 滑动步进器 · <Stepper />  [部分还原]
+滑动步进器：减号 72×42、加号 74×42，胶囊形蓝紫渐变；中间数值区 384×71；按钮间距 25。含「无法减」「无法加」状态。
+- 尺寸：自适应×71 px
+- 导入：import { Stepper } from "@/components/game-ui";
+- 用法：
+  <Stepper value={1} min={0} max={10} onChange={fn} />
+- CSS：.g-stepper
+- Token：--g-grad-stepper --g-radius-pill --g-space-2xl
+- 变体属性：
+  - 滑动步进器：默认 / 无法向下减 / 无法向上加
+- 待补充：
+  - TODO 中间数值区的字号与颜色未被导出
+  - TODO 加 / 减按钮图标的线宽与大小未被导出
+
+## 输入与选择（input）
+
+### 输入框 · <Input />  [部分还原]
+输入框，三档尺寸：小（胶囊形）、中 632×58、大；圆角 4。底色 #0D0E20，描边 0.67px：未输入 #191C2C、已输入 #29314A。左右内边距 20。
+- 尺寸：632×58 px
+- 导入：import { Input } from "@/components/game-ui";
+- 用法：
+  <Input size="medium" placeholder="请输入" value={v} onChange={fn} />
+- CSS：.g-input
+- Token：--g-bg-input-filled --g-border-subtle --g-border-filled --g-radius-control
+- 变体属性：
+  - Size：小输入框 / 中输入框 / 大输入框
+  - 状态：未输入 / 已输入
+- 待补充：
+  - TODO 小输入框的宽度、大输入框的高度未被导出
+  - TODO 占位文本与已输入文本的颜色未被导出
+
+### 搜索输入框 · <SearchInput />  [部分还原]
+搜索输入框：小 42px（内边距 14）、大 58px（内边距 18），圆角 4，底色 #0D1027，描边 #282D59。分「搜索框」与「带按钮搜索框」两种，带按钮时右侧为同尺寸搜索按钮，间距 12。支持清空图标。
+- 尺寸：702×58 px
+- 导入：import { SearchInput } from "@/components/game-ui";
+- 用法：
+  <SearchInput size="large" withButton placeholder="输入好友昵称搜索" value={v} onChange={fn} onSearch={fn} />
+- CSS：.g-search
+- Token：--g-bg-input --g-border-default --g-radius-control
+- 变体属性：
+  - Type：带按钮搜索框 / 搜索框
+  - Size：小 / 大
+  - 状态：无清空图标 / 有清空图标
+  - Content：未输入 / 已输入
+- 待补充：
+  - TODO 搜索图标与清除图标的线宽未被导出
+  - TODO Focus 态样式未被导出
+
+### 搜索按钮 · <SearchButton />  [部分还原]
+搜索输入框的后置按钮：Small 42×42、Medium 58×58，底色 #22274F，描边 #282D59，圆角 4。
+- 尺寸：58×58 px
+- 导入：import { SearchButton } from "@/components/game-ui";
+- 用法：
+  <SearchButton size="medium" onClick={fn} />
+- CSS：.g-search-btn
+- Token：--g-bg-search-btn --g-border-default
+- 变体属性：
+  - Size：Small / Medium
+- 待补充：
+  - TODO 放大镜图标的线宽未被导出
+
+### 上拉下拉选择器 · <Select />  [部分还原]
+上拉下拉选择器：触发区底色 #241E4B、描边 2px #3647A1、圆角 20、内边距 6/10/6/14；选项面板圆角 5、内边距 2，带 0 8px 24px 投影。支持向上 / 向下展开，含已展开、禁用态。
+- 尺寸：自适应×自适应 px
+- 导入：import { Select } from "@/components/game-ui";
+- 用法：
+  <Select direction="down" options={["全部", "进行中", "已结束"]} value="全部" onChange={fn} />
+- CSS：.g-select
+- Token：--g-bg-panel-2 --g-border-select --g-radius-pill-m --g-shadow-3
+- 变体属性：
+  - 展开方向：向下展开 / 向上展开
+  - 状态：默认 / 已展开 / 禁用
+- 待补充：
+  - TODO 触发区文字与下拉箭头的样式未被导出
+  - TODO 选项行的高度、选中 / 悬停样式需要定义
+  - TODO 面板最大高度与滚动规则需要定义
+
+## 导航（navigation）
+
+### 横向导航 · <HorizontalTabs />  [部分还原]
+横向导航（页签）：高 74，文字 20px；未选中 #5B84FB，底部 2px 分隔线 #33436E；选中为白字 + 蓝色光效底图。另有大图标（96×61）与小图标（44×47）两种带图标样式。
+- 尺寸：153×74 px
+- 导入：import { HorizontalTabs } from "@/components/game-ui";
+- 用法：
+  <HorizontalTabs items={[{ key: "a", label: "主页" }, { key: "b", label: "活动" }]} value="a" onChange={fn} />
+- CSS：.g-tabs
+- Token：--g-text-link --g-border-nav --g-primary-nav-glow
+- 变体属性：
+  - 导航类型：大横向导航 / 中横向导航 / 小横向导航 / 横向导航
+  - 图标大小：纯文本 / 大图标 / 小图标
+  - 选中和未选中：选中状态 / 未选中状态 / 未选中 / 已选中
+- 待补充：
+  - TODO 选中态底图（选中光效 96×61）用渐变近似
+  - TODO 大 / 中 / 小横向导航在 Figma 中是随文字长度变化的宽度，代码改为自适应内边距
+  - TODO 带图标页签里的图标未导出，用通用图标占位
+
+### 全屏一级导航 · <PrimaryNav />  [部分还原]
+全屏一级导航项 540×96：图标 74×74 + 文字 22px；样式分纯图标、图标 + 文本、小圆点 + 文本；选中为白字 + 蓝色底图，未选中 #A3BBFF。
+- 尺寸：540×96 px
+- 导入：import { PrimaryNav } from "@/components/game-ui";
+- 用法：
+  <PrimaryNav items={[{ key: "home", label: "首页", icon: <Map /> }, { key: "me", label: "我的" }]} value="home" onChange={fn} />
+- CSS：.g-nav1
+- Token：--g-text-secondary --g-primary-nav-glow --g-font-subtitle-22
+- 变体属性：
+  - 导航类型：全屏一级导航
+  - 样式类型：小圆点+文本 / 图标+文本 / 纯图标
+  - 状态：未选中状态 / 选中状态
+- 待补充：
+  - TODO 选中底图用渐变近似
+  - TODO 「小圆点 + 文本」样式中圆点的尺寸与颜色未被导出
+  - TODO 导航图标为美术切图，用通用图标占位
+
+### 全屏二级导航 · <SecondaryNav />  [部分还原]
+全屏二级导航（侧栏）：高 80，文字 22px，选中为白字 + 蓝色底图（544×96）。母页签可带向上收起 / 向下展开箭头。
+- 尺寸：497×80 px
+- 导入：import { SecondaryNav } from "@/components/game-ui";
+- 用法：
+  <SecondaryNav items={[{ key: "all", label: "全部", parent: true }, { key: "sub", label: "子页签" }]} value="all" onChange={fn} />
+- CSS：.g-nav2
+- Token：--g-text-primary --g-primary-nav-glow --g-font-subtitle-22
+- 变体属性：
+  - 导航类型：全屏二级导航
+  - 子页签和母页签：子页签纯文本 / 母页签纯文本 / 母页签有向上收起箭头 / 母页签有向下展开箭头
+  - 状态：选中状态 / 未选中状态
+- 待补充：
+  - TODO 选中底图用渐变近似
+
+### 特殊全屏导航 · <SpecialNav />  [部分还原]
+特殊全屏导航 172×92：背景切图 149×90，右侧 3px 指示条（选中 #B3FFFA），内含 29×29 分路图标。
+- 尺寸：172×92 px
+- 导入：import { SpecialNav } from "@/components/game-ui";
+- 用法：
+  <SpecialNav icon={<Swords />} selected />
+- CSS：.g-special-nav
+- Token：--g-semantic-accent
+- 变体属性：
+  - 导航类型：特殊全屏导航
+  - 图标：纯图标
+  - 选中和未选中：未选中状态 / 已选中状态
+- 待补充：
+  - TODO 背景切图 149×90 未还原，当前为近似
+  - TODO 分路图标未导出，用通用图标占位
+
+### 小导航 · <MiniNav />  [待补充]
+小导航 40×40 图标按钮，类型：好友 / 榜单，含已选中 / 未选中。
+- 尺寸：40×40 px
+- 导入：import { MiniNav } from "@/components/game-ui";
+- 用法：
+  <MiniNav type="friend" selected />
+- CSS：.g-mini-nav
+- 变体属性：
+  - 图标类型：好友 / 榜单
+  - 是否选中：已选中 / 未选中
+- 待补充：
+  - TODO 好友 / 榜单图标的选中与未选中切图未导出，当前用通用图标占位
+
+### 顶部分类 · <TopCategory />  [待补充]
+顶部分类 40×40 图标，类型：好友 / 公会，含已选中 / 未选中。
+- 尺寸：40×40 px
+- 导入：import { TopCategory } from "@/components/game-ui";
+- 用法：
+  <TopCategory type="guild" />
+- CSS：.g-top-category
+- 变体属性：
+  - 图标类型：好友 / 公会
+  - 是否选中：已选中 / 未选中
+- 待补充：
+  - TODO 好友 / 公会图标未导出，当前用通用图标占位
+
+### 分路 · <Lane />  [待补充]
+分路 29×29，类型：全部分路 / 下游，含未选中 / 已选中。
+- 尺寸：29×29 px
+- 导入：import { Lane } from "@/components/game-ui";
+- 用法：
+  <Lane type="all" selected />
+- CSS：.g-lane
+- 变体属性：
+  - 分路类型：全部分路 / 下游
+  - 是否选中：未选中 / 已选中
+- 待补充：
+  - TODO 分路图标（全部分路 / 下游）未导出，当前用通用图标占位
+
+### 图标 · <NavIcon />  [待补充]
+导航图标 74×74，图标 1 / 图标 2，含选中 / 未选中。
+- 尺寸：74×74 px
+- 导入：import { NavIcon } from "@/components/game-ui";
+- 用法：
+  <NavIcon selected />
+- CSS：.g-nav-icon
+- 变体属性：
+  - 图标：图标2 / 图标1
+  - 是否选中：选中 / 未选中
+- 待补充：
+  - TODO 图标切图未导出，当前为占位圆形
+
+### 底部导航按钮 · <BottomNavButton />  [部分还原]
+底部导航按钮 92×72：圆形图标容器 46×46（选中态底色 #4A4AFF、描边 #91BFFF、外发光）+ 36×36 图标插槽 + 12px 文字 #EEEEEE。状态：默认 / 选中 / 禁用。
+- 尺寸：92×72 px
+- 导入：import { BottomNavButton } from "@/components/game-ui";
+- 用法：
+  <BottomNavButton icon={<Swords />} label="Peak" state="selected" />
+- CSS：.g-bottom-nav
+- Token：--g-primary-500 --g-semantic-ring --g-glow-ring
+- 变体属性：
+  - 底部导航：默认 / 选中 / 禁用
+- 待补充：
+  - TODO 图标插槽 36×36 的内容未导出
+  - TODO 默认态与禁用态的圆形容器样式未导出，当前为推断
+
+### 返回+标题 · <BackTitle />  [部分还原]
+页头「返回 + 标题」：返回图标 59×59，与标题区间距 33；分「返回带按钮」「返回不带按钮」两种。
+- 尺寸：自适应×59 px
+- 导入：import { BackTitle } from "@/components/game-ui";
+- 用法：
+  <BackTitle title="活动中心" withButton />
+- CSS：.g-back-title
+- Token：--g-space-3xl
+- 变体属性：
+  - 返回的不同样式：返回带按钮 / 返回不带按钮
+- 待补充：
+  - TODO 返回图标 59×59 为切图，当前用箭头近似
+  - TODO 标题与右侧按钮区的字号、内容未被导出
+
+### 展开收起 · <CollapseArrow />  [部分还原]
+展开收起箭头 28×25：向上收起 / 向下展开，发光 / 不发光。
+- 尺寸：28×25 px
+- 导入：import { CollapseArrow } from "@/components/game-ui";
+- 用法：
+  <CollapseArrow direction="up" glow />
+- CSS：.g-collapse
+- Token：--g-primary-check --g-primary-check-2
+- 变体属性：
+  - 展开收起箭头：向上收起 / 向下展开
+  - 发光和不发光：发光 / 不发光
+- 待补充：
+  - TODO 发光效果用投影近似
+
+### 箭头 · <Arrow />  [部分还原]
+金色箭头：侧屏浮窗展开箭头 23×43、新手教学弹窗左右切换箭头 30×63。
+- 尺寸：30×63 px
+- 导入：import { Arrow } from "@/components/game-ui";
+- 用法：
+  <Arrow type="tutorial" direction="left" />
+- CSS：.g-arrow
+- Token：--g-gold-arrow --g-gold-arrow-2
+- 变体属性：
+  - 箭头图标大小：侧屏浮窗展开箭头 / 新手教学弹窗左右切换箭头
+- 待补充：
+  - TODO 箭头为切图，当前用描边箭头近似
+
+### 页面指示器 · <PageIndicator />  [待补充]
+页面指示器 16×16，分选中和未选中。
+- 尺寸：16×16 px
+- 导入：import { PageIndicator } from "@/components/game-ui";
+- 用法：
+  <PageIndicator count={4} current={1} />
+- CSS：.g-page-indicator
+- 变体属性：
+  - 名称：页面指示器
+  - 选中和未选中：未选中 / 选中
+- 待补充：
+  - TODO 圆点选中 / 未选中的颜色与尺寸未被导出，当前为推断
+
+## 数据展示 Data（display）
+
+### 货币 · <CurrencyBar />  [部分还原]
+货币栏：[货币图标 22×22 + 数值]，内边距 4×8、间距 8，可带「+」按钮与黄点。货币类型：点券 / 金币 / 宝石。
+- 尺寸：自适应×30 px
+- 导入：import { CurrencyBar } from "@/components/game-ui";
+- 用法：
+  <CurrencyBar type="gold" value={9999} withPlus />
+- CSS：.g-currency-bar
+- Token：--g-text-primary
+- 变体属性：
+  - 货币图标：点券 / 金币 / 宝石
+  - 有加号和无加号：有加号
+  - 是否有黄点：默认
+- 待补充：
+  - TODO 「+」按钮的样式未被导出
+  - TODO 货币图标为美术切图，当前用简笔图形近似
+
+### 货币 · <CurrencyIcon />  [待补充]
+货币图标：宝石 / 金币 / token1 / 奥义 / 点券。
+- 尺寸：22×22 px
+- 导入：import { CurrencyIcon } from "@/components/game-ui";
+- 用法：
+  <CurrencyIcon type="gem" size={22} />
+- CSS：.g-currency-icon
+- 变体属性：
+  - 货币图标类型：宝石 / 金币 / token1 / 奥义 / 点券
+- 待补充：
+  - TODO 五枚货币图标均为美术切图，需要你提供 SVG / PNG；当前为简笔占位图形
+
+### 价格 · <Price />  [待补充]
+价格 130×26，含「价格有折扣」变体（现价 + 划线原价）。
+- 尺寸：130×26 px
+- 导入：import { Price } from "@/components/game-ui";
+- 用法：
+  <Price value={294} original={527} currency="coupon" />
+- CSS：.g-price
+- 变体属性：
+  - Property 1：价格有折扣
+- 待补充：
+  - TODO 现价与原价的字号、颜色、排布未被导出，当前为推断
+
+### 商城标签 · <MallTag />  [待补充]
+商城标签：新 / 倒计时 / 热卖 / 折扣 + 倒计时。
+- 尺寸：自适应×自适应 px
+- 导入：import { MallTag } from "@/components/game-ui";
+- 用法：
+  <MallTag type="new" />
+  <MallTag type="discount" text="-50%" />
+- CSS：.g-mall-tag
+- 变体属性：
+  - Property 1：新+倒计时 / 热卖+倒计时 / 折扣+倒计时
+- 待补充：
+  - TODO 四种标签的切图、文字与尺寸未被导出，需要你补充；当前仅为占位样式
+
+### 角标 · <CornerTag />  [部分还原]
+角标 75×47：热卖标签 59×28（红底）+ 倒计时标签 74×21。
+- 尺寸：75×47 px
+- 导入：import { CornerTag } from "@/components/game-ui";
+- 用法：
+  <CornerTag label="热卖" countdown="02:30:00" />
+- CSS：.g-corner-tag
+- Token：--g-semantic-danger
+- 变体属性：
+  - 角标类型：热卖+倒计时
+- 待补充：
+  - TODO 热卖标签为红底切图，已用形状近似
+  - TODO 倒计时标签的底色与字号未被导出
+
+### 倒计时标签 · <CountdownTag />  [待补充]
+倒计时标签 74×21，按天数显示。
+- 尺寸：74×21 px
+- 导入：import { CountdownTag } from "@/components/game-ui";
+- 用法：
+  <CountdownTag days={3} />
+- CSS：.g-countdown-tag
+- 变体属性：
+  - Property 1：天数
+- 待补充：
+  - TODO 底色、字号与文案格式（如「剩余3天」）未被导出
+
+### 红点 · <YellowDot />  [部分还原]
+提示黄点（红点）：系统小黄点 36×36、活动侧小黄点 34×34、宝箱、灯泡 40×44、NEW 44×20、数字 48×48（文字 12px #201605）。
+- 尺寸：48×48 px
+- 导入：import { YellowDot } from "@/components/game-ui";
+- 用法：
+  <YellowDot type="number" count={2} />
+- CSS：.g-dot
+- Token：--g-gold-point
+- 变体属性：
+  - 提示黄点的不同类型：提示黄点
+  - Property 2：系统小黄点 / 活动侧小黄点 / 系统宝箱黄点 / 活动侧宝箱黄点 / 系统侧灯泡黄点 / 系统侧NEW黄点 / 系统侧数字黄点
+- 待补充：
+  - TODO 宝箱 / 灯泡 / NEW / 活动侧黄点的图形未导出，用图标近似
+  - TODO 数字黄点的底图为切图，当前为金色圆形推断
+
+### 道具图标 / 道具图标 · <ItemIcon />  [部分还原]
+道具图标：大 110×110（品质条 110×26 + 数量 Bebas 24）；小 81×81（品质条 + 名称 13px #A3BBFF + 数量）。含「造型」与「不可领取」变体。
+- 尺寸：110×110 px
+- 导入：import { ItemIcon } from "@/components/game-ui";
+- 用法：
+  <ItemIcon size="large" quality="purple" count={999} />
+  <ItemIcon size="small" name="道具名称" count={999} locked />
+- CSS：.g-item-icon
+- Token：--g-text-secondary --g-font-num-24 --g-quality-purple
+- 变体属性：
+  - 底部文本：无文本 / 有文本
+  - 道具状态：不可领取
+  - 道具图标：造型
+- 待补充：
+  - TODO 道具图为美术资源，用占位块表示
+  - TODO 「不可领取」状态的具体表现（置灰？锁标？）未被导出
+
+### 品质色 · <QualityBar />  [部分还原]
+品质色条 110×26，位于道具图标底部。目前仅有「紫色」变体。
+- 尺寸：110×26 px
+- 导入：import { QualityBar } from "@/components/game-ui";
+- 用法：
+  <QualityBar quality="purple" />
+- CSS：.g-quality-bar
+- Token：--g-quality-purple
+- 变体属性：
+  - 品质色：紫色
+- 待补充：
+  - TODO 其余品质（白 / 绿 / 蓝 / 橙 / 红）的颜色需你补充；现有 quality 色值为推断
+
+### 造型卡面 · <Card />  [待补充]
+造型卡面 170×260。
+- 尺寸：170×260 px
+- 导入：import { Card } from "@/components/game-ui";
+- 用法：
+  <Card />
+- CSS：.g-card
+- 变体属性：
+  - 不同造型卡面：1
+- 待补充：
+  - TODO 造型卡面为美术切图，需要提供素材
+
+### 皮肤铭牌 · <SkinNameplate />  [待补充]
+皮肤铭牌：神话 142×79、稀世 77×43。
+- 尺寸：142×79 px
+- 导入：import { SkinNameplate } from "@/components/game-ui";
+- 用法：
+  <SkinNameplate type="myth" />
+- CSS：.g-nameplate
+- 变体属性：
+  - 皮肤类型：神话 / 稀世
+- 待补充：
+  - TODO 铭牌为美术切图，需要提供素材
+
+### 下载进度 · <DownloadProgress />  [部分还原]
+资源下载进度 185×121：未下载（图标 82×82 + 资源大小数值）、下载中（进度环 83×83 + 描述 185×21）。
+- 尺寸：185×121 px
+- 导入：import { DownloadProgress } from "@/components/game-ui";
+- 用法：
+  <DownloadProgress state="downloading" percent={62} text="12.5MB" />
+- CSS：.g-download
+- Token：--g-primary-check
+- 变体属性：
+  - 状态：未下载 / 下载中
+- 待补充：
+  - TODO 进度环 83×83 的底色与中心文字未被导出
+  - TODO 下载图标的蓝色箭头为切图，已用矢量近似
+
+### 描述 · <Caption />  [部分还原]
+描述文本 185×21，语言：英文。
+- 尺寸：185×21 px
+- 导入：import { Caption } from "@/components/game-ui";
+- 用法：
+  <Caption>Resource pack</Caption>
+- CSS：.g-caption
+- Token：--g-text-tertiary
+- 变体属性：
+  - 语言：英文
+- 待补充：
+  - TODO 字号与颜色未被导出，当前为 14px #808CCD 推断
+
+### ITEM-FRAME-001 · <ItemFrame />  [部分还原]
+ITEM-FRAME-001 道具格 36×36，圆角 2.25，底色 #0B0D2C，细描边。属性：Size=48、Quality、Content=Head/Icon。
+- 尺寸：36×36 px
+- 导入：import { ItemFrame } from "@/components/game-ui";
+- 用法：
+  <ItemFrame quality="purple" />
+- CSS：.g-item-frame
+- Token：--g-bg-panel --g-radius-item
+- 变体属性：
+  - Size：48
+  - Quality：Default
+  - Content：Head / Icon
+- 待补充：
+  - TODO Quality（品质）各档对应的描边色未被导出
+  - TODO Content=Head / Icon 的内容样式未被导出
+
+## 玩家与身份（identity）
+
+### 组件/控件/头像状态 · <AvatarStatus />  [待补充]
+头像状态 75×75：在线 / 变灰。
+- 尺寸：75×75 px
+- 导入：import { AvatarStatus } from "@/components/game-ui";
+- 用法：
+  <AvatarStatus online />
+- CSS：.g-avatar-status
+- 变体属性：
+  - 状态：变灰 / 在线
+- 待补充：
+  - TODO 在线状态标的样式未被导出；头像为美术资源
+
+### 元素/图标/头像框 / 头像框 · <AvatarFrame />  [待补充]
+头像框：96×96（灰色）、83×83、97×97 三种。
+- 尺寸：96×96 px
+- 导入：import { AvatarFrame } from "@/components/game-ui";
+- 用法：
+  <AvatarFrame variant="gray" />
+- CSS：.g-avatar-frame
+- 变体属性：
+  - Property 1：灰色 / Frame 629 / Frame 547 / Frame 557
+- 待补充：
+  - TODO 头像框为美术切图，需要提供素材
+
+### 元素/图标/头像 · <Avatar />  [待补充]
+头像占位组件。
+- 尺寸：96×96 px
+- 导入：import { Avatar } from "@/components/game-ui";
+- 用法：
+  <Avatar />
+- CSS：.g-avatar
+- 变体属性：
+  - Property 1：valorpass419
+- 待补充：
+  - TODO 头像图为美术资源，需要提供素材
+
+### 元素/图标/段位框 · <RankFrame />  [待补充]
+段位框，9 个尺寸约 305×462 至 357×485。
+- 尺寸：357×483 px
+- 导入：import { RankFrame } from "@/components/game-ui";
+- 用法：
+  <RankFrame />
+- CSS：.g-rank-frame
+- 变体属性：
+  - Property 1：Frame 697 / Frame 698 / Frame 699 / Frame 700 / Frame 701 / Frame 702 / Frame 703 / Frame 704 / Frame 705
+- 待补充：
+  - TODO 段位框为美术切图，需要提供素材
+
+### 元素/图标/召唤师技能 · <SummonSkill />  [待补充]
+召唤师技能图标，10 个。
+- 尺寸：80×80 px
+- 导入：import { SummonSkill } from "@/components/game-ui";
+- 用法：
+  <SummonSkill />
+- CSS：.g-summon-skill
+- 变体属性：
+  - Property 1：Default
+- 待补充：
+  - TODO 召唤师技能图标为美术切图，需要提供素材
+
+### 组队房间头像 · <TeamAvatar />  [待补充]
+组队房间头像：位置为空 / 房主 110×151 / 队员 160×177。
+- 尺寸：160×177 px
+- 导入：import { TeamAvatar } from "@/components/game-ui";
+- 用法：
+  <TeamAvatar role="member" />
+- CSS：.g-team-avatar
+- 变体属性：
+  - 玩家身份和空置情况：位置为空 / 房主 / 队员
+- 待补充：
+  - TODO 内部结构未被导出，需要补充头像、等级、身份标的布局
+
+### 组队房间信息 · <TeamInfo />  [待补充]
+组队房间信息：配对中 / 离线 / 在线 败方MVP 235×75 / 在线 胜方MVP 241×73。
+- 尺寸：241×73 px
+- 导入：import { TeamInfo } from "@/components/game-ui";
+- 用法：
+  <TeamInfo state="online" mvp="win" />
+- CSS：.g-team-info
+- 变体属性：
+  - 玩家在线状态：配对中 / 离线 / 在线 败方MVP / 在线 胜方MVP
+- 待补充：
+  - TODO 内部结构未被导出，需要补充昵称、段位、MVP 标的布局
+
+## 反馈（feedback）
+
+### toast提示 · <Toast />  [部分还原]
+Toast 提示 1137 宽：一行 102 / 两行 135 / 三行 165，内边距 39/36/38，文字 22px #D1C39C，居中。
+- 尺寸：1137×102 px
+- 导入：import { Toast } from "@/components/game-ui";
+- 用法：
+  <Toast>资源优先下载中，下载成功后方可查看</Toast>
+- CSS：.g-toast
+- Token：--g-bg-toast --g-text-gold-soft --g-font-subtitle-22
+- 变体属性：
+  - toast提示的三种情况：一行 / 两行 / 三行
+- 待补充：
+  - TODO 背景为 1137 宽切图，已用横向渐变近似
+  - TODO 显示时长与出现 / 消失动效未定义
+
+### Tip · <Tip />  [已还原]
+小提示：高 30，底色 rgba(13,14,44,.95)，描边 2px #353594，圆角 2，内边距 10×34，文字 18px #C8D4FF，带投影。
+- 尺寸：自适应×30 px
+- 导入：import { Tip } from "@/components/game-ui";
+- 用法：
+  <Tip>描述文本</Tip>
+- CSS：.g-tip
+- Token：--g-border-tip --g-text-tip --g-pad-tip
+
+### 加载中 · <Loading />  [部分还原]
+加载中 158×158，可带 24px 描述文字 #8D9CDC（整体 158×208）。
+- 尺寸：158×158 px
+- 导入：import { Loading } from "@/components/game-ui";
+- 用法：
+  <Loading text="加载中" />
+- CSS：.g-loading
+- Token：--g-text-loading
+- 变体属性：
+  - 是否有文本：没有文本 / 有文本
+- 待补充：
+  - TODO 加载动画图形未被导出，当前用旋转环近似
+
+### 空状态 · <EmptyState />  [部分还原]
+空状态 152×171（插图 144×108），分有文本 / 无文本。
+- 尺寸：152×171 px
+- 导入：import { EmptyState } from "@/components/game-ui";
+- 用法：
+  <EmptyState text="暂无数据" />
+- CSS：.g-empty
+- 变体属性：
+  - Property 1：有文本 / 无文本
+- 待补充：
+  - TODO 空状态插图 144×108 未导出；文本字号与颜色未导出
+
+### 关闭 · <CloseButton />  [已还原]
+关闭按钮：小 21×21（白色叉号）、大 47×47（金色叉号 #A68F5E）。
+- 尺寸：47×47 px
+- 导入：import { CloseButton } from "@/components/game-ui";
+- 用法：
+  <CloseButton size="large" onClick={fn} />
+- CSS：.g-close
+- Token：--g-gold-close
+- 变体属性：
+  - 关闭图标大小：小按钮 / 大按钮
+
+## 弹窗与浮层（overlays）
+
+### 通用弹窗 / 通用弹窗 · <Dialog />  [部分还原]
+通用弹窗（按底板分三级）：S 786×403、M 786×518、L 1154×630。在 1280×720 窄屏中的位置已记录。
+- 尺寸：786×403 px
+- 导入：import { Dialog } from "@/components/game-ui";
+- 用法：
+  <Dialog size="m" title="提示" footer={<><GameButton level={2} color="blue">取消</GameButton><GameButton level={2} color="yellow">确定</GameButton></>}>
+    内容
+  </Dialog>
+- CSS：.g-dialog
+- Token：--g-bg-dialog --g-border-dropdown --g-font-title-28
+- 变体属性：
+  - 通用弹窗底板：三级通用弹窗-S / 二级通用弹窗-M / 一级通用弹窗-L
+  - Property 1：三级通用弹窗底板 / 二级通用弹窗底板 / 一级通用弹窗底板
+- 待补充：
+  - TODO 弹窗底板的边框与底纹为切图（CMP-BASEPLATE），内部结构未被导出，当前为推断布局
+  - TODO 标题、正文、按钮区的间距需要核对
+  - TODO 出现 / 关闭动效未定义
+
+### 三级通用弹窗S · <DialogS />  [部分还原]
+三级通用弹窗 S 786×403，常用类型：两个按钮右上角无关闭按钮、单个按钮有勾选、类型 5。
+- 尺寸：786×403 px
+- 导入：import { DialogS } from "@/components/game-ui";
+- 用法：
+  <DialogS variant="single-with-check" title="提示">内容</DialogS>
+- CSS：.g-dialog.g-dialog--s
+- 变体属性：
+  - 弹窗常用类型：两个按钮右上角无关闭按钮 / 单个按钮有勾选 / 弹窗常用类型5
+- 待补充：
+  - TODO 「单个按钮有勾选」中勾选框的文案与位置未被导出
+  - TODO 「弹窗常用类型 5」的内容需要你说明
+
+### 二级通用弹窗-M · <DialogM />  [部分还原]
+二级通用弹窗 M 786×518，常用类型：单个按钮、两个按钮、购买道具、规则弹窗。
+- 尺寸：786×518 px
+- 导入：import { DialogM } from "@/components/game-ui";
+- 用法：
+  <DialogM variant="two-buttons" title="确认购买">内容</DialogM>
+- CSS：.g-dialog.g-dialog--m
+- 变体属性：
+  - 弹窗常用类型：单个按钮 / 两个按钮 / 购买道具 / 规则弹窗
+- 待补充：
+  - TODO 「购买道具」类型的内部布局（道具、价格、按钮）未被导出
+
+### 通用弹窗 · <DialogL />  [部分还原]
+一级通用弹窗 L 1154×630 的两种布局：有侧栏、顶部有横向导航。
+- 尺寸：1154×630 px
+- 导入：import { DialogL } from "@/components/game-ui";
+- 用法：
+  <DialogL layout="sidebar" title="活动" sidebar={[{ key: "a", label: "页签一" }]}>
+    内容
+  </DialogL>
+- CSS：.g-dialog.g-dialog--l
+- 变体属性：
+  - 大弹窗名称：一级通用弹窗-L
+  - 弹窗内不同布局：有侧栏 / 顶部有横向导航
+- 待补充：
+  - TODO 侧栏与顶部横向导航的尺寸与内容未被导出，当前复用二级导航 / 横向导航组件
+
+### 规则弹窗 · <RulesDialog />  [部分还原]
+规则弹窗 1280×720，显示内容：双页签-规则、活动规则、双页签-教程。
+- 尺寸：1280×720 px
+- 导入：import { RulesDialog } from "@/components/game-ui";
+- 用法：
+  <RulesDialog tabs={["规则", "教程"]} active="规则">规则正文</RulesDialog>
+- CSS：.g-rules
+- 变体属性：
+  - 显示内容：双页签-规则 / 活动规则 / 双页签-教程
+- 待补充：
+  - TODO 正文区域的高度、滚动条样式、字号未被导出
+
+### 通屏弹窗 · <FullDialog />  [待补充]
+通屏弹窗：窄屏，单个标题 + 两个按钮。
+- 尺寸：1280×720 px
+- 导入：import { FullDialog } from "@/components/game-ui";
+- 用法：
+  <FullDialog title="标题" />
+- CSS：.g-full-dialog
+- 变体属性：
+  - 是否宽屏窄屏：窄屏
+  - 标题和按钮数量：单个标题+两个按钮
+- 待补充：
+  - TODO 该组件没有被导出内部结构，需要你补充布局说明
+
+### 活动专属弹窗 · <ActivityDialog />  [待补充]
+活动专属弹窗：窄屏，规则 / 教学。
+- 尺寸：1280×720 px
+- 导入：import { ActivityDialog } from "@/components/game-ui";
+- 用法：
+  <ActivityDialog section="rules" />
+- CSS：.g-activity-dialog
+- 变体属性：
+  - 宽屏和窄屏：窄屏
+  - 教学和规则：规则
+- 待补充：
+  - TODO 内部结构未被导出，需要你补充布局说明
+
+### TutorialDialog · <TutorialDialog />  [待补充]
+新手教学弹窗 1057×657，圆角 8/8/0/0，位于窄屏 (112, 32)。
+- 尺寸：1057×657 px
+- 导入：import { TutorialDialog } from "@/components/game-ui";
+- 用法：
+  <TutorialDialog>教学内容</TutorialDialog>
+- CSS：.g-tutorial
+- 待补充：
+  - TODO 内部结构（插图、左右切换箭头、分页指示器）未被导出，当前为推断
+
+### 遮罩 · <Mask />  [已还原]
+遮罩：宽屏 1560×720、窄屏 1280×720，深蓝紫纵向渐变。
+- 尺寸：1280×720 px
+- 导入：import { Mask } from "@/components/game-ui";
+- 用法：
+  <Mask width={1280} height={720} />
+- CSS：.g-mask
+- Token：--g-bg-overlay
+- 变体属性：
+  - 宽屏和窄屏：窄屏 / 宽屏
+
+### 分享 · <Share />  [待补充]
+分享：窄屏-系统分享弹窗、窄屏-活动分享弹窗，1278×720。
+- 尺寸：1278×720 px
+- 导入：import { Share } from "@/components/game-ui";
+- 用法：
+  <Share variant="system" />
+- CSS：.g-share
+- 变体属性：
+  - 活动和系统弹窗分享类型：窄屏-系统分享弹窗 / 窄屏-活动分享弹窗
+- 待补充：
+  - TODO 内部分享按钮、标题、底板均为切图且未导出，需要补充
+
+### 剧情对话-浮层 · <StoryOverlay />  [部分还原]
+剧情对话浮层 1280×720：单人、双人左、双人右。
+- 尺寸：1280×720 px
+- 导入：import { StoryOverlay } from "@/components/game-ui";
+- 用法：
+  <StoryOverlay layout="single" speaker="旁白" text="……" />
+- CSS：.g-story
+- Token：--g-bg-panel --g-border-bubble
+- 变体属性：
+  - Property 1：单人 / 双人左 / 双人右
+- 待补充：
+  - TODO 对话底板为切图，未还原；人物立绘为美术资源
+  - TODO 说话人名、正文的字号未被导出
+
+### 剧情对话-气泡 · <StoryBubble />  [部分还原]
+剧情对话气泡：单人、双人左、双人右。
+- 尺寸：自适应×自适应 px
+- 导入：import { StoryBubble } from "@/components/game-ui";
+- 用法：
+  <StoryBubble side="left" speaker="角色名" text="……" />
+- CSS：.g-story-bubble
+- Token：--g-border-bubble --g-border-bubble-2
+- 变体属性：
+  - 人物：双人右 / 单人 / 双人左
+- 待补充：
+  - TODO 气泡底图为切图（Common_Bg_Bubble 52×28 / 272×102），已用深底 + 蓝描边近似
+
+### 恭喜获得-窄屏 · <RewardDialog />  [部分还原]
+恭喜获得-窄屏 1280×720：标题「恭喜」（38px 粗体）、奖励展示、「共获得 N 个奖励」24px、按钮；分一个按钮 / 点击空白处继续，1 个 / 10 个奖励。
+- 尺寸：1280×720 px
+- 导入：import { RewardDialog } from "@/components/game-ui";
+- 用法：
+  <RewardDialog count={1} continueOnClick />
+- CSS：.g-reward
+- Token：--g-font-display-38 --g-font-body-24
+- 变体属性：
+  - 按钮数量和点击空白处继续：一个按钮 / 点击空白处继续
+  - 奖励数量：1个奖励 / 10个奖励
+- 待补充：
+  - TODO 背景与奖励展示区为切图 / 美术资源，未还原
+  - TODO 标题「恭喜」的颜色与描边效果未被导出
+
+### 恭喜获得奖励 · <RewardItem />  [待补充]
+恭喜获得奖励展示单元（英雄 3 等）。
+- 尺寸：自适应×自适应 px
+- 导入：import { RewardItem } from "@/components/game-ui";
+- 用法：
+  <RewardItem />
+- CSS：.g-reward-item
+- 变体属性：
+  - Property 1：英雄3
+  - Property 2：默认
+- 待补充：
+  - TODO 为美术资源，需要提供素材
+
+### 标题-按钮 · <TitleButton />  [部分还原]
+标题右侧小按钮 46×26（如「设置」）：图标 24×24 + 气泡 40×28（圆角 15），可显示黄点。
+- 尺寸：46×26 px
+- 导入：import { TitleButton } from "@/components/game-ui";
+- 用法：
+  <TitleButton icon={<Settings />} label="设置" showDot />
+- CSS：.g-title-button
+- 变体属性：
+  - Property 1：设置
+- 待补充：
+  - TODO 气泡 40×28 的底色与文字样式未被导出，图标为切图
+
+## 模板与布局（templates）
+
+### 界面布局 · <Screen />  [已还原]
+界面布局尺寸：窄屏 1280×720、宽屏 1560×720；通用背景画板 1660×1024，窄屏下居中溢出裁切（偏移 -211,-152）。
+- 尺寸：1280×720 px
+- 导入：import { Screen } from "@/components/game-ui";
+- 用法：
+  <Screen width={1280} height={720}>…</Screen>
+- CSS：.g-screen
+- 变体属性：
+  - 界面布局的4种尺寸：1280*720 / 1560*720
+- 待补充：
+  - TODO 另有「界面布局的 4 种尺寸」说法，目前只导出 2 种，其余 2 种需你补充
+
+### 基础布局 · <BaseLayout />  [待补充]
+基础布局 1278×720：窄屏 + 通用背景。
+- 尺寸：1278×720 px
+- 导入：import { BaseLayout } from "@/components/game-ui";
+- 用法：
+  <BaseLayout />
+- CSS：.g-base-layout
+- 变体属性：
+  - Property 1：窄屏
+  - Property 2：通用背景
+- 待补充：
+  - TODO 通用背景为整图切图，需要提供素材
+
+### BasePlate · <BasePlate />  [待补充]
+CMP-BASEPLATE 基础底板：通用弹窗的底板组件。
+- 尺寸：786×403 px
+- 导入：import { BasePlate } from "@/components/game-ui";
+- 用法：
+  <BasePlate />
+- CSS：.g-baseplate
+- 待补充：
+  - TODO 底板的边框、底纹、角标均为切图，需要提供素材
+
+## 输出要求
+1. 先给出页面结构（区域 → 组件 → 位置尺寸），再给出完整 JSX。
+2. 所有组件从 "@/components/game-ui" 导入；尺寸不要写死为规范以外的数值。
+3. 涉及待补充项的地方写 {/* TODO: ... */} 注释，不要自行发挥。

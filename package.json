@@ -1,0 +1,27 @@
+{
+  "name": "game-interaction-design-system",
+  "description": "MOBA 游戏 UI 交互组件库：Design Tokens、可复用 React 组件、AI 可读规范（llms.txt / manifest.json）与交互文档站",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5188",
+    "prebuild": "node scripts/gen-ai-docs.mjs",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "gen:ai": "node scripts/gen-ai-docs.mjs",
+    "preview": "vite preview --port 5188"
+  },
+  "dependencies": {
+    "lucide-react": "^1.80.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

@@ -1,0 +1,2882 @@
+[
+ {
+  "file": "00016d83ec.png",
+  "size": "88x28",
+  "set": "开关",
+  "variant": "开关开启和关闭状态=开启",
+  "name": "图层 4389 1",
+  "alphaAvg": 197,
+  "mean": "#395DC4",
+  "top": "#2D3F8B",
+  "mid": "#467CFF",
+  "bottom": "#31489C",
+  "left": "#3552B0",
+  "right": "#3757B7",
+  "edge": "#212151",
+  "dom": [
+   "#467CFF",
+   "#111129",
+   "#04040A"
+  ]
+ },
+ {
+  "file": "02b11370df.png",
+  "size": "18x46",
+  "set": "按钮",
+  "variant": "按钮类型=二级按钮, 颜色=蓝色, 按钮状态=默认状态",
+  "name": "Rectangle",
+  "alphaAvg": 254,
+  "mean": "#425BF0",
+  "top": "#3F5BF0",
+  "mid": "#3F52ED",
+  "bottom": "#496CF7",
+  "left": "#4053EE",
+  "right": "#4054EE",
+  "edge": "#3E85FC",
+  "dom": [
+   "#3F51ED",
+   "#466FF5",
+   "#4258F0"
+  ]
+ },
+ {
+  "file": "0320780413.png",
+  "size": "68x42",
+  "set": "(画布独立素材)",
+  "variant": "Recruit_Bg_Expand 1",
+  "name": "Recruit_Bg_Expand 1",
+  "alphaAvg": 254,
+  "mean": "#2A39AB",
+  "top": "#2B39AD",
+  "mid": "#2C3AB0",
+  "bottom": "#2B3AAE",
+  "left": "#2A38AB",
+  "right": "#27359F",
+  "edge": "#2A38AB",
+  "dom": [
+   "#2A38AB",
+   "#2D3DB5",
+   "#243093"
+  ]
+ },
+ {
+  "file": "0404577785.png",
+  "size": "16x24",
+  "set": "(画布独立素材)",
+  "variant": "矩形 1206 拷贝 1",
+  "name": "矩形 1206 拷贝 1",
+  "alphaAvg": 124,
+  "mean": "#A1BBF3",
+  "top": "#A2BCF4",
+  "mid": "#A1BAF3",
+  "bottom": "#A0BAF2",
+  "left": null,
+  "right": "#A7C2FC",
+  "edge": "#A9C4FF",
+  "dom": [
+   "#000000",
+   "#A9C4FF",
+   "#5B6A8A"
+  ]
+ },
+ {
+  "file": "06371c8cdc.png",
+  "size": "254x174",
+  "set": "(画布独立素材)",
+  "variant": "hero_select_road_normal_minimap_blue 1",
+  "name": "hero_select_road_normal_minimap_blue 1",
+  "alphaAvg": 117,
+  "mean": "#7B778C",
+  "top": "#F094A7",
+  "mid": "#60688E",
+  "bottom": "#948D7E",
+  "left": "#4BA5F5",
+  "right": "#9D816A",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#938C75",
+   "#434265"
+  ]
+ },
+ {
+  "file": "09352256c7.png",
+  "size": "1560x720",
+  "set": "遮罩",
+  "variant": "宽屏和窄屏=宽屏",
+  "name": "图层 1 拷贝 6 1",
+  "alphaAvg": 255,
+  "mean": "#25234F",
+  "top": "#1C1A42",
+  "mid": "#201F4A",
+  "bottom": "#322F61",
+  "left": "#1E1D45",
+  "right": "#292859",
+  "edge": "#1B1941",
+  "dom": [
+   "#1E1C45",
+   "#1B1A42",
+   "#2A295B"
+  ]
+ },
+ {
+  "file": "09e6bf4887.png",
+  "size": "110x111",
+  "set": "(画布独立素材)",
+  "variant": "FriendMax_Big",
+  "name": "FriendMax_Big",
+  "alphaAvg": 111,
+  "mean": "#76BFF0",
+  "top": "#45A9E6",
+  "mid": "#91C8F8",
+  "bottom": "#8FD1F0",
+  "left": "#37A3DC",
+  "right": "#45A9DF",
+  "edge": null,
+  "dom": [
+   "#AFD8FE",
+   "#010202",
+   "#081A24"
+  ]
+ },
+ {
+  "file": "0a3c648cd5.png",
+  "size": "227x51",
+  "set": "(画布独立素材)",
+  "variant": "矩形 4773 拷贝 1",
+  "name": "矩形 4773 拷贝 1",
+  "alphaAvg": 21,
+  "mean": "#39399F",
+  "top": "#39399F",
+  "mid": null,
+  "bottom": "#39399F",
+  "left": "#39399F",
+  "right": "#39399F",
+  "edge": "#39399F",
+  "dom": [
+   "#000000",
+   "#33338F",
+   "#000001"
+  ]
+ },
+ {
+  "file": "0bd0628e4b.png",
+  "size": "164x112",
+  "set": "(画布独立素材)",
+  "variant": "Hero_Bp_Huanhua_tab_xz 1",
+  "name": "Hero_Bp_Huanhua_tab_xz 1",
+  "alphaAvg": 48,
+  "mean": "#3C62FB",
+  "top": null,
+  "mid": "#3963FB",
+  "bottom": null,
+  "left": "#44CCFE",
+  "right": "#439BFE",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#010104",
+   "#070A1E"
+  ]
+ },
+ {
+  "file": "0da3beaed1.png",
+  "size": "44x40",
+  "set": "(画布独立素材)",
+  "variant": "Common_Bg_Tips_Lv3_Right 1",
+  "name": "Common_Bg_Tips_Lv3_Right 1",
+  "alphaAvg": 182,
+  "mean": "#151642",
+  "top": "#191A4C",
+  "mid": "#0D0E2C",
+  "bottom": "#181949",
+  "left": "#353594",
+  "right": "#2C2C7C",
+  "edge": "#353594",
+  "dom": [
+   "#0C0D2A",
+   "#000001",
+   "#2F3085"
+  ]
+ },
+ {
+  "file": "107f7a55ff.png",
+  "size": "149x90",
+  "set": "特殊全屏导航",
+  "variant": "导航类型=特殊全屏导航, 图标=纯图标, 选中和未选中=已选中状态",
+  "name": "组 9448 1",
+  "alphaAvg": 59,
+  "mean": "#3B59FB",
+  "top": "#4053F7",
+  "mid": "#3867FB",
+  "bottom": "#433CFD",
+  "left": "#44CCFE",
+  "right": "#3558FD",
+  "edge": null,
+  "dom": [
+   "#0C0F31",
+   "#2541A5",
+   "#03040E"
+  ]
+ },
+ {
+  "file": "10ae736247.png",
+  "size": "56x44",
+  "set": "(画布独立素材)",
+  "variant": "返回图标 1",
+  "name": "返回图标 1",
+  "alphaAvg": 64,
+  "mean": "#FFFFFF",
+  "top": "#FFFFFF",
+  "mid": "#FFFFFF",
+  "bottom": "#FFFFFF",
+  "left": "#FFFFFF",
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#FFFFFF",
+   "#A3A3A3"
+  ]
+ },
+ {
+  "file": "130f8c7fc7.png",
+  "size": "416x144",
+  "set": "(画布独立素材)",
+  "variant": "TeamHall_Mask_Down 1",
+  "name": "TeamHall_Mask_Down 1",
+  "alphaAvg": 90,
+  "mean": "#10132A",
+  "top": "#0B0C1B",
+  "mid": "#11132B",
+  "bottom": "#10132C",
+  "left": "#0C0E21",
+  "right": "#141732",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#0C0E1E",
+   "#0A0C1C"
+  ]
+ },
+ {
+  "file": "141bb7f10a.png",
+  "size": "108x72",
+  "set": "(画布独立素材)",
+  "variant": "fg 1",
+  "name": "fg 1",
+  "alphaAvg": 52,
+  "mean": "#3666FC",
+  "top": null,
+  "mid": "#325BFC",
+  "bottom": "#396DFC",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#213F94",
+   "#09102D",
+   "#02030A"
+  ]
+ },
+ {
+  "file": "142a7657af.png",
+  "size": "152x24",
+  "set": "(画布独立素材)",
+  "variant": "common_icon_lock 1",
+  "name": "common_icon_lock 1",
+  "alphaAvg": 18,
+  "mean": "#A5BFF9",
+  "top": "#A2BCF4",
+  "mid": "#A7C2FD",
+  "bottom": "#9CB5EB",
+  "left": "#A9C4FF",
+  "right": "#A9C4FF",
+  "edge": "#A9C4FF",
+  "dom": [
+   "#000000",
+   "#343C4E",
+   "#A9C4FF"
+  ]
+ },
+ {
+  "file": "169373ff3e.png",
+  "size": "106x106",
+  "set": "(画布独立素材)",
+  "variant": "TeamPlayer_Icon_Null 1",
+  "name": "TeamPlayer_Icon_Null 1",
+  "alphaAvg": 32,
+  "mean": "#4058AC",
+  "top": null,
+  "mid": "#364E93",
+  "bottom": null,
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000101",
+   "#010203",
+   "#020406"
+  ]
+ },
+ {
+  "file": "1751f28b0b.png",
+  "size": "216x76",
+  "set": "(画布独立素材)",
+  "variant": "HeroList_Image_IconList_bg2 1",
+  "name": "HeroList_Image_IconList_bg2 1",
+  "alphaAvg": 28,
+  "mean": "#3F56CD",
+  "top": null,
+  "mid": "#3C57CB",
+  "bottom": null,
+  "left": "#3870B8",
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#04050B",
+   "#000000",
+   "#141D42"
+  ]
+ },
+ {
+  "file": "176c3753f7.png",
+  "size": "24x54",
+  "set": "按钮",
+  "variant": "按钮类型=一级按钮, 颜色=蓝色, 按钮状态=置灰状态",
+  "name": "Rectangle",
+  "alphaAvg": 253,
+  "mean": "#888997",
+  "top": "#787988",
+  "mid": "#858694",
+  "bottom": "#9B9CAA",
+  "left": "#838493",
+  "right": "#888997",
+  "edge": "#6F707E",
+  "dom": [
+   "#7C7D8C",
+   "#9A9BA9",
+   "#8A8B99"
+  ]
+ },
+ {
+  "file": "181c641758.png",
+  "size": "81x46",
+  "set": "按钮",
+  "variant": "按钮类型=二级按钮, 颜色=蓝色, 按钮状态=默认状态",
+  "name": "Rectangle",
+  "alphaAvg": 240,
+  "mean": "#435DEE",
+  "top": "#425DF0",
+  "mid": "#4058EB",
+  "bottom": "#4769EE",
+  "left": "#4054EE",
+  "right": "#445DEB",
+  "edge": "#4E6FFC",
+  "dom": [
+   "#405AED",
+   "#3F53EA",
+   "#4361F1"
+  ]
+ },
+ {
+  "file": "1a187a1459.png",
+  "size": "72x48",
+  "set": "(画布独立素材)",
+  "variant": "Chat_Bg_Expand 1",
+  "name": "Chat_Bg_Expand 1",
+  "alphaAvg": 242,
+  "mean": "#141543",
+  "top": "#191A52",
+  "mid": "#0D0E2C",
+  "bottom": "#151649",
+  "left": "#1E2558",
+  "right": "#171851",
+  "edge": "#4E4DED",
+  "dom": [
+   "#0C0D2A",
+   "#393AC7",
+   "#5361DD"
+  ]
+ },
+ {
+  "file": "1af50adfd5.png",
+  "size": "506x248",
+  "set": "(画布独立素材)",
+  "variant": "按键商城底图-规范更新4 1",
+  "name": "按键商城底图-规范更新4 1",
+  "alphaAvg": 146,
+  "mean": "#99875F",
+  "top": "#BBA575",
+  "mid": "#977F52",
+  "bottom": "#87795A",
+  "left": "#A68C68",
+  "right": "#77856A",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#79644C",
+   "#A58F61"
+  ]
+ },
+ {
+  "file": "1cef41972a.png",
+  "size": "21x22",
+  "set": "(画布独立素材)",
+  "variant": "common_lobby_gold 拷贝",
+  "name": "common_lobby_gold 拷贝",
+  "alphaAvg": 179,
+  "mean": "#B38D5F",
+  "top": "#966641",
+  "mid": "#B68B5B",
+  "bottom": "#BBAB7F",
+  "left": "#8F6943",
+  "right": "#A68455",
+  "edge": "#7B502E",
+  "dom": [
+   "#000000",
+   "#B78756",
+   "#DDB57E"
+  ]
+ },
+ {
+  "file": "2128a28fe5.png",
+  "size": "22x14",
+  "set": "(画布独立素材)",
+  "variant": "zj 1",
+  "name": "zj 1",
+  "alphaAvg": 79,
+  "mean": "#C3FEFB",
+  "top": "#B4FFFA",
+  "mid": "#CCFEFC",
+  "bottom": "#D0FEFD",
+  "left": null,
+  "right": null,
+  "edge": "#B3FFFA",
+  "dom": [
+   "#000000",
+   "#AFFBF6",
+   "#D2FDFC"
+  ]
+ },
+ {
+  "file": "21693b3207.png",
+  "size": "30x31",
+  "set": "(画布独立素材)",
+  "variant": "组 646935312",
+  "name": "组 646935312",
+  "alphaAvg": 130,
+  "mean": "#C35C78",
+  "top": "#EA5479",
+  "mid": "#EA5479",
+  "bottom": "#A86F83",
+  "left": "#EA5479",
+  "right": "#DB5174",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#8E3953",
+   "#E35478"
+  ]
+ },
+ {
+  "file": "237b3d2b6f.png",
+  "size": "96x88",
+  "set": "(画布独立素材)",
+  "variant": "recharge_lv4",
+  "name": "recharge_lv4",
+  "alphaAvg": 153,
+  "mean": "#437DA7",
+  "top": "#457CB4",
+  "mid": "#489FD0",
+  "bottom": "#305064",
+  "left": "#416E91",
+  "right": "#55728A",
+  "edge": "#89B2D2",
+  "dom": [
+   "#000000",
+   "#3872A5",
+   "#62B1DB"
+  ]
+ },
+ {
+  "file": "257e5b7f17.png",
+  "size": "109x98",
+  "set": "(画布独立素材)",
+  "variant": "戳戳图标256 (1) 1",
+  "name": "戳戳图标256 (1) 1",
+  "alphaAvg": 49,
+  "mean": "#FFBAEC",
+  "top": "#FEDBBF",
+  "mid": "#FFAEF8",
+  "bottom": "#FFB5F9",
+  "left": "#FEE7C9",
+  "right": "#F9B7CC",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#020202",
+   "#191317"
+  ]
+ },
+ {
+  "file": "25e7e8ea8a.png",
+  "size": "124x68",
+  "set": "(画布独立素材)",
+  "variant": "TeamHall_Bg_MatchTooLong 1",
+  "name": "TeamHall_Bg_MatchTooLong 1",
+  "alphaAvg": 148,
+  "mean": "#0B1451",
+  "top": "#0E1559",
+  "mid": "#060B43",
+  "bottom": "#0D1958",
+  "left": "#0D1658",
+  "right": "#0E1C58",
+  "edge": "#1C258E",
+  "dom": [
+   "#030624",
+   "#394CCF",
+   "#416FDD"
+  ]
+ },
+ {
+  "file": "26819f042a.png",
+  "size": "1137x165",
+  "set": "(画布独立素材)",
+  "variant": "tips -3行文本_ 1",
+  "name": "tips -3行文本_ 1",
+  "alphaAvg": 188,
+  "mean": "#1C2258",
+  "top": "#212657",
+  "mid": "#191F59",
+  "bottom": "#202457",
+  "left": "#191F58",
+  "right": "#191F58",
+  "edge": "#565152",
+  "dom": [
+   "#161B4E",
+   "#080A1C",
+   "#161B4C"
+  ]
+ },
+ {
+  "file": "28418eea77.png",
+  "size": "44x80",
+  "set": "(画布独立素材)",
+  "variant": "common_arrow 1",
+  "name": "common_arrow 1",
+  "alphaAvg": 45,
+  "mean": "#CCB77A",
+  "top": "#AC965A",
+  "mid": "#D4BF83",
+  "bottom": "#CAB67F",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#000001",
+   "#E5CF8E"
+  ]
+ },
+ {
+  "file": "28b5bcfd8d.png",
+  "size": "1137x135",
+  "set": "(画布独立素材)",
+  "variant": "tips -2行文本 1",
+  "name": "tips -2行文本 1",
+  "alphaAvg": 187,
+  "mean": "#1D2258",
+  "top": "#242856",
+  "mid": "#191F58",
+  "bottom": "#222657",
+  "left": "#191F58",
+  "right": "#191F58",
+  "edge": "#625B51",
+  "dom": [
+   "#161B4E",
+   "#080A1B",
+   "#161B4C"
+  ]
+ },
+ {
+  "file": "2b9cdda94c.png",
+  "size": "29x5",
+  "set": "(画布独立素材)",
+  "variant": "common_PopBg_Line_1 1",
+  "name": "common_PopBg_Line_1 1",
+  "alphaAvg": 115,
+  "mean": "#4D4CBC",
+  "top": "#4B47B2",
+  "mid": "#4B47B2",
+  "bottom": "#5255CF",
+  "left": "#4B47B2",
+  "right": null,
+  "edge": "#4B47B2",
+  "dom": [
+   "#000000",
+   "#4B47B2",
+   "#37398B"
+  ]
+ },
+ {
+  "file": "2c5fb4ae1f.png",
+  "size": "256x256",
+  "set": "(画布独立素材)",
+  "variant": "神李白番剧击杀图标256 1",
+  "name": "神李白番剧击杀图标256 1",
+  "alphaAvg": 65,
+  "mean": "#B59960",
+  "top": "#BEA36F",
+  "mid": "#B5A173",
+  "bottom": "#A97E32",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#251D11",
+   "#968557"
+  ]
+ },
+ {
+  "file": "2fe278f688.png",
+  "size": "68x69",
+  "set": "(画布独立素材)",
+  "variant": "recharge_lv2",
+  "name": "recharge_lv2",
+  "alphaAvg": 181,
+  "mean": "#4A90C2",
+  "top": "#487CB5",
+  "mid": "#54A8DC",
+  "bottom": "#4B829F",
+  "left": "#3E84C4",
+  "right": "#3670A0",
+  "edge": "#6694B9",
+  "dom": [
+   "#3F89C9",
+   "#000000",
+   "#70C9EE"
+  ]
+ },
+ {
+  "file": "30d3f4de1e.png",
+  "size": "240x40",
+  "set": "(画布独立素材)",
+  "variant": "矩形 7 52",
+  "name": "矩形 7 52",
+  "alphaAvg": 173,
+  "mean": "#212151",
+  "top": "#212151",
+  "mid": "#212151",
+  "bottom": "#212151",
+  "left": "#212151",
+  "right": "#212151",
+  "edge": "#212151",
+  "dom": [
+   "#171739",
+   "#000000",
+   "#0D0D1F"
+  ]
+ },
+ {
+  "file": "344a5886ea.png",
+  "size": "92x28",
+  "set": "(画布独立素材)",
+  "variant": "Bag_Bg_Tips 1",
+  "name": "Bag_Bg_Tips 1",
+  "alphaAvg": 51,
+  "mean": "#0C1642",
+  "top": "#151E4E",
+  "mid": "#051139",
+  "bottom": "#131C4B",
+  "left": null,
+  "right": "#051139",
+  "edge": "#333575",
+  "dom": [
+   "#020614",
+   "#000000",
+   "#01050F"
+  ]
+ },
+ {
+  "file": "3506331744.png",
+  "size": "464x216",
+  "set": "(画布独立素材)",
+  "variant": "Title_Bg 3",
+  "name": "Title_Bg 3",
+  "alphaAvg": 20,
+  "mean": "#302E66",
+  "top": "#212375",
+  "mid": "#3A3760",
+  "bottom": "#2C2F8A",
+  "left": "#8A7949",
+  "right": "#B09268",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#060610",
+   "#221F2F"
+  ]
+ },
+ {
+  "file": "350e6ab49c.png",
+  "size": "16x23",
+  "set": "(画布独立素材)",
+  "variant": "图层 665 拷贝 1",
+  "name": "图层 665 拷贝 1",
+  "alphaAvg": 112,
+  "mean": "#769ABE",
+  "top": "#7194B8",
+  "mid": "#8BB0D5",
+  "bottom": "#6689AC",
+  "left": null,
+  "right": "#112E4B",
+  "edge": null,
+  "dom": [
+   "#020509",
+   "#000000",
+   "#B0D7FF"
+  ]
+ },
+ {
+  "file": "35c151a42d.png",
+  "size": "60x20",
+  "set": "(画布独立素材)",
+  "variant": "Common_SystemTip_LineUpTexture2 1",
+  "name": "Common_SystemTip_LineUpTexture2 1",
+  "alphaAvg": 15,
+  "mean": "#5C6AC1",
+  "top": "#5C6AC1",
+  "mid": "#5C6AC1",
+  "bottom": "#5C6AC1",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#1E2340",
+   "#2D335E"
+  ]
+ },
+ {
+  "file": "38540f8e3c.png",
+  "size": "116x44",
+  "set": "(画布独立素材)",
+  "variant": "HeroSelect_Bp_DropButton 1",
+  "name": "HeroSelect_Bp_DropButton 1",
+  "alphaAvg": 152,
+  "mean": "#29275E",
+  "top": "#2E2F70",
+  "mid": "#241E4B",
+  "bottom": "#2D2D6C",
+  "left": "#2D2D6D",
+  "right": "#2C2C6A",
+  "edge": "#4B62E1",
+  "dom": [
+   "#191535",
+   "#000000",
+   "#35459E"
+  ]
+ },
+ {
+  "file": "3a16d772bd.png",
+  "size": "268x78",
+  "set": "(画布独立素材)",
+  "variant": "common_bg_hor 1",
+  "name": "common_bg_hor 1",
+  "alphaAvg": 46,
+  "mean": "#4264FD",
+  "top": "#425EFA",
+  "mid": "#3A59FD",
+  "bottom": "#4A6DFD",
+  "left": "#405CFA",
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#050715",
+   "#2C4195"
+  ]
+ },
+ {
+  "file": "3a36d8f8f8.png",
+  "size": "75x67",
+  "set": "(画布独立素材)",
+  "variant": "975997311",
+  "name": "975997311",
+  "alphaAvg": 136,
+  "mean": "#B54D45",
+  "top": "#9D7B6B",
+  "mid": "#BE5647",
+  "bottom": "#944D47",
+  "left": "#B2574F",
+  "right": "#8D4C51",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#9F282B",
+   "#D57A63"
+  ]
+ },
+ {
+  "file": "3c1e91ce34.png",
+  "size": "28x24",
+  "set": "(画布独立素材)",
+  "variant": "Common_Image_Icon_Change 1",
+  "name": "Common_Image_Icon_Change 1",
+  "alphaAvg": 90,
+  "mean": "#5B84FB",
+  "top": "#5B84FB",
+  "mid": "#5B84FB",
+  "bottom": "#5B84FB",
+  "left": "#5B84FB",
+  "right": "#5B84FB",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#5B84FB",
+   "#3A55A1"
+  ]
+ },
+ {
+  "file": "3e9b242004.png",
+  "size": "59x28",
+  "set": "角标",
+  "variant": "角标类型=热卖+倒计时",
+  "name": "热卖标签",
+  "alphaAvg": 202,
+  "mean": "#B04F41",
+  "top": "#B15B49",
+  "mid": "#BD5C49",
+  "bottom": "#A95446",
+  "left": "#B83030",
+  "right": "#A76C53",
+  "edge": null,
+  "dom": [
+   "#AD2E2C",
+   "#962020",
+   "#130303"
+  ]
+ },
+ {
+  "file": "3f6e4307fc.png",
+  "size": "212x68",
+  "set": "(画布独立素材)",
+  "variant": "common_title_second 1",
+  "name": "common_title_second 1",
+  "alphaAvg": 56,
+  "mean": "#4842E5",
+  "top": null,
+  "mid": "#464EE8",
+  "bottom": null,
+  "left": "#493EE2",
+  "right": "#4A3FE2",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#0C0924",
+   "#30329E"
+  ]
+ },
+ {
+  "file": "3ff7994410.png",
+  "size": "57x57",
+  "set": "(画布独立素材)",
+  "variant": "图层 1127 拷贝",
+  "name": "图层 1127 拷贝",
+  "alphaAvg": 106,
+  "mean": "#929292",
+  "top": "#7A7A7A",
+  "mid": null,
+  "bottom": "#A9A9A9",
+  "left": "#7B7B7B",
+  "right": "#7D7D7D",
+  "edge": "#858585",
+  "dom": [
+   "#000000",
+   "#8A8A8A",
+   "#484848"
+  ]
+ },
+ {
+  "file": "41108b6668.png",
+  "size": "239x249",
+  "set": "(画布独立素材)",
+  "variant": "413213434 1",
+  "name": "413213434 1",
+  "alphaAvg": 176,
+  "mean": "#9B836B",
+  "top": "#AF8B54",
+  "mid": "#A09082",
+  "bottom": "#8F7B80",
+  "left": "#987B61",
+  "right": "#866147",
+  "edge": "#97795B",
+  "dom": [
+   "#000000",
+   "#EDD8B8",
+   "#3D2A26"
+  ]
+ },
+ {
+  "file": "414f2993d6.png",
+  "size": "94x87",
+  "set": "(画布独立素材)",
+  "variant": "小猫 1",
+  "name": "小猫 1",
+  "alphaAvg": 133,
+  "mean": "#8995E7",
+  "top": "#8596F2",
+  "mid": "#8195DF",
+  "bottom": "#9291E6",
+  "left": "#8D9BF5",
+  "right": "#9093F2",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#B2D0E2",
+   "#5457C4"
+  ]
+ },
+ {
+  "file": "44dc4c8783.png",
+  "size": "272x102",
+  "set": "(画布独立素材)",
+  "variant": "common_bg_bubble_04 1",
+  "name": "common_bg_bubble_04 1",
+  "alphaAvg": 121,
+  "mean": "#111235",
+  "top": "#292975",
+  "mid": "#0D0E2C",
+  "bottom": "#272870",
+  "left": "#151641",
+  "right": "#14153F",
+  "edge": null,
+  "dom": [
+   "#0C0D2A",
+   "#000000",
+   "#000101"
+  ]
+ },
+ {
+  "file": "4772a57ea4.png",
+  "size": "131x43",
+  "set": "(画布独立素材)",
+  "variant": "矩形 1204 1",
+  "name": "矩形 1204 1",
+  "alphaAvg": 219,
+  "mean": "#4A4AFF",
+  "top": "#4A4AFF",
+  "mid": "#4A4AFF",
+  "bottom": "#4A4AFF",
+  "left": "#4A4AFE",
+  "right": "#4A4AFE",
+  "edge": "#4A4AFF",
+  "dom": [
+   "#4A4AFF",
+   "#000000",
+   "#010103"
+  ]
+ },
+ {
+  "file": "47be21f53d.png",
+  "size": "168x40",
+  "set": "(画布独立素材)",
+  "variant": "Common_Bubble_03 1",
+  "name": "Common_Bubble_03 1",
+  "alphaAvg": 198,
+  "mean": "#1A2361",
+  "top": "#202973",
+  "mid": "#13174F",
+  "bottom": "#1F2E70",
+  "left": "#1C2468",
+  "right": "#19235E",
+  "edge": "#4F67E0",
+  "dom": [
+   "#0F123E",
+   "#4C8BE5",
+   "#000001"
+  ]
+ },
+ {
+  "file": "4a1cc22161.png",
+  "size": "96x61",
+  "set": "横向导航",
+  "variant": "导航类型=横向导航, 图标大小=大图标, 选中和未选中=已选中",
+  "name": "选中光效 1",
+  "alphaAvg": 63,
+  "mean": "#466DFD",
+  "top": null,
+  "mid": "#3856FD",
+  "bottom": "#5781FD",
+  "left": null,
+  "right": "#7BCAFF",
+  "edge": null,
+  "dom": [
+   "#0B1132",
+   "#000000",
+   "#3B5AB9"
+  ]
+ },
+ {
+  "file": "4a4154bd72.png",
+  "size": "87x87",
+  "set": "(画布独立素材)",
+  "variant": "SidekickNormal_Big",
+  "name": "SidekickNormal_Big",
+  "alphaAvg": 90,
+  "mean": "#7EE3EC",
+  "top": "#2BCCD8",
+  "mid": "#8FEEF3",
+  "bottom": "#86DDEC",
+  "left": "#8BD9EE",
+  "right": "#8BD8EF",
+  "edge": null,
+  "dom": [
+   "#ABF4F8",
+   "#000000",
+   "#030C0D"
+  ]
+ },
+ {
+  "file": "4f10ccded6.png",
+  "size": "152x14",
+  "set": "(画布独立素材)",
+  "variant": "common_hero_fgx 1",
+  "name": "common_hero_fgx 1",
+  "alphaAvg": 4,
+  "mean": "#FCFEFF",
+  "top": null,
+  "mid": null,
+  "bottom": null,
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#191A1A",
+   "#070707"
+  ]
+ },
+ {
+  "file": "4fa43df746.png",
+  "size": "30x29",
+  "set": "(画布独立素材)",
+  "variant": "组 646935313",
+  "name": "组 646935313",
+  "alphaAvg": 155,
+  "mean": "#72A9CF",
+  "top": "#7AC8F3",
+  "mid": "#7AC8F3",
+  "bottom": "#7890B0",
+  "left": "#7BC8F2",
+  "right": "#72BAE4",
+  "edge": "#7AC8F3",
+  "dom": [
+   "#000000",
+   "#79C6F0",
+   "#233F59"
+  ]
+ },
+ {
+  "file": "51a4704479.png",
+  "size": "128x176",
+  "set": "(画布独立素材)",
+  "variant": "FB_Bg_Icon 1",
+  "name": "FB_Bg_Icon 1",
+  "alphaAvg": 255,
+  "mean": "#426ECF",
+  "top": "#3B5ACC",
+  "mid": "#3E65C8",
+  "bottom": "#4C8EDC",
+  "left": "#476FCE",
+  "right": "#466ECD",
+  "edge": "#4362D0",
+  "dom": [
+   "#4273CD",
+   "#3656C9",
+   "#528FDC"
+  ]
+ },
+ {
+  "file": "546f8d6ae2.png",
+  "size": "128x300",
+  "set": "(画布独立素材)",
+  "variant": "common_bg_full_lineR 1",
+  "name": "common_bg_full_lineR 1",
+  "alphaAvg": 7,
+  "mean": "#6E61B3",
+  "top": "#4649A2",
+  "mid": "#6358AE",
+  "bottom": "#8A74C1",
+  "left": null,
+  "right": "#655EAD",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#403766",
+   "#151323"
+  ]
+ },
+ {
+  "file": "5628b4b629.png",
+  "size": "287x305",
+  "set": "(画布独立素材)",
+  "variant": "蓝",
+  "name": "蓝",
+  "alphaAvg": 116,
+  "mean": "#64727E",
+  "top": "#9B9AA2",
+  "mid": "#877861",
+  "bottom": "#374F79",
+  "left": "#2D416F",
+  "right": "#7287A0",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#9FB5AD",
+   "#32395A"
+  ]
+ },
+ {
+  "file": "5908ca471d.png",
+  "size": "89x36",
+  "set": "开关",
+  "variant": "开关开启和关闭状态=关闭",
+  "name": "组 9366 拷贝 1",
+  "alphaAvg": 142,
+  "mean": "#4F547F",
+  "top": "#515782",
+  "mid": "#464A79",
+  "bottom": "#4A5076",
+  "left": "#8D99C1",
+  "right": "#212151",
+  "edge": null,
+  "dom": [
+   "#111129",
+   "#8F9CC5",
+   "#020102"
+  ]
+ },
+ {
+  "file": "597e7a3ead.png",
+  "size": "195x243",
+  "set": "(画布独立素材)",
+  "variant": "后会有期 1",
+  "name": "后会有期 1",
+  "alphaAvg": 194,
+  "mean": "#A5A3AC",
+  "top": "#DBD6D3",
+  "mid": "#AAAEBF",
+  "bottom": "#747C9C",
+  "left": "#69564B",
+  "right": "#897975",
+  "edge": "#A79A92",
+  "dom": [
+   "#000001",
+   "#FFFFFF",
+   "#3A374B"
+  ]
+ },
+ {
+  "file": "5eb3daeb19.png",
+  "size": "28x25",
+  "set": "展开收起",
+  "variant": "展开收起箭头=向上收起, 发光和不发光=发光",
+  "name": "组 485 2",
+  "alphaAvg": 72,
+  "mean": "#5AA0FF",
+  "top": "#1D7DFF",
+  "mid": "#85B9FF",
+  "bottom": "#1D7DFF",
+  "left": "#348AFF",
+  "right": "#4A97FF",
+  "edge": null,
+  "dom": [
+   "#082142",
+   "#000102",
+   "#7F9CC2"
+  ]
+ },
+ {
+  "file": "5fecd6b7ac.png",
+  "size": "77x77",
+  "set": "(画布独立素材)",
+  "variant": "3232323333",
+  "name": "3232323333",
+  "alphaAvg": 104,
+  "mean": "#E59CE8",
+  "top": "#D577D5",
+  "mid": "#E8A6F1",
+  "bottom": "#E799CF",
+  "left": "#E798E9",
+  "right": "#E496E6",
+  "edge": null,
+  "dom": [
+   "#F2B9FA",
+   "#010001",
+   "#754977"
+  ]
+ },
+ {
+  "file": "60a6008dba.png",
+  "size": "20x22",
+  "set": "(画布独立素材)",
+  "variant": "组 1827 拷贝 7",
+  "name": "组 1827 拷贝 7",
+  "alphaAvg": 146,
+  "mean": "#94C4D4",
+  "top": "#80C1E5",
+  "mid": "#80B0BF",
+  "bottom": "#C6E5E7",
+  "left": "#698B94",
+  "right": "#73A3B7",
+  "edge": null,
+  "dom": [
+   "#000001",
+   "#B5F3FE",
+   "#8FC8E0"
+  ]
+ },
+ {
+  "file": "60fc7a2ac9.png",
+  "size": "38x36",
+  "set": "开关",
+  "variant": "开关开启和关闭状态=开启",
+  "name": "组 9360 1",
+  "alphaAvg": 199,
+  "mean": "#537BF2",
+  "top": "#618FFF",
+  "mid": "#4867FF",
+  "bottom": "#5B87E1",
+  "left": "#689BE6",
+  "right": "#68A6EE",
+  "edge": "#74ACFF",
+  "dom": [
+   "#4867FF",
+   "#000000",
+   "#78BDFF"
+  ]
+ },
+ {
+  "file": "6392e308dc.png",
+  "size": "36x32",
+  "set": "(画布独立素材)",
+  "variant": "TeamHall_Icon_FiveRows 1",
+  "name": "TeamHall_Icon_FiveRows 1",
+  "alphaAvg": 100,
+  "mean": "#7699BD",
+  "top": "#6F91B5",
+  "mid": "#799DC1",
+  "bottom": "#7598BC",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#AED4FC",
+   "#000000",
+   "#010406"
+  ]
+ },
+ {
+  "file": "66deb7f2f1.png",
+  "size": "19x22",
+  "set": "(画布独立素材)",
+  "variant": "形状 6 拷贝 5",
+  "name": "形状 6 拷贝 5",
+  "alphaAvg": 130,
+  "mean": "#C45E59",
+  "top": "#9C2F2C",
+  "mid": "#DD6761",
+  "bottom": "#C87F78",
+  "left": "#924844",
+  "right": "#C15651",
+  "edge": null,
+  "dom": [
+   "#F3837C",
+   "#000000",
+   "#A0413E"
+  ]
+ },
+ {
+  "file": "6ad89e2dac.png",
+  "size": "82x82",
+  "set": "下载进度",
+  "variant": "状态=未下载",
+  "name": "icon",
+  "alphaAvg": 150,
+  "mean": "#272F6A",
+  "top": "#202960",
+  "mid": "#313876",
+  "bottom": "#21295F",
+  "left": "#253278",
+  "right": "#223174",
+  "edge": "#2548A7",
+  "dom": [
+   "#151632",
+   "#000102",
+   "#3B4B9F"
+  ]
+ },
+ {
+  "file": "6b4dc93c1b.png",
+  "size": "247x251",
+  "set": "(画布独立素材)",
+  "variant": "貂蝉 2（用这个） 拷贝 1",
+  "name": "貂蝉 2（用这个） 拷贝 1",
+  "alphaAvg": 75,
+  "mean": "#AA926A",
+  "top": "#9D845F",
+  "mid": "#BA9F74",
+  "bottom": "#9B8763",
+  "left": "#9C8661",
+  "right": "#9F8863",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#E7C690",
+   "#393124"
+  ]
+ },
+ {
+  "file": "6bb2f9c37f.png",
+  "size": "1000x1000",
+  "set": "标题-按钮",
+  "variant": "Property 1=设置",
+  "name": "image 1",
+  "alphaAvg": 93,
+  "mean": "#FFFFFF",
+  "top": "#FFFFFF",
+  "mid": "#FFFFFF",
+  "bottom": "#FFFFFF",
+  "left": "#FFFFFF",
+  "right": "#FFFFFF",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#FFFFFF",
+   "#ACACAC"
+  ]
+ },
+ {
+  "file": "6c242874fb.png",
+  "size": "144x64",
+  "set": "(画布独立素材)",
+  "variant": "Common_SystemTip_LineDownTexture 1",
+  "name": "Common_SystemTip_LineDownTexture 1",
+  "alphaAvg": 5,
+  "mean": "#5C6AC1",
+  "top": null,
+  "mid": "#5C6AC1",
+  "bottom": "#5C6AC1",
+  "left": null,
+  "right": "#5C6AC1",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#1C203A",
+   "#0D0F1B"
+  ]
+ },
+ {
+  "file": "6ea03382b5.png",
+  "size": "81x46",
+  "set": "按钮",
+  "variant": "按钮类型=二级按钮, 颜色=蓝色, 按钮状态=默认状态",
+  "name": "Rectangle",
+  "alphaAvg": 240,
+  "mean": "#3F58EF",
+  "top": "#3C57F0",
+  "mid": "#3E50ED",
+  "bottom": "#4565F5",
+  "left": "#3857EB",
+  "right": "#4053EE",
+  "edge": "#3C85FC",
+  "dom": [
+   "#3D4FED",
+   "#4053ED",
+   "#445FF2"
+  ]
+ },
+ {
+  "file": "6fbda1bf19.png",
+  "size": "234x302",
+  "set": "(画布独立素材)",
+  "variant": "春节狐狸待机",
+  "name": "春节狐狸待机",
+  "alphaAvg": 155,
+  "mean": "#D4B9A5",
+  "top": "#DFB496",
+  "mid": "#DAC3B1",
+  "bottom": "#CEB195",
+  "left": "#7F6161",
+  "right": "#D5CCC6",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#F4E2C0",
+   "#CAB3AF"
+  ]
+ },
+ {
+  "file": "71b90eaf7c.png",
+  "size": "34x34",
+  "set": "红点",
+  "variant": "提示黄点的不同类型=提示黄点, Property 2=活动侧小黄点",
+  "name": "hd_huodong2 1",
+  "alphaAvg": 32,
+  "mean": "#B38A33",
+  "top": null,
+  "mid": "#C5A04B",
+  "bottom": null,
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#3A2805",
+   "#0A0701"
+  ]
+ },
+ {
+  "file": "74c64a8add.png",
+  "size": "90x78",
+  "set": "(画布独立素材)",
+  "variant": "组 9359 1",
+  "name": "组 9359 1",
+  "alphaAvg": 48,
+  "mean": "#98D6F4",
+  "top": "#1AF8FF",
+  "mid": "#A5D7F6",
+  "bottom": "#C097DD",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#010303",
+   "#071315"
+  ]
+ },
+ {
+  "file": "76d641e75c.png",
+  "size": "244x152",
+  "set": "(画布独立素材)",
+  "variant": "Common_Bg_Mask 1",
+  "name": "Common_Bg_Mask 1",
+  "alphaAvg": 92,
+  "mean": "#111032",
+  "top": "#0D0E21",
+  "mid": "#0F0C3E",
+  "bottom": "#0D0A3D",
+  "left": "#181641",
+  "right": "#0D0D1B",
+  "edge": "#0D0E1B",
+  "dom": [
+   "#000000",
+   "#070616",
+   "#151338"
+  ]
+ },
+ {
+  "file": "772e8cd1e6.png",
+  "size": "217x234",
+  "set": "(画布独立素材)",
+  "variant": "13413241234 1",
+  "name": "13413241234 1",
+  "alphaAvg": 189,
+  "mean": "#B69F9B",
+  "top": "#AC988E",
+  "mid": "#BEB6BA",
+  "bottom": "#B88684",
+  "left": "#A2968C",
+  "right": "#9E6944",
+  "edge": null,
+  "dom": [
+   "#F9DAD2",
+   "#000000",
+   "#BABDBA"
+  ]
+ },
+ {
+  "file": "7cd347ee2e.png",
+  "size": "192x64",
+  "set": "(画布独立素材)",
+  "variant": "common_title_first 1",
+  "name": "common_title_first 1",
+  "alphaAvg": 27,
+  "mean": "#FFD553",
+  "top": null,
+  "mid": "#FFD553",
+  "bottom": null,
+  "left": "#FFD553",
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#0B0A04",
+   "#030301",
+   "#57491C"
+  ]
+ },
+ {
+  "file": "7db128dd80.png",
+  "size": "148x44",
+  "set": "(画布独立素材)",
+  "variant": "Common_SystemTip_LineUpTexture1 1",
+  "name": "Common_SystemTip_LineUpTexture1 1",
+  "alphaAvg": 8,
+  "mean": "#5C6AC1",
+  "top": "#5C6AC1",
+  "mid": "#5C6AC1",
+  "bottom": "#5C6AC1",
+  "left": null,
+  "right": "#5C6AC1",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#1D213C",
+   "#0E111E"
+  ]
+ },
+ {
+  "file": "86902c0647.png",
+  "size": "500x210",
+  "set": "(画布独立素材)",
+  "variant": "亥牙次元突破播报形态一（击杀） 1",
+  "name": "亥牙次元突破播报形态一（击杀） 1",
+  "alphaAvg": 94,
+  "mean": "#527498",
+  "top": "#438BBB",
+  "mid": "#517395",
+  "bottom": "#63A2C7",
+  "left": "#3F69A0",
+  "right": "#4689CF",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#11182C",
+   "#6F98B2"
+  ]
+ },
+ {
+  "file": "87105807ef.png",
+  "size": "81x84",
+  "set": "(画布独立素材)",
+  "variant": "七夕戳戳256_版本1 1 1",
+  "name": "七夕戳戳256_版本1 1 1",
+  "alphaAvg": 80,
+  "mean": "#6F9D9C",
+  "top": "#6AB5AF",
+  "mid": "#678F92",
+  "bottom": "#74BDBA",
+  "left": "#9EE4DF",
+  "right": "#A8DFDB",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#162222",
+   "#678586"
+  ]
+ },
+ {
+  "file": "8839a0e6ea.png",
+  "size": "119x141",
+  "set": "(画布独立素材)",
+  "variant": "图层 29447",
+  "name": "图层 29447",
+  "alphaAvg": 120,
+  "mean": "#988696",
+  "top": "#837580",
+  "mid": "#91788E",
+  "bottom": "#967B91",
+  "left": "#F6EBCE",
+  "right": "#E5D1DB",
+  "edge": "#7C6474",
+  "dom": [
+   "#000000",
+   "#4B4354",
+   "#B09AA9"
+  ]
+ },
+ {
+  "file": "88c1ed7fba.png",
+  "size": "196x428",
+  "set": "(画布独立素材)",
+  "variant": "common_hero_preSelect_on 1",
+  "name": "common_hero_preSelect_on 1",
+  "alphaAvg": 136,
+  "mean": "#4955D6",
+  "top": "#4D4CC4",
+  "mid": "#425DE7",
+  "bottom": "#4D4CC5",
+  "left": "#4E62E5",
+  "right": "#4D65EB",
+  "edge": "#4D4BC2",
+  "dom": [
+   "#272766",
+   "#323FA4",
+   "#2D3489"
+  ]
+ },
+ {
+  "file": "89730e0bac-14ac36.png",
+  "size": "128x32",
+  "set": "(画布独立素材)",
+  "variant": "Icon_CompetitiveRace_6_1",
+  "name": "Icon_CompetitiveRace_6_1",
+  "alphaAvg": 20,
+  "mean": "#B18E51",
+  "top": null,
+  "mid": "#A2804F",
+  "bottom": "#96753B",
+  "left": "#A0733C",
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#8A5B31",
+   "#FAE890"
+  ]
+ },
+ {
+  "file": "8a27acba0a.png",
+  "size": "256x241",
+  "set": "(画布独立素材)",
+  "variant": "组 183 1",
+  "name": "组 183 1",
+  "alphaAvg": 110,
+  "mean": "#74777E",
+  "top": "#565F6F",
+  "mid": "#746D6E",
+  "bottom": "#8B8887",
+  "left": "#5B7594",
+  "right": "#748894",
+  "edge": "#ADB7C1",
+  "dom": [
+   "#000000",
+   "#383C49",
+   "#8D8E85"
+  ]
+ },
+ {
+  "file": "8a7ac17788.png",
+  "size": "194x42",
+  "set": "(画布独立素材)",
+  "variant": "符文 1",
+  "name": "符文 1",
+  "alphaAvg": 171,
+  "mean": "#28265C",
+  "top": "#2D2D6C",
+  "mid": "#241E4B",
+  "bottom": "#2C2C69",
+  "left": "#28255B",
+  "right": "#28255A",
+  "edge": "#4B62E1",
+  "dom": [
+   "#191535",
+   "#35459E",
+   "#000000"
+  ]
+ },
+ {
+  "file": "8e198c3649.png",
+  "size": "71x75",
+  "set": "(画布独立素材)",
+  "variant": "256_版本1 (1) 1 1",
+  "name": "256_版本1 (1) 1 1",
+  "alphaAvg": 170,
+  "mean": "#967BB4",
+  "top": "#986BA6",
+  "mid": "#AC97C1",
+  "bottom": "#7F5FAD",
+  "left": "#8E7298",
+  "right": "#BA6A97",
+  "edge": null,
+  "dom": [
+   "#A366CD",
+   "#000000",
+   "#A3B5B5"
+  ]
+ },
+ {
+  "file": "8fdfe82e5d.png",
+  "size": "95x90",
+  "set": "(画布独立素材)",
+  "variant": "菜狗戳戳道具图标256 1",
+  "name": "菜狗戳戳道具图标256 1",
+  "alphaAvg": 112,
+  "mean": "#E9C979",
+  "top": "#FCB84B",
+  "mid": "#CDCE7A",
+  "bottom": "#FEB552",
+  "left": "#FFB55C",
+  "right": "#FFD4A0",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#180F03",
+   "#927835"
+  ]
+ },
+ {
+  "file": "935054f61e.png",
+  "size": "56x67",
+  "set": "(画布独立素材)",
+  "variant": "组 646935347",
+  "name": "组 646935347",
+  "alphaAvg": 104,
+  "mean": "#A6727E",
+  "top": "#D96B78",
+  "mid": "#F493C0",
+  "bottom": "#706755",
+  "left": "#A77899",
+  "right": "#A97797",
+  "edge": "#F49099",
+  "dom": [
+   "#000000",
+   "#B37183",
+   "#6F2E47"
+  ]
+ },
+ {
+  "file": "93839dfbb6.png",
+  "size": "236x21",
+  "set": "(画布独立素材)",
+  "variant": "图层 563 拷贝 1",
+  "name": "图层 563 拷贝 1",
+  "alphaAvg": 44,
+  "mean": "#887733",
+  "top": "#77682E",
+  "mid": "#8B792B",
+  "bottom": null,
+  "left": "#BCA346",
+  "right": "#63562B",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#87752A",
+   "#695B2B"
+  ]
+ },
+ {
+  "file": "941467fb7c.png",
+  "size": "24x37",
+  "set": "(画布独立素材)",
+  "variant": "图层 10384 拷贝 1",
+  "name": "图层 10384 拷贝 1",
+  "alphaAvg": 123,
+  "mean": "#7FA3C7",
+  "top": "#86AACF",
+  "mid": "#8DB2D7",
+  "bottom": "#6F92B5",
+  "left": "#112E4B",
+  "right": "#537496",
+  "edge": "#112E4B",
+  "dom": [
+   "#B0D7FF",
+   "#000000",
+   "#040A11"
+  ]
+ },
+ {
+  "file": "9aa7897f59.png",
+  "size": "23x22",
+  "set": "(画布独立素材)",
+  "variant": "图层 3186 1",
+  "name": "图层 3186 1",
+  "alphaAvg": 78,
+  "mean": "#A3BBFF",
+  "top": "#A3BBFF",
+  "mid": "#A3BBFF",
+  "bottom": "#A3BBFF",
+  "left": null,
+  "right": "#A3BBFF",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#A3BBFF",
+   "#6D7DAA"
+  ]
+ },
+ {
+  "file": "9ceede8a7f.png",
+  "size": "21x21",
+  "set": "关闭",
+  "variant": "关闭图标大小=小按钮",
+  "name": "矩形 9732 拷贝 20 1",
+  "alphaAvg": 110,
+  "mean": "#FFFFFF",
+  "top": "#FFFFFF",
+  "mid": "#FFFFFF",
+  "bottom": "#FFFFFF",
+  "left": null,
+  "right": "#FFFFFF",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#FFFFFF",
+   "#383838"
+  ]
+ },
+ {
+  "file": "9d3cd7d332.png",
+  "size": "58x69",
+  "set": "(画布独立素材)",
+  "variant": "组 646935346",
+  "name": "组 646935346",
+  "alphaAvg": 88,
+  "mean": "#B1918E",
+  "top": "#C3989B",
+  "mid": "#CDA350",
+  "bottom": "#8B7350",
+  "left": "#C1A6A2",
+  "right": "#B590A9",
+  "edge": "#D1B78D",
+  "dom": [
+   "#000000",
+   "#C4A4A1",
+   "#664654"
+  ]
+ },
+ {
+  "file": "9ecaece0e7.png",
+  "size": "301x463",
+  "set": "(画布独立素材)",
+  "variant": "组 1 拷贝 8 1",
+  "name": "组 1 拷贝 8 1",
+  "alphaAvg": 253,
+  "mean": "#94B5AA",
+  "top": "#AFBB80",
+  "mid": "#A0BFD1",
+  "bottom": "#5F92D5",
+  "left": "#9CCB93",
+  "right": "#6E968B",
+  "edge": "#5D907F",
+  "dom": [
+   "#446D9F",
+   "#9FD2C0",
+   "#EAD46C"
+  ]
+ },
+ {
+  "file": "9f206e0b01.png",
+  "size": "30x63",
+  "set": "箭头",
+  "variant": "箭头图标大小=新手教学弹窗左右切换箭头",
+  "name": "左 拷贝 1",
+  "alphaAvg": 68,
+  "mean": "#D3BD7E",
+  "top": "#B09A5E",
+  "mid": "#DAC586",
+  "bottom": "#E1CB8B",
+  "left": null,
+  "right": "#D2BC80",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#B5A065",
+   "#D2BC7F"
+  ]
+ },
+ {
+  "file": "9f6211bd38.png",
+  "size": "40x160",
+  "set": "(画布独立素材)",
+  "variant": "Common_bottom_mask 1",
+  "name": "Common_bottom_mask 1",
+  "alphaAvg": 139,
+  "mean": "#23225C",
+  "top": "#23225C",
+  "mid": "#23225C",
+  "bottom": "#23225C",
+  "left": "#23225C",
+  "right": "#23225C",
+  "edge": null,
+  "dom": [
+   "#12112F",
+   "#1C1B4A",
+   "#06050F"
+  ]
+ },
+ {
+  "file": "9f635ac55f.png",
+  "size": "4x358",
+  "set": "(画布独立素材)",
+  "variant": "TeamHall_Mask_Up 1",
+  "name": "TeamHall_Mask_Up 1",
+  "alphaAvg": 81,
+  "mean": "#0D0E1B",
+  "top": "#0D0E1B",
+  "mid": "#0D0E1B",
+  "bottom": null,
+  "left": "#0D0E1B",
+  "right": "#0D0E1B",
+  "edge": "#0D0D1B",
+  "dom": [
+   "#07070E",
+   "#06070D",
+   "#000000"
+  ]
+ },
+ {
+  "file": "a015cb25ef.png",
+  "size": "112x44",
+  "set": "(画布独立素材)",
+  "variant": "HeroSelect_Bp_DropSelect 1",
+  "name": "HeroSelect_Bp_DropSelect 1",
+  "alphaAvg": 243,
+  "mean": "#2A38AB",
+  "top": "#2A38AC",
+  "mid": "#2B39AC",
+  "bottom": "#2B39AD",
+  "left": "#2A38AB",
+  "right": "#2936A4",
+  "edge": "#2A38AB",
+  "dom": [
+   "#2A38AB",
+   "#2D3DB5",
+   "#2A38A9"
+  ]
+ },
+ {
+  "file": "a08e207330.png",
+  "size": "27x30",
+  "set": "(画布独立素材)",
+  "variant": "common_Icon_DownLoad 1",
+  "name": "common_Icon_DownLoad 1",
+  "alphaAvg": 99,
+  "mean": "#5559B7",
+  "top": "#5559B7",
+  "mid": "#5559B7",
+  "bottom": "#5559B7",
+  "left": "#5559B7",
+  "right": "#5559B7",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#5559B7",
+   "#191B37"
+  ]
+ },
+ {
+  "file": "a3f1a97092.png",
+  "size": "47x47",
+  "set": "关闭",
+  "variant": "关闭图标大小=大按钮",
+  "name": "X 33334",
+  "alphaAvg": 58,
+  "mean": "#B49C64",
+  "top": "#D6BD70",
+  "mid": "#AE9762",
+  "bottom": "#A48D5E",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#A68F5F",
+   "#C1A968"
+  ]
+ },
+ {
+  "file": "a93f70765f.png",
+  "size": "108x63",
+  "set": "(画布独立素材)",
+  "variant": "组 9386333 1",
+  "name": "组 9386333 1",
+  "alphaAvg": 47,
+  "mean": "#4970FD",
+  "top": null,
+  "mid": "#3856FD",
+  "bottom": "#577FFC",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#050716",
+   "#334D95"
+  ]
+ },
+ {
+  "file": "aa01003988.png",
+  "size": "23x43",
+  "set": "箭头",
+  "variant": "箭头图标大小=侧屏浮窗展开箭头",
+  "name": "图层 6020 1",
+  "alphaAvg": 77,
+  "mean": "#A4925F",
+  "top": "#AF995C",
+  "mid": "#A49361",
+  "bottom": "#706443",
+  "left": "#B8A36A",
+  "right": "#A18F5E",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#C0AA6D",
+   "#9B8855"
+  ]
+ },
+ {
+  "file": "ad592a1067.png",
+  "size": "500x250",
+  "set": "(画布独立素材)",
+  "variant": "亥牙次元突破播报形态二（击杀） 1",
+  "name": "亥牙次元突破播报形态二（击杀） 1",
+  "alphaAvg": 82,
+  "mean": "#753944",
+  "top": "#A2292A",
+  "mid": "#714550",
+  "bottom": "#95343F",
+  "left": "#862639",
+  "right": "#92192C",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#2D1219",
+   "#93555D"
+  ]
+ },
+ {
+  "file": "b15048ed39.png",
+  "size": "127x92",
+  "set": "(画布独立素材)",
+  "variant": "图层 15 1",
+  "name": "图层 15 1",
+  "alphaAvg": 193,
+  "mean": "#909DB1",
+  "top": "#63798E",
+  "mid": "#ADCCEE",
+  "bottom": "#70676D",
+  "left": "#BCAE8D",
+  "right": "#9B8B77",
+  "edge": "#BBA78F",
+  "dom": [
+   "#000000",
+   "#9CA9C2",
+   "#435C86"
+  ]
+ },
+ {
+  "file": "b5b0e93f88.png",
+  "size": "23x23",
+  "set": "(画布独立素材)",
+  "variant": "椭圆 51 拷贝 7",
+  "name": "椭圆 51 拷贝 7",
+  "alphaAvg": 136,
+  "mean": "#BD9C6C",
+  "top": "#AF7E51",
+  "mid": "#CBA672",
+  "bottom": "#B8AD7D",
+  "left": "#A28259",
+  "right": "#C6A370",
+  "edge": null,
+  "dom": [
+   "#010100",
+   "#F3C98B",
+   "#B59061"
+  ]
+ },
+ {
+  "file": "b5e58d7c79.png",
+  "size": "34x31",
+  "set": "(画布独立素材)",
+  "variant": "组 351 1",
+  "name": "组 351 1",
+  "alphaAvg": 93,
+  "mean": "#7DA1C5",
+  "top": "#6B8DB1",
+  "mid": "#8BB0D5",
+  "bottom": "#7093B6",
+  "left": "#7093B6",
+  "right": "#80A4C8",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#B0D7FF",
+   "#010304"
+  ]
+ },
+ {
+  "file": "b5feb17e16.png",
+  "size": "232x64",
+  "set": "(画布独立素材)",
+  "variant": "Common_Tab_2Lv_Bg_Select 1",
+  "name": "Common_Tab_2Lv_Bg_Select 1",
+  "alphaAvg": 26,
+  "mean": "#3974FE",
+  "top": null,
+  "mid": "#367AFE",
+  "bottom": null,
+  "left": "#3C6AF4",
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#000001",
+   "#020308"
+  ]
+ },
+ {
+  "file": "b6d0b92cb2.png",
+  "size": "192x60",
+  "set": "(画布独立素材)",
+  "variant": "Title_Bg2 1",
+  "name": "Title_Bg2 1",
+  "alphaAvg": 28,
+  "mean": "#FFA92D",
+  "top": null,
+  "mid": "#FFA92D",
+  "bottom": "#FFA92D",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#191004",
+   "#040301"
+  ]
+ },
+ {
+  "file": "b6e320daae.png",
+  "size": "20x44",
+  "set": "(画布独立素材)",
+  "variant": "Common_Bg_Tips_Lv3_Center_Top 1",
+  "name": "Common_Bg_Tips_Lv3_Center_Top 1",
+  "alphaAvg": 181,
+  "mean": "#151642",
+  "top": "#2C2C7C",
+  "mid": "#0D0E2C",
+  "bottom": "#18194A",
+  "left": "#343491",
+  "right": "#0D0E2C",
+  "edge": null,
+  "dom": [
+   "#0C0D2A",
+   "#000001",
+   "#2F3085"
+  ]
+ },
+ {
+  "file": "b76b068db1.png",
+  "size": "227x48",
+  "set": "(画布独立素材)",
+  "variant": "矩形 4773 1",
+  "name": "矩形 4773 1",
+  "alphaAvg": 203,
+  "mean": "#0D0E2C",
+  "top": "#0D0E2C",
+  "mid": "#0D0E2C",
+  "bottom": "#0D0E2C",
+  "left": "#0D0E2C",
+  "right": "#0D0E2C",
+  "edge": "#0D0E2C",
+  "dom": [
+   "#0C0D2A",
+   "#000000",
+   "#0C0D28"
+  ]
+ },
+ {
+  "file": "b8f0480c3d.png",
+  "size": "431x466",
+  "set": "(画布独立素材)",
+  "variant": "221 1",
+  "name": "221 1",
+  "alphaAvg": 153,
+  "mean": "#B2D6F0",
+  "top": "#B8DAF3",
+  "mid": "#B2D7F1",
+  "bottom": "#BADCF4",
+  "left": "#216EA7",
+  "right": "#AED0E9",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#B9E0FA",
+   "#E1F3FE"
+  ]
+ },
+ {
+  "file": "bc206ee35a.png",
+  "size": "146x142",
+  "set": "(画布独立素材)",
+  "variant": "出现_1 1",
+  "name": "出现_1 1",
+  "alphaAvg": 61,
+  "mean": "#968B49",
+  "top": "#3A2A0C",
+  "mid": "#B2B266",
+  "bottom": "#3B2A0C",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#080602",
+   "#DFE490"
+  ]
+ },
+ {
+  "file": "bd1ee68a46.png",
+  "size": "255x232",
+  "set": "(画布独立素材)",
+  "variant": "朵莉亚 拷贝 1",
+  "name": "朵莉亚 拷贝 1",
+  "alphaAvg": 83,
+  "mean": "#AC936B",
+  "top": "#9A815D",
+  "mid": "#BA9F74",
+  "bottom": "#9B8763",
+  "left": "#8E7957",
+  "right": "#96815E",
+  "edge": "#877151",
+  "dom": [
+   "#000000",
+   "#E8C790",
+   "#AC936A"
+  ]
+ },
+ {
+  "file": "c05f3fb57d.png",
+  "size": "120x176",
+  "set": "(画布独立素材)",
+  "variant": "HeroSelect_Bp_DropBg 1",
+  "name": "HeroSelect_Bp_DropBg 1",
+  "alphaAvg": 194,
+  "mean": "#241E4B",
+  "top": "#241E4B",
+  "mid": "#241E4B",
+  "bottom": "#241E4B",
+  "left": "#241E4B",
+  "right": "#241E4B",
+  "edge": "#241E4B",
+  "dom": [
+   "#1F1A40",
+   "#000000",
+   "#000101"
+  ]
+ },
+ {
+  "file": "c2ae956e3c.png",
+  "size": "24x40",
+  "set": "(画布独立素材)",
+  "variant": "Common_Icon_Arrow 1",
+  "name": "Common_Icon_Arrow 1",
+  "alphaAvg": 53,
+  "mean": "#7295B9",
+  "top": "#85AACF",
+  "mid": "#6D90B4",
+  "bottom": "#85AACF",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#010406",
+   "#ABD2F9"
+  ]
+ },
+ {
+  "file": "c8b0e1396d.png",
+  "size": "28x32",
+  "set": "(画布独立素材)",
+  "variant": "Icon_CompetitiveRace_21",
+  "name": "Icon_CompetitiveRace_21",
+  "alphaAvg": 99,
+  "mean": "#C7A672",
+  "top": "#A1734B",
+  "mid": "#CFA974",
+  "bottom": "#CDC38C",
+  "left": "#A78157",
+  "right": "#BB9464",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#EFCB8C",
+   "#070604"
+  ]
+ },
+ {
+  "file": "c8e523c9f4.png",
+  "size": "248x244",
+  "set": "(画布独立素材)",
+  "variant": "狄仁杰 拷贝 1",
+  "name": "狄仁杰 拷贝 1",
+  "alphaAvg": 72,
+  "mean": "#AC946B",
+  "top": "#B6996E",
+  "mid": "#B79D72",
+  "bottom": "#95815F",
+  "left": "#947E5C",
+  "right": "#95805D",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#E6C48E",
+   "#524734"
+  ]
+ },
+ {
+  "file": "c9e60d05ea.png",
+  "size": "96x97",
+  "set": "(画布独立素材)",
+  "variant": "S34战令魔法学院戳戳-256 1",
+  "name": "S34战令魔法学院戳戳-256 1",
+  "alphaAvg": 104,
+  "mean": "#B65851",
+  "top": "#C25D56",
+  "mid": "#B75550",
+  "bottom": "#B9584C",
+  "left": "#E48B89",
+  "right": "#C06461",
+  "edge": "#F7A682",
+  "dom": [
+   "#010000",
+   "#5D2222",
+   "#B3695D"
+  ]
+ },
+ {
+  "file": "c9f1fbb21f.png",
+  "size": "156x37",
+  "set": "(画布独立素材)",
+  "variant": "图层 672 1",
+  "name": "图层 672 1",
+  "alphaAvg": 61,
+  "mean": "#F4526C",
+  "top": "#F4526C",
+  "mid": "#F4526C",
+  "bottom": "#F4526C",
+  "left": "#F4526C",
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#A43749",
+   "#000000",
+   "#3D151B"
+  ]
+ },
+ {
+  "file": "c9f99b28e5.png",
+  "size": "156x38",
+  "set": "(画布独立素材)",
+  "variant": "三角形 661 拷贝 5 1",
+  "name": "三角形 661 拷贝 5 1",
+  "alphaAvg": 63,
+  "mean": "#F55670",
+  "top": "#F5546E",
+  "mid": "#F55670",
+  "bottom": "#F55771",
+  "left": "#F4526C",
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#AE3F51",
+   "#3A131A",
+   "#0A0304"
+  ]
+ },
+ {
+  "file": "cc62739cec.png",
+  "size": "478x464",
+  "set": "(画布独立素材)",
+  "variant": "图层 19 74",
+  "name": "图层 19 74",
+  "alphaAvg": 186,
+  "mean": "#8F4043",
+  "top": "#A16B63",
+  "mid": "#B44648",
+  "bottom": "#501C23",
+  "left": "#96404E",
+  "right": "#5C3146",
+  "edge": "#62446D",
+  "dom": [
+   "#812B35",
+   "#000000",
+   "#611318"
+  ]
+ },
+ {
+  "file": "cd2a816561.png",
+  "size": "176x148",
+  "set": "(画布独立素材)",
+  "variant": "TeamHall_Bg_QuickSend 1",
+  "name": "TeamHall_Bg_QuickSend 1",
+  "alphaAvg": 242,
+  "mean": "#101134",
+  "top": "#101137",
+  "mid": "#0D0E2C",
+  "bottom": "#111437",
+  "left": "#11123B",
+  "right": "#11123D",
+  "edge": "#191A56",
+  "dom": [
+   "#0C0D2A",
+   "#3F45CE",
+   "#191E6D"
+  ]
+ },
+ {
+  "file": "cf7f876531.png",
+  "size": "118x156",
+  "set": "(画布独立素材)",
+  "variant": "图层 1105",
+  "name": "图层 1105",
+  "alphaAvg": 140,
+  "mean": "#BD8D90",
+  "top": "#D78E98",
+  "mid": "#C0958C",
+  "bottom": "#94728F",
+  "left": "#D7749C",
+  "right": "#93847F",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#E8CAB9",
+   "#A46672"
+  ]
+ },
+ {
+  "file": "d1f7c4782f.png",
+  "size": "63x63",
+  "set": "(画布独立素材)",
+  "variant": "305960 1",
+  "name": "305960 1",
+  "alphaAvg": 186,
+  "mean": "#6F5B5C",
+  "top": "#312839",
+  "mid": "#866D69",
+  "bottom": "#614B47",
+  "left": "#50453D",
+  "right": "#69615D",
+  "edge": "#0F1226",
+  "dom": [
+   "#775B5C",
+   "#010102",
+   "#BDA193"
+  ]
+ },
+ {
+  "file": "d4d0b0d05f.png",
+  "size": "87x77",
+  "set": "(画布独立素材)",
+  "variant": "recharge_lv3",
+  "name": "recharge_lv3",
+  "alphaAvg": 171,
+  "mean": "#4A8EC0",
+  "top": "#5385B9",
+  "mid": "#4CA4D8",
+  "bottom": "#3A596E",
+  "left": "#3F82C3",
+  "right": "#5584AE",
+  "edge": "#81A7C4",
+  "dom": [
+   "#3E83C2",
+   "#000000",
+   "#6DC3EA"
+  ]
+ },
+ {
+  "file": "d4e974ff57.png",
+  "size": "45x32",
+  "set": "横向导航",
+  "variant": "导航类型=横向导航, 图标大小=大图标, 选中和未选中=未选中",
+  "name": "形状 23 1",
+  "alphaAvg": 57,
+  "mean": "#4893EE",
+  "top": null,
+  "mid": "#3A89EB",
+  "bottom": "#59A2F0",
+  "left": null,
+  "right": "#3A89EB",
+  "edge": null,
+  "dom": [
+   "#0A1728",
+   "#3969A0",
+   "#020407"
+  ]
+ },
+ {
+  "file": "d5e9257e6d.png",
+  "size": "110x54",
+  "set": "按钮",
+  "variant": "按钮类型=一级按钮, 颜色=蓝色, 按钮状态=置灰状态",
+  "name": "Rectangle",
+  "alphaAvg": 241,
+  "mean": "#8A8B98",
+  "top": "#838491",
+  "mid": "#898A98",
+  "bottom": "#9797A4",
+  "left": "#8A8B99",
+  "right": "#7C7E8B",
+  "edge": "#9394A0",
+  "dom": [
+   "#8C8D9B",
+   "#7C7D8A",
+   "#A0A1AE"
+  ]
+ },
+ {
+  "file": "d80c37d20b.png",
+  "size": "141x183",
+  "set": "(画布独立素材)",
+  "variant": "13412322222",
+  "name": "13412322222",
+  "alphaAvg": 98,
+  "mean": "#DFA4B5",
+  "top": "#EEAAC1",
+  "mid": "#CC9C9C",
+  "bottom": "#FAA2E1",
+  "left": "#F89DD0",
+  "right": "#F4A9CF",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#CDB0A7",
+   "#77495B"
+  ]
+ },
+ {
+  "file": "d8a42f61c6.png",
+  "size": "1137x102",
+  "set": "(画布独立素材)",
+  "variant": "toast提示 1",
+  "name": "toast提示 1",
+  "alphaAvg": 186,
+  "mean": "#1E2357",
+  "top": "#282B55",
+  "mid": "#191F58",
+  "bottom": "#242857",
+  "left": "#191F58",
+  "right": "#191F58",
+  "edge": "#8D7E4D",
+  "dom": [
+   "#161B4E",
+   "#08091A",
+   "#161B4C"
+  ]
+ },
+ {
+  "file": "d97fec96e5.png",
+  "size": "110x109",
+  "set": "(画布独立素材)",
+  "variant": "SidekickMax_Big",
+  "name": "SidekickMax_Big",
+  "alphaAvg": 102,
+  "mean": "#74E2EB",
+  "top": "#27CAD7",
+  "mid": "#8AEDF3",
+  "bottom": "#8ADDEE",
+  "left": "#33C7D6",
+  "right": "#49CEDD",
+  "edge": null,
+  "dom": [
+   "#A6F7FB",
+   "#000101",
+   "#06191B"
+  ]
+ },
+ {
+  "file": "dc71ec2772.png",
+  "size": "24x32",
+  "set": "(画布独立素材)",
+  "variant": "room_icon_hero 1",
+  "name": "room_icon_hero 1",
+  "alphaAvg": 97,
+  "mean": "#84A8CD",
+  "top": "#7194B8",
+  "mid": "#92B8DE",
+  "bottom": "#7FA3C7",
+  "left": null,
+  "right": null,
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#B0D7FF",
+   "#010204"
+  ]
+ },
+ {
+  "file": "dd8af4b9e9.png",
+  "size": "376x428",
+  "set": "(画布独立素材)",
+  "variant": "common_bg_full_lineL 1",
+  "name": "common_bg_full_lineL 1",
+  "alphaAvg": 3,
+  "mean": "#454B9E",
+  "top": "#3A44A1",
+  "mid": "#474C9A",
+  "bottom": "#59579C",
+  "left": "#4B4EA2",
+  "right": null,
+  "edge": "#3B44A1",
+  "dom": [
+   "#000000",
+   "#101124",
+   "#191B39"
+  ]
+ },
+ {
+  "file": "df88b55289.png",
+  "size": "52x28",
+  "set": "(画布独立素材)",
+  "variant": "Common_Bg_Bubble03 1",
+  "name": "Common_Bg_Bubble03 1",
+  "alphaAvg": 240,
+  "mean": "#17194F",
+  "top": "#1F206B",
+  "mid": "#0D0E2C",
+  "bottom": "#1A1B5A",
+  "left": "#222966",
+  "right": "#191A5B",
+  "edge": "#3B39EE",
+  "dom": [
+   "#0C0D2A",
+   "#393AC5",
+   "#505DDC"
+  ]
+ },
+ {
+  "file": "e061ada75f.png",
+  "size": "81x82",
+  "set": "(画布独立素材)",
+  "variant": "BesideHigh_Big",
+  "name": "BesideHigh_Big",
+  "alphaAvg": 69,
+  "mean": "#F58EBF",
+  "top": "#EC60A3",
+  "mid": "#F792C6",
+  "bottom": "#F392B7",
+  "left": "#E755A4",
+  "right": "#F8ABBA",
+  "edge": null,
+  "dom": [
+   "#361726",
+   "#000000",
+   "#C98DAA"
+  ]
+ },
+ {
+  "file": "e43f1517e3.png",
+  "size": "220x34",
+  "set": "(画布独立素材)",
+  "variant": "common_input_droplist_bg_2 1",
+  "name": "common_input_droplist_bg_2 1",
+  "alphaAvg": 101,
+  "mean": "#0F1C50",
+  "top": "#192869",
+  "mid": "#051139",
+  "bottom": "#192869",
+  "left": "#0C1949",
+  "right": "#0C1949",
+  "edge": "#4B62E1",
+  "dom": [
+   "#020616",
+   "#35459E",
+   "#000000"
+  ]
+ },
+ {
+  "file": "e92a9328ee.png",
+  "size": "30x28",
+  "set": "(画布独立素材)",
+  "variant": "组 646935314",
+  "name": "组 646935314",
+  "alphaAvg": 159,
+  "mean": "#BD81AB",
+  "top": "#E494C5",
+  "mid": "#D089B7",
+  "bottom": "#9B7698",
+  "left": "#DF91C0",
+  "right": "#DA8DBD",
+  "edge": null,
+  "dom": [
+   "#010101",
+   "#4C2B49",
+   "#E494C5"
+  ]
+ },
+ {
+  "file": "ebbc38456e.png",
+  "size": "20x28",
+  "set": "(画布独立素材)",
+  "variant": "Conmon_Icon_Locked 1",
+  "name": "Conmon_Icon_Locked 1",
+  "alphaAvg": 105,
+  "mean": "#9FB9F1",
+  "top": "#A1BAF2",
+  "mid": "#A6C0FA",
+  "bottom": "#8EA5D6",
+  "left": "#A6C0FA",
+  "right": "#A7C1FB",
+  "edge": "#A9C4FF",
+  "dom": [
+   "#000000",
+   "#A9C4FF",
+   "#5D6C8C"
+  ]
+ },
+ {
+  "file": "ed308e28cb.png",
+  "size": "128x128",
+  "set": "(画布独立素材)",
+  "variant": "奇妙-王者表情包-武则天-快来护驾（闭眼）128 1",
+  "name": "奇妙-王者表情包-武则天-快来护驾（闭眼）128 1",
+  "alphaAvg": 160,
+  "mean": "#9A7F6A",
+  "top": "#A17948",
+  "mid": "#A08470",
+  "bottom": "#98858B",
+  "left": "#7D695E",
+  "right": "#62493C",
+  "edge": "#835936",
+  "dom": [
+   "#000000",
+   "#E2CDB1",
+   "#835F43"
+  ]
+ },
+ {
+  "file": "f2731eda81.png",
+  "size": "222x171",
+  "set": "(画布独立素材)",
+  "variant": "战队回城 1 道具 1",
+  "name": "战队回城 1 道具 1",
+  "alphaAvg": 58,
+  "mean": "#695E93",
+  "top": "#D76640",
+  "mid": "#5A519C",
+  "bottom": "#2C5AB3",
+  "left": null,
+  "right": null,
+  "edge": "#F7C06D",
+  "dom": [
+   "#000000",
+   "#595C89",
+   "#000001"
+  ]
+ },
+ {
+  "file": "f3f8c97508.png",
+  "size": "110x54",
+  "set": "按钮",
+  "variant": "按钮类型=一级按钮, 颜色=蓝色, 按钮状态=置灰状态",
+  "name": "Rectangle",
+  "alphaAvg": 228,
+  "mean": "#797A89",
+  "top": "#737483",
+  "mid": "#7A7B8A",
+  "bottom": "#7E7F8E",
+  "left": "#636472",
+  "right": "#818291",
+  "edge": "#6F707E",
+  "dom": [
+   "#7A7B8A",
+   "#757685",
+   "#7E7F8E"
+  ]
+ },
+ {
+  "file": "f6409f3227.png",
+  "size": "24x21",
+  "set": "复选",
+  "variant": "复选勾选和未勾选状态=选中状态",
+  "name": "形状 880 拷贝 4 2",
+  "alphaAvg": 81,
+  "mean": "#92C7F0",
+  "top": "#4F99E1",
+  "mid": "#9ACDF2",
+  "bottom": "#6FAFE8",
+  "left": "#75B3E9",
+  "right": "#65A8E6",
+  "edge": null,
+  "dom": [
+   "#010102",
+   "#BBDBE7",
+   "#070F18"
+  ]
+ },
+ {
+  "file": "f655cf9f54.png",
+  "size": "380x8",
+  "set": "(画布独立素材)",
+  "variant": "Common_SystemTip_Bg 1",
+  "name": "Common_SystemTip_Bg 1",
+  "alphaAvg": 121,
+  "mean": "#191F58",
+  "top": "#191F58",
+  "mid": "#191F58",
+  "bottom": "#191F58",
+  "left": null,
+  "right": null,
+  "edge": "#191F58",
+  "dom": [
+   "#010103",
+   "#161B4E",
+   "#070919"
+  ]
+ },
+ {
+  "file": "f7ecc51eda.png",
+  "size": "218x32",
+  "set": "(画布独立素材)",
+  "variant": "common_input_droplist_bg_1 1",
+  "name": "common_input_droplist_bg_1 1",
+  "alphaAvg": 91,
+  "mean": "#051139",
+  "top": "#051139",
+  "mid": "#051139",
+  "bottom": "#051139",
+  "left": "#051139",
+  "right": "#051139",
+  "edge": "#051139",
+  "dom": [
+   "#020616",
+   "#000000",
+   "#020615"
+  ]
+ },
+ {
+  "file": "fb6af7445e.png",
+  "size": "208x39",
+  "set": "(画布独立素材)",
+  "variant": "图层 2720 1",
+  "name": "图层 2720 1",
+  "alphaAvg": 132,
+  "mean": "#162942",
+  "top": "#1A2E46",
+  "mid": "#12253F",
+  "bottom": "#1A2D45",
+  "left": "#142741",
+  "right": "#142741",
+  "edge": "#34495A",
+  "dom": [
+   "#0A1524",
+   "#101922",
+   "#0B0E11"
+  ]
+ },
+ {
+  "file": "fd712ab915.png",
+  "size": "24x18",
+  "set": "(画布独立素材)",
+  "variant": "Common_Gou 1",
+  "name": "Common_Gou 1",
+  "alphaAvg": 69,
+  "mean": "#D3F5FF",
+  "top": "#D3F5FF",
+  "mid": "#D3F5FF",
+  "bottom": "#D3F5FF",
+  "left": "#D3F5FF",
+  "right": "#D3F5FF",
+  "edge": null,
+  "dom": [
+   "#000000",
+   "#D3F5FF",
+   "#93ABB2"
+  ]
+ }
+]

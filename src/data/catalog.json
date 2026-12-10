@@ -1,0 +1,3887 @@
+{
+ "modules": [
+  {
+   "id": "getting-started",
+   "title": "快速开始",
+   "subtitle": "了解规范，以及如何让 AI 直接读取并生成原型"
+  },
+  {
+   "id": "foundations",
+   "title": "基础规范 Foundations",
+   "subtitle": "颜色 / 字体 / 圆角 / 间距 / 效果 / 屏幕布局"
+  },
+  {
+   "id": "controls",
+   "title": "基础控件 Controls",
+   "subtitle": "按钮与选择类控件"
+  },
+  {
+   "id": "input",
+   "title": "输入与选择 Input",
+   "subtitle": "输入框 / 搜索 / 下拉选择"
+  },
+  {
+   "id": "navigation",
+   "title": "导航 Navigation",
+   "subtitle": "页签 / 全屏导航 / 返回 / 图标"
+  },
+  {
+   "id": "display",
+   "title": "数据展示 Data Display",
+   "subtitle": "货币 / 价格 / 标签 / 道具 / 红点"
+  },
+  {
+   "id": "identity",
+   "title": "玩家与身份 Identity",
+   "subtitle": "头像 / 头像框 / 段位 / 召唤师技能 / 组队房间"
+  },
+  {
+   "id": "feedback",
+   "title": "反馈 Feedback",
+   "subtitle": "Toast / 提示 / 加载 / 空状态 / 关闭"
+  },
+  {
+   "id": "overlays",
+   "title": "弹窗与浮层 Overlays",
+   "subtitle": "通用弹窗 / 规则弹窗 / 剧情对话 / 获得奖励 / 遮罩 / 分享"
+  },
+  {
+   "id": "templates",
+   "title": "模板与布局 Templates",
+   "subtitle": "界面布局 / 基础底板"
+  }
+ ],
+ "statusLabel": {
+  "done": "已还原",
+  "partial": "部分还原",
+  "placeholder": "待补充"
+ },
+ "items": [
+  {
+   "id": "button",
+   "name": "按钮",
+   "enName": "Button",
+   "module": "controls",
+   "status": "partial",
+   "summary": "五级按钮：一级 54px 圆角大按钮、二级 46px 三段式立体按钮、三级 40px 胶囊按钮、四级 36px 描边按钮、五级 32px 文字按钮。颜色分蓝色 / 黄色，状态含默认、置灰、高亮、进行中、使用中。",
+   "figmaSetIds": [
+    "1:179"
+   ],
+   "figmaNodeId": "1-179",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-179",
+   "size": {
+    "w": 240,
+    "h": 54
+   },
+   "variants": [
+    {
+     "id": "1:192",
+     "name": "按钮类型=五级按钮, 颜色=蓝色, 按钮状态=默认状态"
+    },
+    {
+     "id": "1:197",
+     "name": "按钮类型=四级按钮, 颜色=蓝色, 按钮状态=默认状态"
+    },
+    {
+     "id": "1:202",
+     "name": "按钮类型=四级按钮, 颜色=黄色, 按钮状态=默认状态"
+    },
+    {
+     "id": "1:207",
+     "name": "按钮类型=四级按钮, 颜色=蓝色, 按钮状态=置灰状态"
+    },
+    {
+     "id": "1:247",
+     "name": "按钮类型=四级按钮, 颜色=黄色, 按钮状态=置灰状态"
+    },
+    {
+     "id": "1:180",
+     "name": "按钮类型=三级按钮, 颜色=蓝色, 按钮状态=默认状态"
+    },
+    {
+     "id": "1:182",
+     "name": "按钮类型=三级按钮, 颜色=黄色, 按钮状态=默认状态"
+    },
+    {
+     "id": "1:184",
+     "name": "按钮类型=三级按钮, 颜色=蓝色, 按钮状态=置灰状态"
+    },
+    {
+     "id": "1:186",
+     "name": "按钮类型=三级按钮, 颜色=特殊, 按钮状态=进行中"
+    },
+    {
+     "id": "1:188",
+     "name": "按钮类型=三级按钮, 颜色=特殊, 按钮状态=使用中"
+    },
+    {
+     "id": "1:190",
+     "name": "按钮类型=三级按钮, 颜色=黄色, 按钮状态=置灰状态"
+    },
+    {
+     "id": "1:212",
+     "name": "按钮类型=二级按钮, 颜色=黄色, 按钮状态=置灰状态"
+    },
+    {
+     "id": "1:217",
+     "name": "按钮类型=二级按钮, 颜色=蓝色, 按钮状态=默认状态"
+    },
+    {
+     "id": "1:222",
+     "name": "按钮类型=二级按钮, 颜色=黄色, 按钮状态=高亮状态"
+    },
+    {
+     "id": "1:227",
+     "name": "按钮类型=一级按钮, 颜色=蓝色, 按钮状态=置灰状态"
+    },
+    {
+     "id": "1:237",
+     "name": "按钮类型=一级按钮, 颜色=蓝色, 按钮状态=默认状态"
+    },
+    {
+     "id": "1:242",
+     "name": "按钮类型=一级按钮, 颜色=黄色, 按钮状态=默认状态"
+    },
+    {
+     "id": "1:252",
+     "name": "按钮类型=二级按钮, 颜色=蓝色, 按钮状态=置灰状态"
+    },
+    {
+     "id": "1:232",
+     "name": "按钮类型=一级按钮, 颜色=黄色, 按钮状态=置灰状态"
+    }
+   ],
+   "variantProps": {
+    "按钮类型": [
+     "五级按钮",
+     "四级按钮",
+     "三级按钮",
+     "二级按钮",
+     "一级按钮"
+    ],
+    "颜色": [
+     "蓝色",
+     "黄色",
+     "特殊"
+    ],
+    "按钮状态": [
+     "默认状态",
+     "置灰状态",
+     "进行中",
+     "使用中",
+     "高亮状态"
+    ]
+   },
+   "import": "import { GameButton } from \"@/components/game-ui\";",
+   "usage": "<GameButton level={1} color=\"blue\">确定</GameButton>\n<GameButton level={3} color=\"yellow\">确定</GameButton>\n<GameButton level={2} color=\"blue\" disabled>确定</GameButton>",
+   "component": "GameButton",
+   "source": "src/components/game-ui/buttons.tsx",
+   "cssClass": ".g-btn",
+   "tokens": [
+    "--g-btn-blue",
+    "--g-gold",
+    "--g-text-primary",
+    "--g-radius-pill",
+    "--g-font-button-1"
+   ],
+   "todo": [
+    "一、二级按钮切图的高光与倒角仅用渐变近似；如需完全一致请提供切图或九宫格参数",
+    "四级 / 五级按钮的底图颜色未能采样，当前为半透明蓝底推断",
+    "Figma 未定义 Hover / Pressed 态，代码里补了默认反馈，需要你确认是否保留"
+   ]
+  },
+  {
+   "id": "confirm-cancel",
+   "name": "确认取消",
+   "enName": "ConfirmCancel",
+   "module": "controls",
+   "status": "partial",
+   "summary": "胶囊形图标按钮 112×36，默认态 #4D67F3，置灰态 #838591。用于弹窗底部的确认 / 取消快捷操作。",
+   "figmaSetIds": [
+    "1:45"
+   ],
+   "figmaNodeId": "1-45",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-45",
+   "size": {
+    "w": 112,
+    "h": 36
+   },
+   "variants": [
+    {
+     "id": "1:46",
+     "name": "确认和取消=确认, 默认和置灰状态=默认状态"
+    },
+    {
+     "id": "1:49",
+     "name": "确认和取消=取消, 默认和置灰状态=默认状态"
+    },
+    {
+     "id": "1:52",
+     "name": "确认和取消=确认, 默认和置灰状态=置灰状态"
+    },
+    {
+     "id": "1:55",
+     "name": "确认和取消=取消, 默认和置灰状态=置灰状态"
+    }
+   ],
+   "variantProps": {
+    "确认和取消": [
+     "确认",
+     "取消"
+    ],
+    "默认和置灰状态": [
+     "默认状态",
+     "置灰状态"
+    ]
+   },
+   "import": "import { ConfirmCancel } from \"@/components/game-ui\";",
+   "usage": "<ConfirmCancel type=\"confirm\" />\n<ConfirmCancel type=\"cancel\" disabled />",
+   "component": "ConfirmCancel",
+   "source": "src/components/game-ui/buttons.tsx",
+   "cssClass": ".g-confirm",
+   "tokens": [
+    "--g-primary-450",
+    "--g-disabled-pill"
+   ],
+   "todo": [
+    "「Icon 操作图标」内部图形未被导出，当前按 确认=对勾 / 取消=叉号 推断"
+   ]
+  },
+  {
+   "id": "pay-button",
+   "name": "付费按钮",
+   "enName": "PayButton",
+   "module": "controls",
+   "status": "partial",
+   "summary": "付费按钮：一级 240×54、二级 180×46，胶囊形。颜色分黄色（主推）与蓝色，内容支持「货币图标 + 价格」「图标 + 文本」「折扣价 + 划线原价」，含禁用态，共 40 个变体。",
+   "figmaSetIds": [
+    "1:4367"
+   ],
+   "figmaNodeId": "1-4367",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4367",
+   "size": {
+    "w": 240,
+    "h": 54
+   },
+   "variants": [
+    {
+     "id": "1:4368",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=禁用, 具体样式=抽1次5个宝石或者294点券，打折少233"
+    },
+    {
+     "id": "1:4380",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=禁用, 具体样式=抽1次5点券"
+    },
+    {
+     "id": "1:4387",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=禁用, 具体样式=图标+999，打折少233"
+    },
+    {
+     "id": "1:4396",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=禁用, 具体样式=999，打折少233"
+    },
+    {
+     "id": "1:4402",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=禁用, 具体样式=图标+文本"
+    },
+    {
+     "id": "1:4408",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=默认, 具体样式=抽1次5个宝石或者294点券，打折少233"
+    },
+    {
+     "id": "1:4420",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=默认, 具体样式=抽1次5点券"
+    },
+    {
+     "id": "1:4427",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=默认, 具体样式=图标+999，打折少233"
+    },
+    {
+     "id": "1:4436",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=默认, 具体样式=999，打折少233"
+    },
+    {
+     "id": "1:4442",
+     "name": "按钮等级和颜色=一级按钮黄色, 禁用和默认=默认, 具体样式=图标+文本"
+    },
+    {
+     "id": "1:4448",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=默认, 具体样式=抽1次5个宝石或者294点券，打折少233"
+    },
+    {
+     "id": "1:4462",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=默认, 具体样式=图标+文本"
+    },
+    {
+     "id": "1:4470",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=默认, 具体样式=999，打折少233"
+    },
+    {
+     "id": "1:4478",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=默认, 具体样式=图标+999，打折少233"
+    },
+    {
+     "id": "1:4489",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=默认, 具体样式=抽1次5点券"
+    },
+    {
+     "id": "1:4498",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=默认, 具体样式=抽1次5个宝石或者294点券，打折少233"
+    },
+    {
+     "id": "1:4512",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=默认, 具体样式=图标+文本"
+    },
+    {
+     "id": "1:4520",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=默认, 具体样式=999，打折少233"
+    },
+    {
+     "id": "1:4528",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=默认, 具体样式=图标+999，打折少233"
+    },
+    {
+     "id": "1:4539",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=默认, 具体样式=抽1次5点券"
+    },
+    {
+     "id": "1:4548",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=禁用, 具体样式=抽1次5个宝石或者294点券，打折少233"
+    },
+    {
+     "id": "1:4562",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=禁用, 具体样式=抽1次5个宝石或者294点券，打折少233"
+    },
+    {
+     "id": "1:4580",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=禁用, 具体样式=图标+文本"
+    },
+    {
+     "id": "1:4588",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=禁用, 具体样式=图标+文本"
+    },
+    {
+     "id": "1:4597",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=禁用, 具体样式=999，打折少233"
+    },
+    {
+     "id": "1:4605",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=禁用, 具体样式=999，打折少233"
+    },
+    {
+     "id": "1:4617",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=禁用, 具体样式=图标+999，打折少233"
+    },
+    {
+     "id": "1:4628",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=禁用, 具体样式=图标+999，打折少233"
+    },
+    {
+     "id": "1:4643",
+     "name": "按钮等级和颜色=二级按钮蓝色, 禁用和默认=禁用, 具体样式=抽1次5点券"
+    },
+    {
+     "id": "1:4654",
+     "name": "按钮等级和颜色=二级按钮黄色, 禁用和默认=禁用, 具体样式=抽1次5点券"
+    },
+    {
+     "id": "1:4667",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=默认, 具体样式=抽1次5个宝石或者294点券，打折少233"
+    },
+    {
+     "id": "1:4679",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=默认, 具体样式=抽1次5点券"
+    },
+    {
+     "id": "1:4686",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=默认, 具体样式=图标+999，打折少233"
+    },
+    {
+     "id": "1:4695",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=默认, 具体样式=999，打折少233"
+    },
+    {
+     "id": "1:4701",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=默认, 具体样式=图标+文本"
+    },
+    {
+     "id": "1:4707",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=禁用, 具体样式=抽1次5个宝石或者294点券，打折少233"
+    },
+    {
+     "id": "1:4719",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=禁用, 具体样式=抽1次5点券"
+    },
+    {
+     "id": "1:4728",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=禁用, 具体样式=图标+999，打折少233"
+    },
+    {
+     "id": "1:4737",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=禁用, 具体样式=999，打折少233"
+    },
+    {
+     "id": "1:4743",
+     "name": "按钮等级和颜色=一级按钮蓝色, 禁用和默认=禁用, 具体样式=图标+文本"
+    }
+   ],
+   "variantProps": {
+    "按钮等级和颜色": [
+     "一级按钮黄色",
+     "二级按钮黄色",
+     "二级按钮蓝色",
+     "一级按钮蓝色"
+    ],
+    "禁用和默认": [
+     "禁用",
+     "默认"
+    ],
+    "具体样式": [
+     "抽1次5个宝石或者294点券，打折少233",
+     "抽1次5点券",
+     "图标+999，打折少233",
+     "999，打折少233",
+     "图标+文本"
+    ]
+   },
+   "import": "import { PayButton } from \"@/components/game-ui\";",
+   "usage": "<PayButton level={1} color=\"yellow\" currency=\"gem\" price={999} />\n<PayButton level={2} color=\"blue\" icon originalPrice={233} price={5} currency=\"coupon\" />",
+   "component": "PayButton",
+   "source": "src/components/game-ui/buttons.tsx",
+   "cssClass": ".g-pay",
+   "tokens": [
+    "--g-gold-500",
+    "--g-primary-pay",
+    "--g-font-button-1",
+    "--g-font-num-24"
+   ],
+   "todo": [
+    "左右两半切图（图层 1737 / 1738）的质感未还原",
+    "「打折少233」样式的现价 / 原价排版需核对",
+    "禁用态的去色与透明度需确认"
+   ]
+  },
+  {
+   "id": "icon-button",
+   "name": "图标按钮",
+   "enName": "IconButton",
+   "module": "controls",
+   "status": "partial",
+   "summary": "带文字说明的图标按钮：大 92×78（图标区 53）、中 92×73（图标区 48）、小 30×30（图标插槽 22）。文字 18px，颜色 #C8E0FE。",
+   "figmaSetIds": [
+    "1:2802"
+   ],
+   "figmaNodeId": "1-2802",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2802",
+   "size": {
+    "w": 92,
+    "h": 78
+   },
+   "variants": [
+    {
+     "id": "1:2803",
+     "name": "按钮尺寸大中小=大按钮"
+    },
+    {
+     "id": "1:2810",
+     "name": "按钮尺寸大中小=中按钮"
+    },
+    {
+     "id": "1:2818",
+     "name": "按钮尺寸大中小=小按钮"
+    }
+   ],
+   "variantProps": {
+    "按钮尺寸大中小": [
+     "大按钮",
+     "中按钮",
+     "小按钮"
+    ]
+   },
+   "import": "import { IconButton } from \"@/components/game-ui\";",
+   "usage": "<IconButton size=\"large\" icon={<Gift />} label=\"查看活动\" />\n<IconButton size=\"small\" icon={<Plus />} />",
+   "component": "IconButton",
+   "source": "src/components/game-ui/buttons.tsx",
+   "cssClass": ".g-icon-btn",
+   "tokens": [
+    "--g-text-icon-label",
+    "--g-font-label-18"
+   ],
+   "todo": [
+    "图标区 53 / 48 的底框样式未导出，当前为透明底推断",
+    "小按钮 30×30 的底色未导出"
+   ]
+  },
+  {
+   "id": "h-button",
+   "name": "横向按钮",
+   "enName": "HorizontalButton",
+   "module": "controls",
+   "status": "partial",
+   "summary": "横向胶囊按钮，高 41，左右内边距 26。常规态底色 #241E4B；「有新内容」态底色 #282E5E + 蓝紫渐变描边 2px + 投影。",
+   "figmaSetIds": [
+    "1:2789"
+   ],
+   "figmaNodeId": "1-2789",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2789",
+   "size": {
+    "w": null,
+    "h": 41
+   },
+   "variants": [
+    {
+     "id": "1:2790",
+     "name": "有新内容和常规状态=有新内容状态"
+    },
+    {
+     "id": "1:2796",
+     "name": "有新内容和常规状态=常规状态"
+    }
+   ],
+   "variantProps": {
+    "有新内容和常规状态": [
+     "有新内容状态",
+     "常规状态"
+    ]
+   },
+   "import": "import { HorizontalButton } from \"@/components/game-ui\";",
+   "usage": "<HorizontalButton>好友</HorizontalButton>\n<HorizontalButton hasNewContent icon={<User />}>好友</HorizontalButton>",
+   "component": "HorizontalButton",
+   "source": "src/components/game-ui/buttons.tsx",
+   "cssClass": ".g-hbtn",
+   "tokens": [
+    "--g-bg-panel-2",
+    "--g-radius-pill",
+    "--g-pad-hbtn"
+   ],
+   "todo": [
+    "按钮内部内容行（高 37，间距 6）的字号与图标未导出",
+    "「有新内容」态的渐变描边颜色为近似值"
+   ]
+  },
+  {
+   "id": "top-horizontal-button",
+   "name": "CMP-BTN-TOP-HORIZONTAL  横向顶部按钮",
+   "enName": "TopHorizontalButton",
+   "module": "controls",
+   "status": "placeholder",
+   "summary": "CMP-BTN-TOP-HORIZONTAL 横向顶部按钮，变体：Status=Unseen、State=Default。",
+   "figmaSetIds": [
+    "1:1476"
+   ],
+   "figmaNodeId": "1-1476",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-1476",
+   "size": null,
+   "variants": [
+    {
+     "id": "1:1477",
+     "name": "Status=Unseen, State=Default"
+    }
+   ],
+   "variantProps": {
+    "Status": [
+     "Unseen"
+    ],
+    "State": [
+     "Default"
+    ]
+   },
+   "import": "import { TopHorizontalButton } from \"@/components/game-ui\";",
+   "usage": "<TopHorizontalButton label=\"按钮\" unseen />",
+   "component": "TopHorizontalButton",
+   "source": "src/components/game-ui/buttons.tsx",
+   "cssClass": ".g-top-btn",
+   "tokens": [],
+   "todo": [
+    "该组件的内部结构未被导出：需要你补充尺寸、底色、图标，以及「Unseen 未读」的标记样式",
+    "当前实现仅为占位，不可作为规范使用"
+   ]
+  },
+  {
+   "id": "checkbox",
+   "name": "复选",
+   "enName": "Checkbox",
+   "module": "controls",
+   "status": "partial",
+   "summary": "复选框 29×29，未选中 / 选中两态。选中态为蓝色渐变底 + 浅青对勾。",
+   "figmaSetIds": [
+    "1:2"
+   ],
+   "figmaNodeId": "1-2",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2",
+   "size": {
+    "w": 29,
+    "h": 29
+   },
+   "variants": [
+    {
+     "id": "1:3",
+     "name": "复选勾选和未勾选状态=未选中状态"
+    },
+    {
+     "id": "1:5",
+     "name": "复选勾选和未勾选状态=选中状态"
+    }
+   ],
+   "variantProps": {
+    "复选勾选和未勾选状态": [
+     "未选中状态",
+     "选中状态"
+    ]
+   },
+   "import": "import { Checkbox } from \"@/components/game-ui\";",
+   "usage": "<Checkbox checked onChange={fn} />",
+   "component": "Checkbox",
+   "source": "src/components/game-ui/selection.tsx",
+   "cssClass": ".g-check",
+   "tokens": [
+    "--g-primary-check",
+    "--g-primary-check-2",
+    "--g-semantic-check-mark"
+   ],
+   "todo": [
+    "未选中态的底色与描边未能采样，当前为深底 + 蓝灰描边推断"
+   ]
+  },
+  {
+   "id": "radio",
+   "name": "单选",
+   "enName": "Radio",
+   "module": "controls",
+   "status": "partial",
+   "summary": "单选框 34×34，未选中 / 选中两态。",
+   "figmaSetIds": [
+    "1:8"
+   ],
+   "figmaNodeId": "1-8",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-8",
+   "size": {
+    "w": 34,
+    "h": 34
+   },
+   "variants": [
+    {
+     "id": "1:9",
+     "name": "单选勾选和未勾选状态=未选中状态"
+    },
+    {
+     "id": "1:11",
+     "name": "单选勾选和未勾选状态=选中状态"
+    }
+   ],
+   "variantProps": {
+    "单选勾选和未勾选状态": [
+     "未选中状态",
+     "选中状态"
+    ]
+   },
+   "import": "import { Radio } from \"@/components/game-ui\";",
+   "usage": "<Radio checked onChange={fn} />",
+   "component": "Radio",
+   "source": "src/components/game-ui/selection.tsx",
+   "cssClass": ".g-radio",
+   "tokens": [
+    "--g-primary-check",
+    "--g-primary-check-2"
+   ],
+   "todo": [
+    "未选中态的底色与描边未能采样；选中态的内圆样式为推断"
+   ]
+  },
+  {
+   "id": "switch",
+   "name": "开关",
+   "enName": "Switch",
+   "module": "controls",
+   "status": "done",
+   "summary": "开关 88×36：轨道 88×28，滑块 38×36。开启态轨道与滑块为蓝色渐变，关闭态为深底 + 灰蓝滑块。",
+   "figmaSetIds": [
+    "1:257"
+   ],
+   "figmaNodeId": "1-257",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-257",
+   "size": {
+    "w": 88,
+    "h": 36
+   },
+   "variants": [
+    {
+     "id": "1:258",
+     "name": "开关开启和关闭状态=开启"
+    },
+    {
+     "id": "1:261",
+     "name": "开关开启和关闭状态=关闭"
+    }
+   ],
+   "variantProps": {
+    "开关开启和关闭状态": [
+     "开启",
+     "关闭"
+    ]
+   },
+   "import": "import { Switch } from \"@/components/game-ui\";",
+   "usage": "<Switch checked onChange={fn} />",
+   "component": "Switch",
+   "source": "src/components/game-ui/selection.tsx",
+   "cssClass": ".g-switch",
+   "tokens": [
+    "--g-primary-switch",
+    "--g-primary-switch-2"
+   ],
+   "todo": []
+  },
+  {
+   "id": "segmented",
+   "name": "切换按钮 / 切换标签",
+   "enName": "SegmentedControl",
+   "module": "controls",
+   "status": "partial",
+   "summary": "分段切换按钮（含子组件「切换标签」）：大号标签 129×40 圆角 20、内边距 16；小号标签 88×32 圆角 12。容器底色 #14142D，选中标签 #4A4AFF。支持两个 / 三个标签。",
+   "figmaSetIds": [
+    "1:3227",
+    "1:3218"
+   ],
+   "figmaNodeId": "1-3227",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3227",
+   "size": {
+    "w": null,
+    "h": 40
+   },
+   "variants": [
+    {
+     "id": "1:3228",
+     "name": "Property 1=大, Property 2=三个标签"
+    },
+    {
+     "id": "1:3232",
+     "name": "Property 1=小, Property 2=三个标签"
+    },
+    {
+     "id": "1:3236",
+     "name": "Property 1=大, Property 2=两个标签"
+    },
+    {
+     "id": "1:3239",
+     "name": "Property 1=小, Property 2=两个标签"
+    },
+    {
+     "id": "1:3219",
+     "name": "大切换和小切换=大, 选中和未选中=未选中"
+    },
+    {
+     "id": "1:3221",
+     "name": "大切换和小切换=大, 选中和未选中=选中"
+    },
+    {
+     "id": "1:3223",
+     "name": "大切换和小切换=小, 选中和未选中=未选中"
+    },
+    {
+     "id": "1:3225",
+     "name": "大切换和小切换=小, 选中和未选中=选中"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "大",
+     "小"
+    ],
+    "Property 2": [
+     "三个标签",
+     "两个标签"
+    ],
+    "大切换和小切换": [
+     "大",
+     "小"
+    ],
+    "选中和未选中": [
+     "未选中",
+     "选中"
+    ]
+   },
+   "import": "import { SegmentedControl } from \"@/components/game-ui\";",
+   "usage": "<SegmentedControl size=\"large\" options={[\"规则\", \"教程\"]} value=\"规则\" onChange={fn} />",
+   "component": "SegmentedControl",
+   "source": "src/components/game-ui/selection.tsx",
+   "cssClass": ".g-seg",
+   "tokens": [
+    "--g-bg-panel",
+    "--g-primary-500",
+    "--g-radius-pill-m"
+   ],
+   "todo": [
+    "标签文字的选中 / 未选中颜色未被导出，当前为白 / 浅蓝推断"
+   ]
+  },
+  {
+   "id": "stepper",
+   "name": "滑动步进器",
+   "enName": "Stepper",
+   "module": "controls",
+   "status": "partial",
+   "summary": "滑动步进器：减号 72×42、加号 74×42，胶囊形蓝紫渐变；中间数值区 384×71；按钮间距 25。含「无法减」「无法加」状态。",
+   "figmaSetIds": [
+    "1:552"
+   ],
+   "figmaNodeId": "1-552",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-552",
+   "size": {
+    "w": null,
+    "h": 71
+   },
+   "variants": [
+    {
+     "id": "1:553",
+     "name": "滑动步进器=默认"
+    },
+    {
+     "id": "1:565",
+     "name": "滑动步进器=无法向下减"
+    },
+    {
+     "id": "1:577",
+     "name": "滑动步进器=无法向上加"
+    }
+   ],
+   "variantProps": {
+    "滑动步进器": [
+     "默认",
+     "无法向下减",
+     "无法向上加"
+    ]
+   },
+   "import": "import { Stepper } from \"@/components/game-ui\";",
+   "usage": "<Stepper value={1} min={0} max={10} onChange={fn} />",
+   "component": "Stepper",
+   "source": "src/components/game-ui/selection.tsx",
+   "cssClass": ".g-stepper",
+   "tokens": [
+    "--g-grad-stepper",
+    "--g-radius-pill",
+    "--g-space-2xl"
+   ],
+   "todo": [
+    "中间数值区的字号与颜色未被导出",
+    "加 / 减按钮图标的线宽与大小未被导出"
+   ]
+  },
+  {
+   "id": "input",
+   "name": "输入框",
+   "enName": "Input",
+   "module": "input",
+   "status": "partial",
+   "summary": "输入框，三档尺寸：小（胶囊形）、中 632×58、大；圆角 4。底色 #0D0E20，描边 0.67px：未输入 #191C2C、已输入 #29314A。左右内边距 20。",
+   "figmaSetIds": [
+    "1:4298"
+   ],
+   "figmaNodeId": "1-4298",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4298",
+   "size": {
+    "w": 632,
+    "h": 58
+   },
+   "variants": [
+    {
+     "id": "1:4299",
+     "name": "Size=小输入框, 状态=未输入"
+    },
+    {
+     "id": "1:4302",
+     "name": "Size=小输入框, 状态=已输入"
+    },
+    {
+     "id": "1:4305",
+     "name": "Size=中输入框, 状态=未输入"
+    },
+    {
+     "id": "1:4308",
+     "name": "Size=中输入框, 状态=已输入"
+    },
+    {
+     "id": "1:4311",
+     "name": "Size=大输入框, 状态=未输入"
+    },
+    {
+     "id": "1:4314",
+     "name": "Size=大输入框, 状态=已输入"
+    }
+   ],
+   "variantProps": {
+    "Size": [
+     "小输入框",
+     "中输入框",
+     "大输入框"
+    ],
+    "状态": [
+     "未输入",
+     "已输入"
+    ]
+   },
+   "import": "import { Input } from \"@/components/game-ui\";",
+   "usage": "<Input size=\"medium\" placeholder=\"请输入\" value={v} onChange={fn} />",
+   "component": "Input",
+   "source": "src/components/game-ui/inputs.tsx",
+   "cssClass": ".g-input",
+   "tokens": [
+    "--g-bg-input-filled",
+    "--g-border-subtle",
+    "--g-border-filled",
+    "--g-radius-control"
+   ],
+   "todo": [
+    "小输入框的宽度、大输入框的高度未被导出",
+    "占位文本与已输入文本的颜色未被导出"
+   ]
+  },
+  {
+   "id": "search-input",
+   "name": "搜索输入框",
+   "enName": "SearchInput",
+   "module": "input",
+   "status": "partial",
+   "summary": "搜索输入框：小 42px（内边距 14）、大 58px（内边距 18），圆角 4，底色 #0D1027，描边 #282D59。分「搜索框」与「带按钮搜索框」两种，带按钮时右侧为同尺寸搜索按钮，间距 12。支持清空图标。",
+   "figmaSetIds": [
+    "1:3019"
+   ],
+   "figmaNodeId": "1-3019",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3019",
+   "size": {
+    "w": 702,
+    "h": 58
+   },
+   "variants": [
+    {
+     "id": "1:3020",
+     "name": "Type=带按钮搜索框, Size=小, 状态=无清空图标, Content=未输入"
+    },
+    {
+     "id": "1:3024",
+     "name": "Type=带按钮搜索框, Size=小, 状态=有清空图标, Content=已输入"
+    },
+    {
+     "id": "1:3031",
+     "name": "Type=带按钮搜索框, Size=大, 状态=无清空图标, Content=未输入"
+    },
+    {
+     "id": "1:3035",
+     "name": "Type=带按钮搜索框, Size=大, 状态=有清空图标, Content=已输入"
+    },
+    {
+     "id": "1:3042",
+     "name": "Type=搜索框, Size=小, 状态=无清空图标, Content=未输入"
+    },
+    {
+     "id": "1:3044",
+     "name": "Type=搜索框, Size=小, 状态=有清空图标, Content=已输入"
+    },
+    {
+     "id": "1:3049",
+     "name": "Type=搜索框, Size=大, 状态=无清空图标, Content=未输入"
+    },
+    {
+     "id": "1:3051",
+     "name": "Type=搜索框, Size=大, 状态=有清空图标, Content=已输入"
+    }
+   ],
+   "variantProps": {
+    "Type": [
+     "带按钮搜索框",
+     "搜索框"
+    ],
+    "Size": [
+     "小",
+     "大"
+    ],
+    "状态": [
+     "无清空图标",
+     "有清空图标"
+    ],
+    "Content": [
+     "未输入",
+     "已输入"
+    ]
+   },
+   "import": "import { SearchInput } from \"@/components/game-ui\";",
+   "usage": "<SearchInput size=\"large\" withButton placeholder=\"输入好友昵称搜索\" value={v} onChange={fn} onSearch={fn} />",
+   "component": "SearchInput",
+   "source": "src/components/game-ui/inputs.tsx",
+   "cssClass": ".g-search",
+   "tokens": [
+    "--g-bg-input",
+    "--g-border-default",
+    "--g-radius-control"
+   ],
+   "todo": [
+    "搜索图标与清除图标的线宽未被导出",
+    "Focus 态样式未被导出"
+   ]
+  },
+  {
+   "id": "search-button",
+   "name": "搜索按钮",
+   "enName": "SearchButton",
+   "module": "input",
+   "status": "partial",
+   "summary": "搜索输入框的后置按钮：Small 42×42、Medium 58×58，底色 #22274F，描边 #282D59，圆角 4。",
+   "figmaSetIds": [
+    "1:70"
+   ],
+   "figmaNodeId": "1-70",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-70",
+   "size": {
+    "w": 58,
+    "h": 58
+   },
+   "variants": [
+    {
+     "id": "1:71",
+     "name": "Size=Small"
+    },
+    {
+     "id": "1:75",
+     "name": "Size=Medium"
+    }
+   ],
+   "variantProps": {
+    "Size": [
+     "Small",
+     "Medium"
+    ]
+   },
+   "import": "import { SearchButton } from \"@/components/game-ui\";",
+   "usage": "<SearchButton size=\"medium\" onClick={fn} />",
+   "component": "SearchButton",
+   "source": "src/components/game-ui/inputs.tsx",
+   "cssClass": ".g-search-btn",
+   "tokens": [
+    "--g-bg-search-btn",
+    "--g-border-default"
+   ],
+   "todo": [
+    "放大镜图标的线宽未被导出"
+   ]
+  },
+  {
+   "id": "select",
+   "name": "上拉下拉选择器",
+   "enName": "Select",
+   "module": "input",
+   "status": "partial",
+   "summary": "上拉下拉选择器：触发区底色 #241E4B、描边 2px #3647A1、圆角 20、内边距 6/10/6/14；选项面板圆角 5、内边距 2，带 0 8px 24px 投影。支持向上 / 向下展开，含已展开、禁用态。",
+   "figmaSetIds": [
+    "1:4777"
+   ],
+   "figmaNodeId": "1-4777",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4777",
+   "size": {
+    "w": null,
+    "h": null
+   },
+   "variants": [
+    {
+     "id": "1:4778",
+     "name": "展开方向=向下展开, 状态=默认"
+    },
+    {
+     "id": "1:4783",
+     "name": "展开方向=向下展开, 状态=已展开"
+    },
+    {
+     "id": "1:4793",
+     "name": "展开方向=向下展开, 状态=禁用"
+    },
+    {
+     "id": "1:4798",
+     "name": "展开方向=向上展开, 状态=默认"
+    },
+    {
+     "id": "1:4803",
+     "name": "展开方向=向上展开, 状态=已展开"
+    },
+    {
+     "id": "1:4815",
+     "name": "展开方向=向上展开, 状态=禁用"
+    }
+   ],
+   "variantProps": {
+    "展开方向": [
+     "向下展开",
+     "向上展开"
+    ],
+    "状态": [
+     "默认",
+     "已展开",
+     "禁用"
+    ]
+   },
+   "import": "import { Select } from \"@/components/game-ui\";",
+   "usage": "<Select direction=\"down\" options={[\"全部\", \"进行中\", \"已结束\"]} value=\"全部\" onChange={fn} />",
+   "component": "Select",
+   "source": "src/components/game-ui/inputs.tsx",
+   "cssClass": ".g-select",
+   "tokens": [
+    "--g-bg-panel-2",
+    "--g-border-select",
+    "--g-radius-pill-m",
+    "--g-shadow-3"
+   ],
+   "todo": [
+    "触发区文字与下拉箭头的样式未被导出",
+    "选项行的高度、选中 / 悬停样式需要定义",
+    "面板最大高度与滚动规则需要定义"
+   ]
+  },
+  {
+   "id": "tabs",
+   "name": "横向导航",
+   "enName": "HorizontalTabs",
+   "module": "navigation",
+   "status": "partial",
+   "summary": "横向导航（页签）：高 74，文字 20px；未选中 #5B84FB，底部 2px 分隔线 #33436E；选中为白字 + 蓝色光效底图。另有大图标（96×61）与小图标（44×47）两种带图标样式。",
+   "figmaSetIds": [
+    "1:3176"
+   ],
+   "figmaNodeId": "1-3176",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3176",
+   "size": {
+    "w": 153,
+    "h": 74
+   },
+   "variants": [
+    {
+     "id": "1:3180",
+     "name": "导航类型=大横向导航, 图标大小=纯文本, 选中和未选中=选中状态"
+    },
+    {
+     "id": "1:3183",
+     "name": "导航类型=大横向导航, 图标大小=纯文本, 选中和未选中=未选中状态"
+    },
+    {
+     "id": "1:3192",
+     "name": "导航类型=中横向导航, 图标大小=纯文本, 选中和未选中=选中状态"
+    },
+    {
+     "id": "1:3189",
+     "name": "导航类型=中横向导航, 图标大小=纯文本, 选中和未选中=未选中状态"
+    },
+    {
+     "id": "1:3177",
+     "name": "导航类型=小横向导航, 图标大小=纯文本, 选中和未选中=选中状态"
+    },
+    {
+     "id": "1:3186",
+     "name": "导航类型=小横向导航, 图标大小=纯文本, 选中和未选中=未选中状态"
+    },
+    {
+     "id": "1:3195",
+     "name": "导航类型=横向导航, 图标大小=大图标, 选中和未选中=未选中"
+    },
+    {
+     "id": "1:3198",
+     "name": "导航类型=横向导航, 图标大小=小图标, 选中和未选中=未选中"
+    },
+    {
+     "id": "1:3202",
+     "name": "导航类型=横向导航, 图标大小=大图标, 选中和未选中=已选中"
+    },
+    {
+     "id": "1:3205",
+     "name": "导航类型=横向导航, 图标大小=大图标, 选中和未选中=未选中"
+    }
+   ],
+   "variantProps": {
+    "导航类型": [
+     "大横向导航",
+     "中横向导航",
+     "小横向导航",
+     "横向导航"
+    ],
+    "图标大小": [
+     "纯文本",
+     "大图标",
+     "小图标"
+    ],
+    "选中和未选中": [
+     "选中状态",
+     "未选中状态",
+     "未选中",
+     "已选中"
+    ]
+   },
+   "import": "import { HorizontalTabs } from \"@/components/game-ui\";",
+   "usage": "<HorizontalTabs items={[{ key: \"a\", label: \"主页\" }, { key: \"b\", label: \"活动\" }]} value=\"a\" onChange={fn} />",
+   "component": "HorizontalTabs",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-tabs",
+   "tokens": [
+    "--g-text-link",
+    "--g-border-nav",
+    "--g-primary-nav-glow"
+   ],
+   "todo": [
+    "选中态底图（选中光效 96×61）用渐变近似",
+    "大 / 中 / 小横向导航在 Figma 中是随文字长度变化的宽度，代码改为自适应内边距",
+    "带图标页签里的图标未导出，用通用图标占位"
+   ]
+  },
+  {
+   "id": "nav-primary",
+   "name": "全屏一级导航",
+   "enName": "PrimaryNav",
+   "module": "navigation",
+   "status": "partial",
+   "summary": "全屏一级导航项 540×96：图标 74×74 + 文字 22px；样式分纯图标、图标 + 文本、小圆点 + 文本；选中为白字 + 蓝色底图，未选中 #A3BBFF。",
+   "figmaSetIds": [
+    "1:3073"
+   ],
+   "figmaNodeId": "1-3073",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3073",
+   "size": {
+    "w": 540,
+    "h": 96
+   },
+   "variants": [
+    {
+     "id": "1:3074",
+     "name": "导航类型=全屏一级导航, 样式类型=小圆点+文本, 状态=未选中状态"
+    },
+    {
+     "id": "1:3079",
+     "name": "导航类型=全屏一级导航, 样式类型=图标+文本, 状态=选中状态"
+    },
+    {
+     "id": "1:3084",
+     "name": "导航类型=全屏一级导航, 样式类型=纯图标, 状态=选中状态"
+    },
+    {
+     "id": "1:3087",
+     "name": "导航类型=全屏一级导航, 样式类型=纯图标, 状态=未选中状态"
+    }
+   ],
+   "variantProps": {
+    "导航类型": [
+     "全屏一级导航"
+    ],
+    "样式类型": [
+     "小圆点+文本",
+     "图标+文本",
+     "纯图标"
+    ],
+    "状态": [
+     "未选中状态",
+     "选中状态"
+    ]
+   },
+   "import": "import { PrimaryNav } from \"@/components/game-ui\";",
+   "usage": "<PrimaryNav items={[{ key: \"home\", label: \"首页\", icon: <Map /> }, { key: \"me\", label: \"我的\" }]} value=\"home\" onChange={fn} />",
+   "component": "PrimaryNav",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-nav1",
+   "tokens": [
+    "--g-text-secondary",
+    "--g-primary-nav-glow",
+    "--g-font-subtitle-22"
+   ],
+   "todo": [
+    "选中底图用渐变近似",
+    "「小圆点 + 文本」样式中圆点的尺寸与颜色未被导出",
+    "导航图标为美术切图，用通用图标占位"
+   ]
+  },
+  {
+   "id": "nav-secondary",
+   "name": "全屏二级导航",
+   "enName": "SecondaryNav",
+   "module": "navigation",
+   "status": "partial",
+   "summary": "全屏二级导航（侧栏）：高 80，文字 22px，选中为白字 + 蓝色底图（544×96）。母页签可带向上收起 / 向下展开箭头。",
+   "figmaSetIds": [
+    "1:3097"
+   ],
+   "figmaNodeId": "1-3097",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3097",
+   "size": {
+    "w": 497,
+    "h": 80
+   },
+   "variants": [
+    {
+     "id": "1:3098",
+     "name": "导航类型=全屏二级导航, 子页签和母页签=子页签纯文本, 状态=选中状态"
+    },
+    {
+     "id": "1:3102",
+     "name": "导航类型=全屏二级导航, 子页签和母页签=子页签纯文本, 状态=未选中状态"
+    },
+    {
+     "id": "1:3105",
+     "name": "导航类型=全屏二级导航, 子页签和母页签=母页签纯文本, 状态=未选中状态"
+    },
+    {
+     "id": "1:3108",
+     "name": "导航类型=全屏二级导航, 子页签和母页签=母页签纯文本, 状态=选中状态"
+    },
+    {
+     "id": "1:3111",
+     "name": "导航类型=全屏二级导航, 子页签和母页签=母页签有向上收起箭头, 状态=选中状态"
+    },
+    {
+     "id": "1:3115",
+     "name": "导航类型=全屏二级导航, 子页签和母页签=母页签有向下展开箭头, 状态=未选中状态"
+    }
+   ],
+   "variantProps": {
+    "导航类型": [
+     "全屏二级导航"
+    ],
+    "子页签和母页签": [
+     "子页签纯文本",
+     "母页签纯文本",
+     "母页签有向上收起箭头",
+     "母页签有向下展开箭头"
+    ],
+    "状态": [
+     "选中状态",
+     "未选中状态"
+    ]
+   },
+   "import": "import { SecondaryNav } from \"@/components/game-ui\";",
+   "usage": "<SecondaryNav items={[{ key: \"all\", label: \"全部\", parent: true }, { key: \"sub\", label: \"子页签\" }]} value=\"all\" onChange={fn} />",
+   "component": "SecondaryNav",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-nav2",
+   "tokens": [
+    "--g-text-primary",
+    "--g-primary-nav-glow",
+    "--g-font-subtitle-22"
+   ],
+   "todo": [
+    "选中底图用渐变近似"
+   ]
+  },
+  {
+   "id": "special-nav",
+   "name": "特殊全屏导航",
+   "enName": "SpecialNav",
+   "module": "navigation",
+   "status": "partial",
+   "summary": "特殊全屏导航 172×92：背景切图 149×90，右侧 3px 指示条（选中 #B3FFFA），内含 29×29 分路图标。",
+   "figmaSetIds": [
+    "1:3144"
+   ],
+   "figmaNodeId": "1-3144",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3144",
+   "size": {
+    "w": 172,
+    "h": 92
+   },
+   "variants": [
+    {
+     "id": "1:3145",
+     "name": "导航类型=特殊全屏导航, 图标=纯图标, 选中和未选中=未选中状态"
+    },
+    {
+     "id": "1:3149",
+     "name": "导航类型=特殊全屏导航, 图标=纯图标, 选中和未选中=已选中状态"
+    }
+   ],
+   "variantProps": {
+    "导航类型": [
+     "特殊全屏导航"
+    ],
+    "图标": [
+     "纯图标"
+    ],
+    "选中和未选中": [
+     "未选中状态",
+     "已选中状态"
+    ]
+   },
+   "import": "import { SpecialNav } from \"@/components/game-ui\";",
+   "usage": "<SpecialNav icon={<Swords />} selected />",
+   "component": "SpecialNav",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-special-nav",
+   "tokens": [
+    "--g-semantic-accent"
+   ],
+   "todo": [
+    "背景切图 149×90 未还原，当前为近似",
+    "分路图标未导出，用通用图标占位"
+   ]
+  },
+  {
+   "id": "mini-nav",
+   "name": "小导航",
+   "enName": "MiniNav",
+   "module": "navigation",
+   "status": "placeholder",
+   "summary": "小导航 40×40 图标按钮，类型：好友 / 榜单，含已选中 / 未选中。",
+   "figmaSetIds": [
+    "1:3154"
+   ],
+   "figmaNodeId": "1-3154",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3154",
+   "size": {
+    "w": 40,
+    "h": 40
+   },
+   "variants": [
+    {
+     "id": "1:3155",
+     "name": "图标类型=好友, 是否选中=已选中"
+    },
+    {
+     "id": "1:3157",
+     "name": "图标类型=榜单, 是否选中=未选中"
+    }
+   ],
+   "variantProps": {
+    "图标类型": [
+     "好友",
+     "榜单"
+    ],
+    "是否选中": [
+     "已选中",
+     "未选中"
+    ]
+   },
+   "import": "import { MiniNav } from \"@/components/game-ui\";",
+   "usage": "<MiniNav type=\"friend\" selected />",
+   "component": "MiniNav",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-mini-nav",
+   "tokens": [],
+   "todo": [
+    "好友 / 榜单图标的选中与未选中切图未导出，当前用通用图标占位"
+   ]
+  },
+  {
+   "id": "top-category",
+   "name": "顶部分类",
+   "enName": "TopCategory",
+   "module": "navigation",
+   "status": "placeholder",
+   "summary": "顶部分类 40×40 图标，类型：好友 / 公会，含已选中 / 未选中。",
+   "figmaSetIds": [
+    "1:3159"
+   ],
+   "figmaNodeId": "1-3159",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3159",
+   "size": {
+    "w": 40,
+    "h": 40
+   },
+   "variants": [
+    {
+     "id": "1:3162",
+     "name": "图标类型=好友, 是否选中=已选中"
+    },
+    {
+     "id": "1:3164",
+     "name": "图标类型=公会, 是否选中=未选中"
+    }
+   ],
+   "variantProps": {
+    "图标类型": [
+     "好友",
+     "公会"
+    ],
+    "是否选中": [
+     "已选中",
+     "未选中"
+    ]
+   },
+   "import": "import { TopCategory } from \"@/components/game-ui\";",
+   "usage": "<TopCategory type=\"guild\" />",
+   "component": "TopCategory",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-top-category",
+   "tokens": [],
+   "todo": [
+    "好友 / 公会图标未导出，当前用通用图标占位"
+   ]
+  },
+  {
+   "id": "lane",
+   "name": "分路",
+   "enName": "Lane",
+   "module": "navigation",
+   "status": "placeholder",
+   "summary": "分路 29×29，类型：全部分路 / 下游，含未选中 / 已选中。",
+   "figmaSetIds": [
+    "1:3119"
+   ],
+   "figmaNodeId": "1-3119",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3119",
+   "size": {
+    "w": 29,
+    "h": 29
+   },
+   "variants": [
+    {
+     "id": "1:3120",
+     "name": "分路类型=全部分路, 是否选中=未选中"
+    },
+    {
+     "id": "1:3126",
+     "name": "分路类型=下游, 是否选中=已选中"
+    }
+   ],
+   "variantProps": {
+    "分路类型": [
+     "全部分路",
+     "下游"
+    ],
+    "是否选中": [
+     "未选中",
+     "已选中"
+    ]
+   },
+   "import": "import { Lane } from \"@/components/game-ui\";",
+   "usage": "<Lane type=\"all\" selected />",
+   "component": "Lane",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-lane",
+   "tokens": [],
+   "todo": [
+    "分路图标（全部分路 / 下游）未导出，当前用通用图标占位"
+   ]
+  },
+  {
+   "id": "nav-icon",
+   "name": "图标",
+   "enName": "NavIcon",
+   "module": "navigation",
+   "status": "placeholder",
+   "summary": "导航图标 74×74，图标 1 / 图标 2，含选中 / 未选中。",
+   "figmaSetIds": [
+    "1:3058"
+   ],
+   "figmaNodeId": "1-3058",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3058",
+   "size": {
+    "w": 74,
+    "h": 74
+   },
+   "variants": [
+    {
+     "id": "1:3059",
+     "name": "图标=图标2, 是否选中=选中"
+    },
+    {
+     "id": "1:3071",
+     "name": "图标=图标1, 是否选中=未选中"
+    }
+   ],
+   "variantProps": {
+    "图标": [
+     "图标2",
+     "图标1"
+    ],
+    "是否选中": [
+     "选中",
+     "未选中"
+    ]
+   },
+   "import": "import { NavIcon } from \"@/components/game-ui\";",
+   "usage": "<NavIcon selected />",
+   "component": "NavIcon",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-nav-icon",
+   "tokens": [],
+   "todo": [
+    "图标切图未导出，当前为占位圆形"
+   ]
+  },
+  {
+   "id": "bottom-nav",
+   "name": "底部导航按钮",
+   "enName": "BottomNavButton",
+   "module": "navigation",
+   "status": "partial",
+   "summary": "底部导航按钮 92×72：圆形图标容器 46×46（选中态底色 #4A4AFF、描边 #91BFFF、外发光）+ 36×36 图标插槽 + 12px 文字 #EEEEEE。状态：默认 / 选中 / 禁用。",
+   "figmaSetIds": [
+    "1:2745"
+   ],
+   "figmaNodeId": "1-2745",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2745",
+   "size": {
+    "w": 92,
+    "h": 72
+   },
+   "variants": [
+    {
+     "id": "1:2746",
+     "name": "底部导航=默认"
+    },
+    {
+     "id": "1:2752",
+     "name": "底部导航=选中"
+    },
+    {
+     "id": "1:2759",
+     "name": "底部导航=禁用"
+    }
+   ],
+   "variantProps": {
+    "底部导航": [
+     "默认",
+     "选中",
+     "禁用"
+    ]
+   },
+   "import": "import { BottomNavButton } from \"@/components/game-ui\";",
+   "usage": "<BottomNavButton icon={<Swords />} label=\"Peak\" state=\"selected\" />",
+   "component": "BottomNavButton",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-bottom-nav",
+   "tokens": [
+    "--g-primary-500",
+    "--g-semantic-ring",
+    "--g-glow-ring"
+   ],
+   "todo": [
+    "图标插槽 36×36 的内容未导出",
+    "默认态与禁用态的圆形容器样式未导出，当前为推断"
+   ]
+  },
+  {
+   "id": "back-title",
+   "name": "返回+标题",
+   "enName": "BackTitle",
+   "module": "navigation",
+   "status": "partial",
+   "summary": "页头「返回 + 标题」：返回图标 59×59，与标题区间距 33；分「返回带按钮」「返回不带按钮」两种。",
+   "figmaSetIds": [
+    "1:2778"
+   ],
+   "figmaNodeId": "1-2778",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2778",
+   "size": {
+    "w": null,
+    "h": 59
+   },
+   "variants": [
+    {
+     "id": "1:2784",
+     "name": "返回的不同样式=返回带按钮"
+    },
+    {
+     "id": "1:2779",
+     "name": "返回的不同样式=返回不带按钮"
+    }
+   ],
+   "variantProps": {
+    "返回的不同样式": [
+     "返回带按钮",
+     "返回不带按钮"
+    ]
+   },
+   "import": "import { BackTitle } from \"@/components/game-ui\";",
+   "usage": "<BackTitle title=\"活动中心\" withButton />",
+   "component": "BackTitle",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-back-title",
+   "tokens": [
+    "--g-space-3xl"
+   ],
+   "todo": [
+    "返回图标 59×59 为切图，当前用箭头近似",
+    "标题与右侧按钮区的字号、内容未被导出"
+   ]
+  },
+  {
+   "id": "collapse",
+   "name": "展开收起",
+   "enName": "CollapseArrow",
+   "module": "navigation",
+   "status": "partial",
+   "summary": "展开收起箭头 28×25：向上收起 / 向下展开，发光 / 不发光。",
+   "figmaSetIds": [
+    "1:3090"
+   ],
+   "figmaNodeId": "1-3090",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3090",
+   "size": {
+    "w": 28,
+    "h": 25
+   },
+   "variants": [
+    {
+     "id": "1:3091",
+     "name": "展开收起箭头=向上收起, 发光和不发光=发光"
+    },
+    {
+     "id": "1:3093",
+     "name": "展开收起箭头=向上收起, 发光和不发光=不发光"
+    },
+    {
+     "id": "1:3095",
+     "name": "展开收起箭头=向下展开, 发光和不发光=不发光"
+    }
+   ],
+   "variantProps": {
+    "展开收起箭头": [
+     "向上收起",
+     "向下展开"
+    ],
+    "发光和不发光": [
+     "发光",
+     "不发光"
+    ]
+   },
+   "import": "import { CollapseArrow } from \"@/components/game-ui\";",
+   "usage": "<CollapseArrow direction=\"up\" glow />",
+   "component": "CollapseArrow",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-collapse",
+   "tokens": [
+    "--g-primary-check",
+    "--g-primary-check-2"
+   ],
+   "todo": [
+    "发光效果用投影近似"
+   ]
+  },
+  {
+   "id": "arrow",
+   "name": "箭头",
+   "enName": "Arrow",
+   "module": "navigation",
+   "status": "partial",
+   "summary": "金色箭头：侧屏浮窗展开箭头 23×43、新手教学弹窗左右切换箭头 30×63。",
+   "figmaSetIds": [
+    "1:5195"
+   ],
+   "figmaNodeId": "1-5195",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5195",
+   "size": {
+    "w": 30,
+    "h": 63
+   },
+   "variants": [
+    {
+     "id": "1:5196",
+     "name": "箭头图标大小=侧屏浮窗展开箭头"
+    },
+    {
+     "id": "1:5198",
+     "name": "箭头图标大小=新手教学弹窗左右切换箭头"
+    }
+   ],
+   "variantProps": {
+    "箭头图标大小": [
+     "侧屏浮窗展开箭头",
+     "新手教学弹窗左右切换箭头"
+    ]
+   },
+   "import": "import { Arrow } from \"@/components/game-ui\";",
+   "usage": "<Arrow type=\"tutorial\" direction=\"left\" />",
+   "component": "Arrow",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-arrow",
+   "tokens": [
+    "--g-gold-arrow",
+    "--g-gold-arrow-2"
+   ],
+   "todo": [
+    "箭头为切图，当前用描边箭头近似"
+   ]
+  },
+  {
+   "id": "page-indicator",
+   "name": "页面指示器",
+   "enName": "PageIndicator",
+   "module": "navigation",
+   "status": "placeholder",
+   "summary": "页面指示器 16×16，分选中和未选中。",
+   "figmaSetIds": [
+    "1:58"
+   ],
+   "figmaNodeId": "1-58",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-58",
+   "size": {
+    "w": 16,
+    "h": 16
+   },
+   "variants": [
+    {
+     "id": "1:59",
+     "name": "名称=页面指示器, 选中和未选中=未选中"
+    },
+    {
+     "id": "1:61",
+     "name": "名称=页面指示器, 选中和未选中=选中"
+    }
+   ],
+   "variantProps": {
+    "名称": [
+     "页面指示器"
+    ],
+    "选中和未选中": [
+     "未选中",
+     "选中"
+    ]
+   },
+   "import": "import { PageIndicator } from \"@/components/game-ui\";",
+   "usage": "<PageIndicator count={4} current={1} />",
+   "component": "PageIndicator",
+   "source": "src/components/game-ui/navigation.tsx",
+   "cssClass": ".g-page-indicator",
+   "tokens": [],
+   "todo": [
+    "圆点选中 / 未选中的颜色与尺寸未被导出，当前为推断"
+   ]
+  },
+  {
+   "id": "currency-bar",
+   "name": "货币",
+   "enName": "CurrencyBar",
+   "module": "display",
+   "status": "partial",
+   "summary": "货币栏：[货币图标 22×22 + 数值]，内边距 4×8、间距 8，可带「+」按钮与黄点。货币类型：点券 / 金币 / 宝石。",
+   "figmaSetIds": [
+    "1:2882"
+   ],
+   "figmaNodeId": "1-2882",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2882",
+   "size": {
+    "w": null,
+    "h": 30
+   },
+   "variants": [
+    {
+     "id": "1:2889",
+     "name": "货币图标=点券, 有加号和无加号=有加号, 是否有黄点=默认"
+    },
+    {
+     "id": "1:2883",
+     "name": "货币图标=金币, 有加号和无加号=有加号, 是否有黄点=默认"
+    },
+    {
+     "id": "1:2895",
+     "name": "货币图标=宝石, 有加号和无加号=有加号, 是否有黄点=默认"
+    }
+   ],
+   "variantProps": {
+    "货币图标": [
+     "点券",
+     "金币",
+     "宝石"
+    ],
+    "有加号和无加号": [
+     "有加号"
+    ],
+    "是否有黄点": [
+     "默认"
+    ]
+   },
+   "import": "import { CurrencyBar } from \"@/components/game-ui\";",
+   "usage": "<CurrencyBar type=\"gold\" value={9999} withPlus />",
+   "component": "CurrencyBar",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-currency-bar",
+   "tokens": [
+    "--g-text-primary"
+   ],
+   "todo": [
+    "「+」按钮的样式未被导出",
+    "货币图标为美术切图，当前用简笔图形近似"
+   ]
+  },
+  {
+   "id": "currency-icon",
+   "name": "货币",
+   "enName": "CurrencyIcon",
+   "module": "display",
+   "status": "placeholder",
+   "summary": "货币图标：宝石 / 金币 / token1 / 奥义 / 点券。",
+   "figmaSetIds": [
+    "1:2824"
+   ],
+   "figmaNodeId": "1-2824",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2824",
+   "size": {
+    "w": 22,
+    "h": 22
+   },
+   "variants": [
+    {
+     "id": "1:2829",
+     "name": "货币图标类型=宝石"
+    },
+    {
+     "id": "1:2833",
+     "name": "货币图标类型=金币"
+    },
+    {
+     "id": "1:2837",
+     "name": "货币图标类型=token1"
+    },
+    {
+     "id": "1:2841",
+     "name": "货币图标类型=奥义"
+    },
+    {
+     "id": "1:2845",
+     "name": "货币图标类型=点券"
+    }
+   ],
+   "variantProps": {
+    "货币图标类型": [
+     "宝石",
+     "金币",
+     "token1",
+     "奥义",
+     "点券"
+    ]
+   },
+   "import": "import { CurrencyIcon } from \"@/components/game-ui\";",
+   "usage": "<CurrencyIcon type=\"gem\" size={22} />",
+   "component": "CurrencyIcon",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-currency-icon",
+   "tokens": [],
+   "todo": [
+    "五枚货币图标均为美术切图，需要你提供 SVG / PNG；当前为简笔占位图形"
+   ]
+  },
+  {
+   "id": "price",
+   "name": "价格",
+   "enName": "Price",
+   "module": "display",
+   "status": "placeholder",
+   "summary": "价格 130×26，含「价格有折扣」变体（现价 + 划线原价）。",
+   "figmaSetIds": [
+    "1:626"
+   ],
+   "figmaNodeId": "1-626",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-626",
+   "size": {
+    "w": 130,
+    "h": 26
+   },
+   "variants": [
+    {
+     "id": "1:627",
+     "name": "Property 1=价格有折扣"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "价格有折扣"
+    ]
+   },
+   "import": "import { Price } from \"@/components/game-ui\";",
+   "usage": "<Price value={294} original={527} currency=\"coupon\" />",
+   "component": "Price",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-price",
+   "tokens": [],
+   "todo": [
+    "现价与原价的字号、颜色、排布未被导出，当前为推断"
+   ]
+  },
+  {
+   "id": "mall-tag",
+   "name": "商城标签",
+   "enName": "MallTag",
+   "module": "display",
+   "status": "placeholder",
+   "summary": "商城标签：新 / 倒计时 / 热卖 / 折扣 + 倒计时。",
+   "figmaSetIds": [
+    "1:646"
+   ],
+   "figmaNodeId": "1-646",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-646",
+   "size": {
+    "w": null,
+    "h": null
+   },
+   "variants": [
+    {
+     "id": "1:650",
+     "name": "Property 1=新+倒计时"
+    },
+    {
+     "id": "1:647",
+     "name": "Property 1=热卖+倒计时"
+    },
+    {
+     "id": "1:653",
+     "name": "Property 1=折扣+倒计时"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "新+倒计时",
+     "热卖+倒计时",
+     "折扣+倒计时"
+    ]
+   },
+   "import": "import { MallTag } from \"@/components/game-ui\";",
+   "usage": "<MallTag type=\"new\" />\n<MallTag type=\"discount\" text=\"-50%\" />",
+   "component": "MallTag",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-mall-tag",
+   "tokens": [],
+   "todo": [
+    "四种标签的切图、文字与尺寸未被导出，需要你补充；当前仅为占位样式"
+   ]
+  },
+  {
+   "id": "corner-tag",
+   "name": "角标",
+   "enName": "CornerTag",
+   "module": "display",
+   "status": "partial",
+   "summary": "角标 75×47：热卖标签 59×28（红底）+ 倒计时标签 74×21。",
+   "figmaSetIds": [
+    "1:84"
+   ],
+   "figmaNodeId": "1-84",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-84",
+   "size": {
+    "w": 75,
+    "h": 47
+   },
+   "variants": [
+    {
+     "id": "1:85",
+     "name": "角标类型=热卖+倒计时"
+    }
+   ],
+   "variantProps": {
+    "角标类型": [
+     "热卖+倒计时"
+    ]
+   },
+   "import": "import { CornerTag } from \"@/components/game-ui\";",
+   "usage": "<CornerTag label=\"热卖\" countdown=\"02:30:00\" />",
+   "component": "CornerTag",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-corner-tag",
+   "tokens": [
+    "--g-semantic-danger"
+   ],
+   "todo": [
+    "热卖标签为红底切图，已用形状近似",
+    "倒计时标签的底色与字号未被导出"
+   ]
+  },
+  {
+   "id": "countdown-tag",
+   "name": "倒计时标签",
+   "enName": "CountdownTag",
+   "module": "display",
+   "status": "placeholder",
+   "summary": "倒计时标签 74×21，按天数显示。",
+   "figmaSetIds": [
+    "1:636"
+   ],
+   "figmaNodeId": "1-636",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-636",
+   "size": {
+    "w": 74,
+    "h": 21
+   },
+   "variants": [
+    {
+     "id": "1:637",
+     "name": "Property 1=天数"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "天数"
+    ]
+   },
+   "import": "import { CountdownTag } from \"@/components/game-ui\";",
+   "usage": "<CountdownTag days={3} />",
+   "component": "CountdownTag",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-countdown-tag",
+   "tokens": [],
+   "todo": [
+    "底色、字号与文案格式（如「剩余3天」）未被导出"
+   ]
+  },
+  {
+   "id": "yellow-dot",
+   "name": "红点",
+   "enName": "YellowDot",
+   "module": "display",
+   "status": "partial",
+   "summary": "提示黄点（红点）：系统小黄点 36×36、活动侧小黄点 34×34、宝箱、灯泡 40×44、NEW 44×20、数字 48×48（文字 12px #201605）。",
+   "figmaSetIds": [
+    "1:2850"
+   ],
+   "figmaNodeId": "1-2850",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2850",
+   "size": {
+    "w": 48,
+    "h": 48
+   },
+   "variants": [
+    {
+     "id": "1:2851",
+     "name": "提示黄点的不同类型=提示黄点, Property 2=系统小黄点"
+    },
+    {
+     "id": "1:2853",
+     "name": "提示黄点的不同类型=提示黄点, Property 2=活动侧小黄点"
+    },
+    {
+     "id": "1:2855",
+     "name": "提示黄点的不同类型=提示黄点, Property 2=系统宝箱黄点"
+    },
+    {
+     "id": "1:2857",
+     "name": "提示黄点的不同类型=提示黄点, Property 2=活动侧宝箱黄点"
+    },
+    {
+     "id": "1:2859",
+     "name": "提示黄点的不同类型=提示黄点, Property 2=系统侧灯泡黄点"
+    },
+    {
+     "id": "1:2861",
+     "name": "提示黄点的不同类型=提示黄点, Property 2=系统侧NEW黄点"
+    },
+    {
+     "id": "1:2863",
+     "name": "提示黄点的不同类型=提示黄点, Property 2=系统侧数字黄点"
+    }
+   ],
+   "variantProps": {
+    "提示黄点的不同类型": [
+     "提示黄点"
+    ],
+    "Property 2": [
+     "系统小黄点",
+     "活动侧小黄点",
+     "系统宝箱黄点",
+     "活动侧宝箱黄点",
+     "系统侧灯泡黄点",
+     "系统侧NEW黄点",
+     "系统侧数字黄点"
+    ]
+   },
+   "import": "import { YellowDot } from \"@/components/game-ui\";",
+   "usage": "<YellowDot type=\"number\" count={2} />",
+   "component": "YellowDot",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-dot",
+   "tokens": [
+    "--g-gold-point"
+   ],
+   "todo": [
+    "宝箱 / 灯泡 / NEW / 活动侧黄点的图形未导出，用图标近似",
+    "数字黄点的底图为切图，当前为金色圆形推断"
+   ]
+  },
+  {
+   "id": "item-icon",
+   "name": "道具图标 / 道具图标",
+   "enName": "ItemIcon",
+   "module": "display",
+   "status": "partial",
+   "summary": "道具图标：大 110×110（品质条 110×26 + 数量 Bebas 24）；小 81×81（品质条 + 名称 13px #A3BBFF + 数量）。含「造型」与「不可领取」变体。",
+   "figmaSetIds": [
+    "1:4353",
+    "1:153"
+   ],
+   "figmaNodeId": "1-4353",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4353",
+   "size": {
+    "w": 110,
+    "h": 110
+   },
+   "variants": [
+    {
+     "id": "1:4354",
+     "name": "底部文本=无文本, 道具状态=不可领取"
+    },
+    {
+     "id": "1:4358",
+     "name": "底部文本=有文本, 道具状态=不可领取"
+    },
+    {
+     "id": "1:154",
+     "name": "道具图标=造型"
+    }
+   ],
+   "variantProps": {
+    "底部文本": [
+     "无文本",
+     "有文本"
+    ],
+    "道具状态": [
+     "不可领取"
+    ],
+    "道具图标": [
+     "造型"
+    ]
+   },
+   "import": "import { ItemIcon } from \"@/components/game-ui\";",
+   "usage": "<ItemIcon size=\"large\" quality=\"purple\" count={999} />\n<ItemIcon size=\"small\" name=\"道具名称\" count={999} locked />",
+   "component": "ItemIcon",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-item-icon",
+   "tokens": [
+    "--g-text-secondary",
+    "--g-font-num-24",
+    "--g-quality-purple"
+   ],
+   "todo": [
+    "道具图为美术资源，用占位块表示",
+    "「不可领取」状态的具体表现（置灰？锁标？）未被导出"
+   ]
+  },
+  {
+   "id": "quality-bar",
+   "name": "品质色",
+   "enName": "QualityBar",
+   "module": "display",
+   "status": "partial",
+   "summary": "品质色条 110×26，位于道具图标底部。目前仅有「紫色」变体。",
+   "figmaSetIds": [
+    "1:4337"
+   ],
+   "figmaNodeId": "1-4337",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4337",
+   "size": {
+    "w": 110,
+    "h": 26
+   },
+   "variants": [
+    {
+     "id": "1:4342",
+     "name": "品质色=紫色"
+    }
+   ],
+   "variantProps": {
+    "品质色": [
+     "紫色"
+    ]
+   },
+   "import": "import { QualityBar } from \"@/components/game-ui\";",
+   "usage": "<QualityBar quality=\"purple\" />",
+   "component": "QualityBar",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-quality-bar",
+   "tokens": [
+    "--g-quality-purple"
+   ],
+   "todo": [
+    "其余品质（白 / 绿 / 蓝 / 橙 / 红）的颜色需你补充；现有 quality 色值为推断"
+   ]
+  },
+  {
+   "id": "card",
+   "name": "造型卡面",
+   "enName": "Card",
+   "module": "display",
+   "status": "placeholder",
+   "summary": "造型卡面 170×260。",
+   "figmaSetIds": [
+    "1:150"
+   ],
+   "figmaNodeId": "1-150",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-150",
+   "size": {
+    "w": 170,
+    "h": 260
+   },
+   "variants": [
+    {
+     "id": "1:151",
+     "name": "不同造型卡面=1"
+    }
+   ],
+   "variantProps": {
+    "不同造型卡面": [
+     "1"
+    ]
+   },
+   "import": "import { Card } from \"@/components/game-ui\";",
+   "usage": "<Card />",
+   "component": "Card",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-card",
+   "tokens": [],
+   "todo": [
+    "造型卡面为美术切图，需要提供素材"
+   ]
+  },
+  {
+   "id": "skin-nameplate",
+   "name": "皮肤铭牌",
+   "enName": "SkinNameplate",
+   "module": "display",
+   "status": "placeholder",
+   "summary": "皮肤铭牌：神话 142×79、稀世 77×43。",
+   "figmaSetIds": [
+    "1:79"
+   ],
+   "figmaNodeId": "1-79",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-79",
+   "size": {
+    "w": 142,
+    "h": 79
+   },
+   "variants": [
+    {
+     "id": "1:80",
+     "name": "皮肤类型=神话"
+    },
+    {
+     "id": "1:82",
+     "name": "皮肤类型=稀世"
+    }
+   ],
+   "variantProps": {
+    "皮肤类型": [
+     "神话",
+     "稀世"
+    ]
+   },
+   "import": "import { SkinNameplate } from \"@/components/game-ui\";",
+   "usage": "<SkinNameplate type=\"myth\" />",
+   "component": "SkinNameplate",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-nameplate",
+   "tokens": [],
+   "todo": [
+    "铭牌为美术切图，需要提供素材"
+   ]
+  },
+  {
+   "id": "download-progress",
+   "name": "下载进度",
+   "enName": "DownloadProgress",
+   "module": "display",
+   "status": "partial",
+   "summary": "资源下载进度 185×121：未下载（图标 82×82 + 资源大小数值）、下载中（进度环 83×83 + 描述 185×21）。",
+   "figmaSetIds": [
+    "1:161"
+   ],
+   "figmaNodeId": "1-161",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-161",
+   "size": {
+    "w": 185,
+    "h": 121
+   },
+   "variants": [
+    {
+     "id": "1:162",
+     "name": "状态=未下载"
+    },
+    {
+     "id": "1:169",
+     "name": "状态=下载中"
+    }
+   ],
+   "variantProps": {
+    "状态": [
+     "未下载",
+     "下载中"
+    ]
+   },
+   "import": "import { DownloadProgress } from \"@/components/game-ui\";",
+   "usage": "<DownloadProgress state=\"downloading\" percent={62} text=\"12.5MB\" />",
+   "component": "DownloadProgress",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-download",
+   "tokens": [
+    "--g-primary-check"
+   ],
+   "todo": [
+    "进度环 83×83 的底色与中心文字未被导出",
+    "下载图标的蓝色箭头为切图，已用矢量近似"
+   ]
+  },
+  {
+   "id": "caption",
+   "name": "描述",
+   "enName": "Caption",
+   "module": "display",
+   "status": "partial",
+   "summary": "描述文本 185×21，语言：英文。",
+   "figmaSetIds": [
+    "1:5644"
+   ],
+   "figmaNodeId": "1-5644",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5644",
+   "size": {
+    "w": 185,
+    "h": 21
+   },
+   "variants": [
+    {
+     "id": "1:5645",
+     "name": "语言=英文"
+    }
+   ],
+   "variantProps": {
+    "语言": [
+     "英文"
+    ]
+   },
+   "import": "import { Caption } from \"@/components/game-ui\";",
+   "usage": "<Caption>Resource pack</Caption>",
+   "component": "Caption",
+   "source": "src/components/game-ui/display.tsx",
+   "cssClass": ".g-caption",
+   "tokens": [
+    "--g-text-tertiary"
+   ],
+   "todo": [
+    "字号与颜色未被导出，当前为 14px #808CCD 推断"
+   ]
+  },
+  {
+   "id": "item-frame",
+   "name": "ITEM-FRAME-001",
+   "enName": "ItemFrame",
+   "module": "display",
+   "status": "partial",
+   "summary": "ITEM-FRAME-001 道具格 36×36，圆角 2.25，底色 #0B0D2C，细描边。属性：Size=48、Quality、Content=Head/Icon。",
+   "figmaSetIds": [
+    "1:1556"
+   ],
+   "figmaNodeId": "1-1556",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-1556",
+   "size": {
+    "w": 36,
+    "h": 36
+   },
+   "variants": [
+    {
+     "id": "1:2576",
+     "name": "Size=48, Quality=Default, Content=Head"
+    },
+    {
+     "id": "1:2583",
+     "name": "Size=48, Quality=Default, Content=Icon"
+    }
+   ],
+   "variantProps": {
+    "Size": [
+     "48"
+    ],
+    "Quality": [
+     "Default"
+    ],
+    "Content": [
+     "Head",
+     "Icon"
+    ]
+   },
+   "import": "import { ItemFrame } from \"@/components/game-ui\";",
+   "usage": "<ItemFrame quality=\"purple\" />",
+   "component": "ItemFrame",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-item-frame",
+   "tokens": [
+    "--g-bg-panel",
+    "--g-radius-item"
+   ],
+   "todo": [
+    "Quality（品质）各档对应的描边色未被导出",
+    "Content=Head / Icon 的内容样式未被导出"
+   ]
+  },
+  {
+   "id": "avatar-status",
+   "name": "组件/控件/头像状态",
+   "enName": "AvatarStatus",
+   "module": "identity",
+   "status": "placeholder",
+   "summary": "头像状态 75×75：在线 / 变灰。",
+   "figmaSetIds": [
+    "1:13"
+   ],
+   "figmaNodeId": "1-13",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-13",
+   "size": {
+    "w": 75,
+    "h": 75
+   },
+   "variants": [
+    {
+     "id": "1:14",
+     "name": "状态=变灰"
+    },
+    {
+     "id": "1:16",
+     "name": "状态=在线"
+    }
+   ],
+   "variantProps": {
+    "状态": [
+     "变灰",
+     "在线"
+    ]
+   },
+   "import": "import { AvatarStatus } from \"@/components/game-ui\";",
+   "usage": "<AvatarStatus online />",
+   "component": "AvatarStatus",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-avatar-status",
+   "tokens": [],
+   "todo": [
+    "在线状态标的样式未被导出；头像为美术资源"
+   ]
+  },
+  {
+   "id": "avatar-frame",
+   "name": "元素/图标/头像框 / 头像框",
+   "enName": "AvatarFrame",
+   "module": "identity",
+   "status": "placeholder",
+   "summary": "头像框：96×96（灰色）、83×83、97×97 三种。",
+   "figmaSetIds": [
+    "1:18",
+    "1:1113"
+   ],
+   "figmaNodeId": "1-18",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-18",
+   "size": {
+    "w": 96,
+    "h": 96
+   },
+   "variants": [
+    {
+     "id": "1:19",
+     "name": "Property 1=灰色"
+    },
+    {
+     "id": "1:21",
+     "name": "Property 1=Frame 629"
+    },
+    {
+     "id": "1:23",
+     "name": "Property 1=Frame 547"
+    },
+    {
+     "id": "1:1157",
+     "name": "Property 1=Frame 557"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "灰色",
+     "Frame 629",
+     "Frame 547",
+     "Frame 557"
+    ]
+   },
+   "import": "import { AvatarFrame } from \"@/components/game-ui\";",
+   "usage": "<AvatarFrame variant=\"gray\" />",
+   "component": "AvatarFrame",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-avatar-frame",
+   "tokens": [],
+   "todo": [
+    "头像框为美术切图，需要提供素材"
+   ]
+  },
+  {
+   "id": "avatar",
+   "name": "元素/图标/头像",
+   "enName": "Avatar",
+   "module": "identity",
+   "status": "placeholder",
+   "summary": "头像占位组件。",
+   "figmaSetIds": [
+    "1:716"
+   ],
+   "figmaNodeId": "1-716",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-716",
+   "size": {
+    "w": 96,
+    "h": 96
+   },
+   "variants": [
+    {
+     "id": "1:995",
+     "name": "Property 1=valorpass419"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "valorpass419"
+    ]
+   },
+   "import": "import { Avatar } from \"@/components/game-ui\";",
+   "usage": "<Avatar />",
+   "component": "Avatar",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-avatar",
+   "tokens": [],
+   "todo": [
+    "头像图为美术资源，需要提供素材"
+   ]
+  },
+  {
+   "id": "rank-frame",
+   "name": "元素/图标/段位框",
+   "enName": "RankFrame",
+   "module": "identity",
+   "status": "placeholder",
+   "summary": "段位框，9 个尺寸约 305×462 至 357×485。",
+   "figmaSetIds": [
+    "1:25"
+   ],
+   "figmaNodeId": "1-25",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-25",
+   "size": {
+    "w": 357,
+    "h": 483
+   },
+   "variants": [
+    {
+     "id": "1:26",
+     "name": "Property 1=Frame 697"
+    },
+    {
+     "id": "1:28",
+     "name": "Property 1=Frame 698"
+    },
+    {
+     "id": "1:30",
+     "name": "Property 1=Frame 699"
+    },
+    {
+     "id": "1:32",
+     "name": "Property 1=Frame 700"
+    },
+    {
+     "id": "1:35",
+     "name": "Property 1=Frame 701"
+    },
+    {
+     "id": "1:37",
+     "name": "Property 1=Frame 702"
+    },
+    {
+     "id": "1:39",
+     "name": "Property 1=Frame 703"
+    },
+    {
+     "id": "1:41",
+     "name": "Property 1=Frame 704"
+    },
+    {
+     "id": "1:43",
+     "name": "Property 1=Frame 705"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "Frame 697",
+     "Frame 698",
+     "Frame 699",
+     "Frame 700",
+     "Frame 701",
+     "Frame 702",
+     "Frame 703",
+     "Frame 704",
+     "Frame 705"
+    ]
+   },
+   "import": "import { RankFrame } from \"@/components/game-ui\";",
+   "usage": "<RankFrame />",
+   "component": "RankFrame",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-rank-frame",
+   "tokens": [],
+   "todo": [
+    "段位框为美术切图，需要提供素材"
+   ]
+  },
+  {
+   "id": "summon-skill",
+   "name": "元素/图标/召唤师技能",
+   "enName": "SummonSkill",
+   "module": "identity",
+   "status": "placeholder",
+   "summary": "召唤师技能图标，10 个。",
+   "figmaSetIds": [
+    "1:693"
+   ],
+   "figmaNodeId": "1-693",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-693",
+   "size": {
+    "w": 80,
+    "h": 80
+   },
+   "variants": [
+    {
+     "id": "1:694",
+     "name": "Property 1=Default"
+    },
+    {
+     "id": "1:696",
+     "name": "Property 1=Default"
+    },
+    {
+     "id": "1:698",
+     "name": "Property 1=Default"
+    },
+    {
+     "id": "1:700",
+     "name": "Property 1=Default"
+    },
+    {
+     "id": "1:702",
+     "name": "Property 1=Default"
+    },
+    {
+     "id": "1:704",
+     "name": "Property 1=Default"
+    },
+    {
+     "id": "1:706",
+     "name": "Property 1=Default"
+    },
+    {
+     "id": "1:708",
+     "name": "Property 1=Default"
+    },
+    {
+     "id": "1:710",
+     "name": "Property 1=Default"
+    },
+    {
+     "id": "1:712",
+     "name": "Property 1=Default"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "Default"
+    ]
+   },
+   "import": "import { SummonSkill } from \"@/components/game-ui\";",
+   "usage": "<SummonSkill />",
+   "component": "SummonSkill",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-summon-skill",
+   "tokens": [],
+   "todo": [
+    "召唤师技能图标为美术切图，需要提供素材"
+   ]
+  },
+  {
+   "id": "team-avatar",
+   "name": "组队房间头像",
+   "enName": "TeamAvatar",
+   "module": "identity",
+   "status": "placeholder",
+   "summary": "组队房间头像：位置为空 / 房主 110×151 / 队员 160×177。",
+   "figmaSetIds": [
+    "1:88"
+   ],
+   "figmaNodeId": "1-88",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-88",
+   "size": {
+    "w": 160,
+    "h": 177
+   },
+   "variants": [
+    {
+     "id": "1:89",
+     "name": "玩家身份和空置情况=位置为空"
+    },
+    {
+     "id": "1:93",
+     "name": "玩家身份和空置情况=房主"
+    },
+    {
+     "id": "1:100",
+     "name": "玩家身份和空置情况=队员"
+    }
+   ],
+   "variantProps": {
+    "玩家身份和空置情况": [
+     "位置为空",
+     "房主",
+     "队员"
+    ]
+   },
+   "import": "import { TeamAvatar } from \"@/components/game-ui\";",
+   "usage": "<TeamAvatar role=\"member\" />",
+   "component": "TeamAvatar",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-team-avatar",
+   "tokens": [],
+   "todo": [
+    "内部结构未被导出，需要补充头像、等级、身份标的布局"
+   ]
+  },
+  {
+   "id": "team-info",
+   "name": "组队房间信息",
+   "enName": "TeamInfo",
+   "module": "identity",
+   "status": "placeholder",
+   "summary": "组队房间信息：配对中 / 离线 / 在线 败方MVP 235×75 / 在线 胜方MVP 241×73。",
+   "figmaSetIds": [
+    "1:108"
+   ],
+   "figmaNodeId": "1-108",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-108",
+   "size": {
+    "w": 241,
+    "h": 73
+   },
+   "variants": [
+    {
+     "id": "1:109",
+     "name": "玩家在线状态=配对中"
+    },
+    {
+     "id": "1:117",
+     "name": "玩家在线状态=离线"
+    },
+    {
+     "id": "1:124",
+     "name": "玩家在线状态=在线 败方MVP"
+    },
+    {
+     "id": "1:137",
+     "name": "玩家在线状态=在线 胜方MVP"
+    }
+   ],
+   "variantProps": {
+    "玩家在线状态": [
+     "配对中",
+     "离线",
+     "在线 败方MVP",
+     "在线 胜方MVP"
+    ]
+   },
+   "import": "import { TeamInfo } from \"@/components/game-ui\";",
+   "usage": "<TeamInfo state=\"online\" mvp=\"win\" />",
+   "component": "TeamInfo",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-team-info",
+   "tokens": [],
+   "todo": [
+    "内部结构未被导出，需要补充昵称、段位、MVP 标的布局"
+   ]
+  },
+  {
+   "id": "toast",
+   "name": "toast提示",
+   "enName": "Toast",
+   "module": "feedback",
+   "status": "partial",
+   "summary": "Toast 提示 1137 宽：一行 102 / 两行 135 / 三行 165，内边距 39/36/38，文字 22px #D1C39C，居中。",
+   "figmaSetIds": [
+    "1:2765"
+   ],
+   "figmaNodeId": "1-2765",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2765",
+   "size": {
+    "w": 1137,
+    "h": 102
+   },
+   "variants": [
+    {
+     "id": "1:2766",
+     "name": "toast提示的三种情况=一行"
+    },
+    {
+     "id": "1:2768",
+     "name": "toast提示的三种情况=两行"
+    },
+    {
+     "id": "1:2770",
+     "name": "toast提示的三种情况=三行"
+    }
+   ],
+   "variantProps": {
+    "toast提示的三种情况": [
+     "一行",
+     "两行",
+     "三行"
+    ]
+   },
+   "import": "import { Toast } from \"@/components/game-ui\";",
+   "usage": "<Toast>资源优先下载中，下载成功后方可查看</Toast>",
+   "component": "Toast",
+   "source": "src/components/game-ui/feedback.tsx",
+   "cssClass": ".g-toast",
+   "tokens": [
+    "--g-bg-toast",
+    "--g-text-gold-soft",
+    "--g-font-subtitle-22"
+   ],
+   "todo": [
+    "背景为 1137 宽切图，已用横向渐变近似",
+    "显示时长与出现 / 消失动效未定义"
+   ]
+  },
+  {
+   "id": "tip",
+   "name": "Tip",
+   "enName": "Tip",
+   "module": "feedback",
+   "status": "done",
+   "summary": "小提示：高 30，底色 rgba(13,14,44,.95)，描边 2px #353594，圆角 2，内边距 10×34，文字 18px #C8D4FF，带投影。",
+   "figmaSetIds": [
+    "1:2741"
+   ],
+   "figmaNodeId": "1-2741",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-2741",
+   "size": {
+    "w": null,
+    "h": 30
+   },
+   "variants": [],
+   "variantProps": {},
+   "import": "import { Tip } from \"@/components/game-ui\";",
+   "usage": "<Tip>描述文本</Tip>",
+   "component": "Tip",
+   "source": "src/components/game-ui/feedback.tsx",
+   "cssClass": ".g-tip",
+   "tokens": [
+    "--g-border-tip",
+    "--g-text-tip",
+    "--g-pad-tip"
+   ],
+   "todo": []
+  },
+  {
+   "id": "loading",
+   "name": "加载中",
+   "enName": "Loading",
+   "module": "feedback",
+   "status": "partial",
+   "summary": "加载中 158×158，可带 24px 描述文字 #8D9CDC（整体 158×208）。",
+   "figmaSetIds": [
+    "1:4749"
+   ],
+   "figmaNodeId": "1-4749",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4749",
+   "size": {
+    "w": 158,
+    "h": 158
+   },
+   "variants": [
+    {
+     "id": "1:4750",
+     "name": "是否有文本=没有文本"
+    },
+    {
+     "id": "1:4754",
+     "name": "是否有文本=有文本"
+    }
+   ],
+   "variantProps": {
+    "是否有文本": [
+     "没有文本",
+     "有文本"
+    ]
+   },
+   "import": "import { Loading } from \"@/components/game-ui\";",
+   "usage": "<Loading text=\"加载中\" />",
+   "component": "Loading",
+   "source": "src/components/game-ui/feedback.tsx",
+   "cssClass": ".g-loading",
+   "tokens": [
+    "--g-text-loading"
+   ],
+   "todo": [
+    "加载动画图形未被导出，当前用旋转环近似"
+   ]
+  },
+  {
+   "id": "empty",
+   "name": "空状态",
+   "enName": "EmptyState",
+   "module": "feedback",
+   "status": "partial",
+   "summary": "空状态 152×171（插图 144×108），分有文本 / 无文本。",
+   "figmaSetIds": [
+    "1:4330"
+   ],
+   "figmaNodeId": "1-4330",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4330",
+   "size": {
+    "w": 152,
+    "h": 171
+   },
+   "variants": [
+    {
+     "id": "1:4333",
+     "name": "Property 1=有文本"
+    },
+    {
+     "id": "1:4331",
+     "name": "Property 1=无文本"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "有文本",
+     "无文本"
+    ]
+   },
+   "import": "import { EmptyState } from \"@/components/game-ui\";",
+   "usage": "<EmptyState text=\"暂无数据\" />",
+   "component": "EmptyState",
+   "source": "src/components/game-ui/feedback.tsx",
+   "cssClass": ".g-empty",
+   "tokens": [],
+   "todo": [
+    "空状态插图 144×108 未导出；文本字号与颜色未导出"
+   ]
+  },
+  {
+   "id": "close",
+   "name": "关闭",
+   "enName": "CloseButton",
+   "module": "feedback",
+   "status": "done",
+   "summary": "关闭按钮：小 21×21（白色叉号）、大 47×47（金色叉号 #A68F5E）。",
+   "figmaSetIds": [
+    "1:5625"
+   ],
+   "figmaNodeId": "1-5625",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5625",
+   "size": {
+    "w": 47,
+    "h": 47
+   },
+   "variants": [
+    {
+     "id": "1:5626",
+     "name": "关闭图标大小=小按钮"
+    },
+    {
+     "id": "1:5628",
+     "name": "关闭图标大小=大按钮"
+    }
+   ],
+   "variantProps": {
+    "关闭图标大小": [
+     "小按钮",
+     "大按钮"
+    ]
+   },
+   "import": "import { CloseButton } from \"@/components/game-ui\";",
+   "usage": "<CloseButton size=\"large\" onClick={fn} />",
+   "component": "CloseButton",
+   "source": "src/components/game-ui/feedback.tsx",
+   "cssClass": ".g-close",
+   "tokens": [
+    "--g-gold-close"
+   ],
+   "todo": []
+  },
+  {
+   "id": "dialog",
+   "name": "通用弹窗 / 通用弹窗",
+   "enName": "Dialog",
+   "module": "overlays",
+   "status": "partial",
+   "summary": "通用弹窗（按底板分三级）：S 786×403、M 786×518、L 1154×630。在 1280×720 窄屏中的位置已记录。",
+   "figmaSetIds": [
+    "1:4826",
+    "1:5214"
+   ],
+   "figmaNodeId": "1-4826",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4826",
+   "size": {
+    "w": 786,
+    "h": 403
+   },
+   "variants": [
+    {
+     "id": "1:4827",
+     "name": "通用弹窗底板=三级通用弹窗-S"
+    },
+    {
+     "id": "1:4839",
+     "name": "通用弹窗底板=二级通用弹窗-M"
+    },
+    {
+     "id": "1:4831",
+     "name": "通用弹窗底板=一级通用弹窗-L"
+    },
+    {
+     "id": "1:5215",
+     "name": "Property 1=三级通用弹窗底板"
+    },
+    {
+     "id": "1:5218",
+     "name": "Property 1=二级通用弹窗底板"
+    },
+    {
+     "id": "1:5221",
+     "name": "Property 1=一级通用弹窗底板"
+    }
+   ],
+   "variantProps": {
+    "通用弹窗底板": [
+     "三级通用弹窗-S",
+     "二级通用弹窗-M",
+     "一级通用弹窗-L"
+    ],
+    "Property 1": [
+     "三级通用弹窗底板",
+     "二级通用弹窗底板",
+     "一级通用弹窗底板"
+    ]
+   },
+   "import": "import { Dialog } from \"@/components/game-ui\";",
+   "usage": "<Dialog size=\"m\" title=\"提示\" footer={<><GameButton level={2} color=\"blue\">取消</GameButton><GameButton level={2} color=\"yellow\">确定</GameButton></>}>\n  内容\n</Dialog>",
+   "component": "Dialog",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-dialog",
+   "tokens": [
+    "--g-bg-dialog",
+    "--g-border-dropdown",
+    "--g-font-title-28"
+   ],
+   "todo": [
+    "弹窗底板的边框与底纹为切图（CMP-BASEPLATE），内部结构未被导出，当前为推断布局",
+    "标题、正文、按钮区的间距需要核对",
+    "出现 / 关闭动效未定义"
+   ]
+  },
+  {
+   "id": "dialog-s",
+   "name": "三级通用弹窗S",
+   "enName": "DialogS",
+   "module": "overlays",
+   "status": "partial",
+   "summary": "三级通用弹窗 S 786×403，常用类型：两个按钮右上角无关闭按钮、单个按钮有勾选、类型 5。",
+   "figmaSetIds": [
+    "1:5052"
+   ],
+   "figmaNodeId": "1-5052",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5052",
+   "size": {
+    "w": 786,
+    "h": 403
+   },
+   "variants": [
+    {
+     "id": "1:5063",
+     "name": "弹窗常用类型=两个按钮右上角无关闭按钮"
+    },
+    {
+     "id": "1:5069",
+     "name": "弹窗常用类型=单个按钮有勾选"
+    },
+    {
+     "id": "1:5074",
+     "name": "弹窗常用类型=弹窗常用类型5"
+    }
+   ],
+   "variantProps": {
+    "弹窗常用类型": [
+     "两个按钮右上角无关闭按钮",
+     "单个按钮有勾选",
+     "弹窗常用类型5"
+    ]
+   },
+   "import": "import { DialogS } from \"@/components/game-ui\";",
+   "usage": "<DialogS variant=\"single-with-check\" title=\"提示\">内容</DialogS>",
+   "component": "DialogS",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-dialog.g-dialog--s",
+   "tokens": [],
+   "todo": [
+    "「单个按钮有勾选」中勾选框的文案与位置未被导出",
+    "「弹窗常用类型 5」的内容需要你说明"
+   ]
+  },
+  {
+   "id": "dialog-m",
+   "name": "二级通用弹窗-M",
+   "enName": "DialogM",
+   "module": "overlays",
+   "status": "partial",
+   "summary": "二级通用弹窗 M 786×518，常用类型：单个按钮、两个按钮、购买道具、规则弹窗。",
+   "figmaSetIds": [
+    "1:4843"
+   ],
+   "figmaNodeId": "1-4843",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4843",
+   "size": {
+    "w": 786,
+    "h": 518
+   },
+   "variants": [
+    {
+     "id": "1:4844",
+     "name": "弹窗常用类型=单个按钮"
+    },
+    {
+     "id": "1:4848",
+     "name": "弹窗常用类型=两个按钮"
+    },
+    {
+     "id": "1:4854",
+     "name": "弹窗常用类型=购买道具"
+    },
+    {
+     "id": "1:4872",
+     "name": "弹窗常用类型=规则弹窗"
+    }
+   ],
+   "variantProps": {
+    "弹窗常用类型": [
+     "单个按钮",
+     "两个按钮",
+     "购买道具",
+     "规则弹窗"
+    ]
+   },
+   "import": "import { DialogM } from \"@/components/game-ui\";",
+   "usage": "<DialogM variant=\"two-buttons\" title=\"确认购买\">内容</DialogM>",
+   "component": "DialogM",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-dialog.g-dialog--m",
+   "tokens": [],
+   "todo": [
+    "「购买道具」类型的内部布局（道具、价格、按钮）未被导出"
+   ]
+  },
+  {
+   "id": "dialog-l",
+   "name": "通用弹窗",
+   "enName": "DialogL",
+   "module": "overlays",
+   "status": "partial",
+   "summary": "一级通用弹窗 L 1154×630 的两种布局：有侧栏、顶部有横向导航。",
+   "figmaSetIds": [
+    "1:5231"
+   ],
+   "figmaNodeId": "1-5231",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5231",
+   "size": {
+    "w": 1154,
+    "h": 630
+   },
+   "variants": [
+    {
+     "id": "1:5232",
+     "name": "大弹窗名称=一级通用弹窗-L, 弹窗内不同布局=有侧栏"
+    },
+    {
+     "id": "1:5241",
+     "name": "大弹窗名称=一级通用弹窗-L, 弹窗内不同布局=顶部有横向导航"
+    }
+   ],
+   "variantProps": {
+    "大弹窗名称": [
+     "一级通用弹窗-L"
+    ],
+    "弹窗内不同布局": [
+     "有侧栏",
+     "顶部有横向导航"
+    ]
+   },
+   "import": "import { DialogL } from \"@/components/game-ui\";",
+   "usage": "<DialogL layout=\"sidebar\" title=\"活动\" sidebar={[{ key: \"a\", label: \"页签一\" }]}>\n  内容\n</DialogL>",
+   "component": "DialogL",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-dialog.g-dialog--l",
+   "tokens": [],
+   "todo": [
+    "侧栏与顶部横向导航的尺寸与内容未被导出，当前复用二级导航 / 横向导航组件"
+   ]
+  },
+  {
+   "id": "rules-dialog",
+   "name": "规则弹窗",
+   "enName": "RulesDialog",
+   "module": "overlays",
+   "status": "partial",
+   "summary": "规则弹窗 1280×720，显示内容：双页签-规则、活动规则、双页签-教程。",
+   "figmaSetIds": [
+    "1:5262"
+   ],
+   "figmaNodeId": "1-5262",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5262",
+   "size": {
+    "w": 1280,
+    "h": 720
+   },
+   "variants": [
+    {
+     "id": "1:5281",
+     "name": "显示内容=双页签-规则"
+    },
+    {
+     "id": "1:5292",
+     "name": "显示内容=活动规则"
+    },
+    {
+     "id": "1:5263",
+     "name": "显示内容=双页签-教程"
+    }
+   ],
+   "variantProps": {
+    "显示内容": [
+     "双页签-规则",
+     "活动规则",
+     "双页签-教程"
+    ]
+   },
+   "import": "import { RulesDialog } from \"@/components/game-ui\";",
+   "usage": "<RulesDialog tabs={[\"规则\", \"教程\"]} active=\"规则\">规则正文</RulesDialog>",
+   "component": "RulesDialog",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-rules",
+   "tokens": [],
+   "todo": [
+    "正文区域的高度、滚动条样式、字号未被导出"
+   ]
+  },
+  {
+   "id": "full-dialog",
+   "name": "通屏弹窗",
+   "enName": "FullDialog",
+   "module": "overlays",
+   "status": "placeholder",
+   "summary": "通屏弹窗：窄屏，单个标题 + 两个按钮。",
+   "figmaSetIds": [
+    "1:4875"
+   ],
+   "figmaNodeId": "1-4875",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4875",
+   "size": {
+    "w": 1280,
+    "h": 720
+   },
+   "variants": [
+    {
+     "id": "1:4960",
+     "name": "是否宽屏窄屏=窄屏, 标题和按钮数量=单个标题+两个按钮"
+    }
+   ],
+   "variantProps": {
+    "是否宽屏窄屏": [
+     "窄屏"
+    ],
+    "标题和按钮数量": [
+     "单个标题+两个按钮"
+    ]
+   },
+   "import": "import { FullDialog } from \"@/components/game-ui\";",
+   "usage": "<FullDialog title=\"标题\" />",
+   "component": "FullDialog",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-full-dialog",
+   "tokens": [],
+   "todo": [
+    "该组件没有被导出内部结构，需要你补充布局说明"
+   ]
+  },
+  {
+   "id": "activity-dialog",
+   "name": "活动专属弹窗",
+   "enName": "ActivityDialog",
+   "module": "overlays",
+   "status": "placeholder",
+   "summary": "活动专属弹窗：窄屏，规则 / 教学。",
+   "figmaSetIds": [
+    "1:5182"
+   ],
+   "figmaNodeId": "1-5182",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5182",
+   "size": {
+    "w": 1280,
+    "h": 720
+   },
+   "variants": [
+    {
+     "id": "1:5186",
+     "name": "宽屏和窄屏=窄屏, 教学和规则=规则"
+    }
+   ],
+   "variantProps": {
+    "宽屏和窄屏": [
+     "窄屏"
+    ],
+    "教学和规则": [
+     "规则"
+    ]
+   },
+   "import": "import { ActivityDialog } from \"@/components/game-ui\";",
+   "usage": "<ActivityDialog section=\"rules\" />",
+   "component": "ActivityDialog",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-activity-dialog",
+   "tokens": [],
+   "todo": [
+    "内部结构未被导出，需要你补充布局说明"
+   ]
+  },
+  {
+   "id": "tutorial-dialog",
+   "name": "TutorialDialog",
+   "enName": "TutorialDialog",
+   "module": "overlays",
+   "status": "placeholder",
+   "summary": "新手教学弹窗 1057×657，圆角 8/8/0/0，位于窄屏 (112, 32)。",
+   "figmaSetIds": [
+    "1:5200"
+   ],
+   "figmaNodeId": "1-5200",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5200",
+   "size": {
+    "w": 1057,
+    "h": 657
+   },
+   "variants": [],
+   "variantProps": {},
+   "import": "import { TutorialDialog } from \"@/components/game-ui\";",
+   "usage": "<TutorialDialog>教学内容</TutorialDialog>",
+   "component": "TutorialDialog",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-tutorial",
+   "tokens": [],
+   "todo": [
+    "内部结构（插图、左右切换箭头、分页指示器）未被导出，当前为推断"
+   ]
+  },
+  {
+   "id": "mask",
+   "name": "遮罩",
+   "enName": "Mask",
+   "module": "overlays",
+   "status": "done",
+   "summary": "遮罩：宽屏 1560×720、窄屏 1280×720，深蓝紫纵向渐变。",
+   "figmaSetIds": [
+    "1:4820"
+   ],
+   "figmaNodeId": "1-4820",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4820",
+   "size": {
+    "w": 1280,
+    "h": 720
+   },
+   "variants": [
+    {
+     "id": "1:4823",
+     "name": "宽屏和窄屏=窄屏"
+    },
+    {
+     "id": "1:4821",
+     "name": "宽屏和窄屏=宽屏"
+    }
+   ],
+   "variantProps": {
+    "宽屏和窄屏": [
+     "窄屏",
+     "宽屏"
+    ]
+   },
+   "import": "import { Mask } from \"@/components/game-ui\";",
+   "usage": "<Mask width={1280} height={720} />",
+   "component": "Mask",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-mask",
+   "tokens": [
+    "--g-bg-overlay"
+   ],
+   "todo": []
+  },
+  {
+   "id": "share",
+   "name": "分享",
+   "enName": "Share",
+   "module": "overlays",
+   "status": "placeholder",
+   "summary": "分享：窄屏-系统分享弹窗、窄屏-活动分享弹窗，1278×720。",
+   "figmaSetIds": [
+    "1:445"
+   ],
+   "figmaNodeId": "1-445",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-445",
+   "size": {
+    "w": 1278,
+    "h": 720
+   },
+   "variants": [
+    {
+     "id": "1:470",
+     "name": "活动和系统弹窗分享类型=窄屏-系统分享弹窗"
+    },
+    {
+     "id": "1:523",
+     "name": "活动和系统弹窗分享类型=窄屏-活动分享弹窗"
+    }
+   ],
+   "variantProps": {
+    "活动和系统弹窗分享类型": [
+     "窄屏-系统分享弹窗",
+     "窄屏-活动分享弹窗"
+    ]
+   },
+   "import": "import { Share } from \"@/components/game-ui\";",
+   "usage": "<Share variant=\"system\" />",
+   "component": "Share",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-share",
+   "tokens": [],
+   "todo": [
+    "内部分享按钮、标题、底板均为切图且未导出，需要补充"
+   ]
+  },
+  {
+   "id": "story-overlay",
+   "name": "剧情对话-浮层",
+   "enName": "StoryOverlay",
+   "module": "overlays",
+   "status": "partial",
+   "summary": "剧情对话浮层 1280×720：单人、双人左、双人右。",
+   "figmaSetIds": [
+    "1:5302"
+   ],
+   "figmaNodeId": "1-5302",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5302",
+   "size": {
+    "w": 1280,
+    "h": 720
+   },
+   "variants": [
+    {
+     "id": "1:5315",
+     "name": "Property 1=单人"
+    },
+    {
+     "id": "1:5303",
+     "name": "Property 1=双人左"
+    },
+    {
+     "id": "1:5327",
+     "name": "Property 1=双人右"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "单人",
+     "双人左",
+     "双人右"
+    ]
+   },
+   "import": "import { StoryOverlay } from \"@/components/game-ui\";",
+   "usage": "<StoryOverlay layout=\"single\" speaker=\"旁白\" text=\"……\" />",
+   "component": "StoryOverlay",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-story",
+   "tokens": [
+    "--g-bg-panel",
+    "--g-border-bubble"
+   ],
+   "todo": [
+    "对话底板为切图，未还原；人物立绘为美术资源",
+    "说话人名、正文的字号未被导出"
+   ]
+  },
+  {
+   "id": "story-bubble",
+   "name": "剧情对话-气泡",
+   "enName": "StoryBubble",
+   "module": "overlays",
+   "status": "partial",
+   "summary": "剧情对话气泡：单人、双人左、双人右。",
+   "figmaSetIds": [
+    "1:5339"
+   ],
+   "figmaNodeId": "1-5339",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5339",
+   "size": {
+    "w": null,
+    "h": null
+   },
+   "variants": [
+    {
+     "id": "1:5364",
+     "name": "人物=双人右"
+    },
+    {
+     "id": "1:5340",
+     "name": "人物=单人"
+    },
+    {
+     "id": "1:5352",
+     "name": "人物=双人左"
+    }
+   ],
+   "variantProps": {
+    "人物": [
+     "双人右",
+     "单人",
+     "双人左"
+    ]
+   },
+   "import": "import { StoryBubble } from \"@/components/game-ui\";",
+   "usage": "<StoryBubble side=\"left\" speaker=\"角色名\" text=\"……\" />",
+   "component": "StoryBubble",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-story-bubble",
+   "tokens": [
+    "--g-border-bubble",
+    "--g-border-bubble-2"
+   ],
+   "todo": [
+    "气泡底图为切图（Common_Bg_Bubble 52×28 / 272×102），已用深底 + 蓝描边近似"
+   ]
+  },
+  {
+   "id": "reward",
+   "name": "恭喜获得-窄屏",
+   "enName": "RewardDialog",
+   "module": "overlays",
+   "status": "partial",
+   "summary": "恭喜获得-窄屏 1280×720：标题「恭喜」（38px 粗体）、奖励展示、「共获得 N 个奖励」24px、按钮；分一个按钮 / 点击空白处继续，1 个 / 10 个奖励。",
+   "figmaSetIds": [
+    "1:4107"
+   ],
+   "figmaNodeId": "1-4107",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-4107",
+   "size": {
+    "w": 1280,
+    "h": 720
+   },
+   "variants": [
+    {
+     "id": "1:4243",
+     "name": "按钮数量和点击空白处继续=一个按钮, 奖励数量=1个奖励"
+    },
+    {
+     "id": "1:4250",
+     "name": "按钮数量和点击空白处继续=点击空白处继续, 奖励数量=1个奖励"
+    },
+    {
+     "id": "1:4108",
+     "name": "按钮数量和点击空白处继续=一个按钮, 奖励数量=10个奖励"
+    }
+   ],
+   "variantProps": {
+    "按钮数量和点击空白处继续": [
+     "一个按钮",
+     "点击空白处继续"
+    ],
+    "奖励数量": [
+     "1个奖励",
+     "10个奖励"
+    ]
+   },
+   "import": "import { RewardDialog } from \"@/components/game-ui\";",
+   "usage": "<RewardDialog count={1} continueOnClick />",
+   "component": "RewardDialog",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-reward",
+   "tokens": [
+    "--g-font-display-38",
+    "--g-font-body-24"
+   ],
+   "todo": [
+    "背景与奖励展示区为切图 / 美术资源，未还原",
+    "标题「恭喜」的颜色与描边效果未被导出"
+   ]
+  },
+  {
+   "id": "reward-item",
+   "name": "恭喜获得奖励",
+   "enName": "RewardItem",
+   "module": "overlays",
+   "status": "placeholder",
+   "summary": "恭喜获得奖励展示单元（英雄 3 等）。",
+   "figmaSetIds": [
+    "1:3943"
+   ],
+   "figmaNodeId": "1-3943",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-3943",
+   "size": {
+    "w": null,
+    "h": null
+   },
+   "variants": [
+    {
+     "id": "1:3992",
+     "name": "Property 1=英雄3, Property 2=默认"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "英雄3"
+    ],
+    "Property 2": [
+     "默认"
+    ]
+   },
+   "import": "import { RewardItem } from \"@/components/game-ui\";",
+   "usage": "<RewardItem />",
+   "component": "RewardItem",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-reward-item",
+   "tokens": [],
+   "todo": [
+    "为美术资源，需要提供素材"
+   ]
+  },
+  {
+   "id": "title-button",
+   "name": "标题-按钮",
+   "enName": "TitleButton",
+   "module": "overlays",
+   "status": "partial",
+   "summary": "标题右侧小按钮 46×26（如「设置」）：图标 24×24 + 气泡 40×28（圆角 15），可显示黄点。",
+   "figmaSetIds": [
+    "1:5399"
+   ],
+   "figmaNodeId": "1-5399",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-5399",
+   "size": {
+    "w": 46,
+    "h": 26
+   },
+   "variants": [
+    {
+     "id": "1:5443",
+     "name": "Property 1=设置"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "设置"
+    ]
+   },
+   "import": "import { TitleButton } from \"@/components/game-ui\";",
+   "usage": "<TitleButton icon={<Settings />} label=\"设置\" showDot />",
+   "component": "TitleButton",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-title-button",
+   "tokens": [],
+   "todo": [
+    "气泡 40×28 的底色与文字样式未被导出，图标为切图"
+   ]
+  },
+  {
+   "id": "screen-layout",
+   "name": "界面布局",
+   "enName": "ScreenLayout",
+   "module": "templates",
+   "status": "done",
+   "summary": "界面布局尺寸：窄屏 1280×720、宽屏 1560×720；通用背景画板 1660×1024，窄屏下居中溢出裁切（偏移 -211,-152）。",
+   "figmaSetIds": [
+    "1:63"
+   ],
+   "figmaNodeId": "1-63",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-63",
+   "size": {
+    "w": 1280,
+    "h": 720
+   },
+   "variants": [
+    {
+     "id": "1:64",
+     "name": "界面布局的4种尺寸=1280*720"
+    },
+    {
+     "id": "1:67",
+     "name": "界面布局的4种尺寸=1560*720"
+    }
+   ],
+   "variantProps": {
+    "界面布局的4种尺寸": [
+     "1280*720",
+     "1560*720"
+    ]
+   },
+   "import": "import { Screen } from \"@/components/game-ui\";",
+   "usage": "<Screen width={1280} height={720}>…</Screen>",
+   "component": "Screen",
+   "source": "src/components/game-ui/overlays.tsx",
+   "cssClass": ".g-screen",
+   "tokens": [],
+   "todo": [
+    "另有「界面布局的 4 种尺寸」说法，目前只导出 2 种，其余 2 种需你补充"
+   ]
+  },
+  {
+   "id": "base-layout",
+   "name": "基础布局",
+   "enName": "BaseLayout",
+   "module": "templates",
+   "status": "placeholder",
+   "summary": "基础布局 1278×720：窄屏 + 通用背景。",
+   "figmaSetIds": [
+    "1:394"
+   ],
+   "figmaNodeId": "1-394",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-394",
+   "size": {
+    "w": 1278,
+    "h": 720
+   },
+   "variants": [
+    {
+     "id": "1:420",
+     "name": "Property 1=窄屏, Property 2=通用背景"
+    }
+   ],
+   "variantProps": {
+    "Property 1": [
+     "窄屏"
+    ],
+    "Property 2": [
+     "通用背景"
+    ]
+   },
+   "import": "import { BaseLayout } from \"@/components/game-ui\";",
+   "usage": "<BaseLayout />",
+   "component": "BaseLayout",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-base-layout",
+   "tokens": [],
+   "todo": [
+    "通用背景为整图切图，需要提供素材"
+   ]
+  },
+  {
+   "id": "baseplate",
+   "name": "BasePlate",
+   "enName": "BasePlate",
+   "module": "templates",
+   "status": "placeholder",
+   "summary": "CMP-BASEPLATE 基础底板：通用弹窗的底板组件。",
+   "figmaSetIds": [
+    "1:1443"
+   ],
+   "figmaNodeId": "1-1443",
+   "figmaUrl": "https://www.figma.com/design/oPQq3Y9yvnggsbfOHPGpur/%E4%BA%A4%E4%BA%92%E7%BB%84%E4%BB%B6?node-id=1-1443",
+   "size": {
+    "w": 786,
+    "h": 403
+   },
+   "variants": [],
+   "variantProps": {},
+   "import": "import { BasePlate } from \"@/components/game-ui\";",
+   "usage": "<BasePlate />",
+   "component": "BasePlate",
+   "source": "src/components/game-ui/placeholders.tsx",
+   "cssClass": ".g-baseplate",
+   "tokens": [],
+   "todo": [
+    "底板的边框、底纹、角标均为切图，需要提供素材"
+   ]
+  }
+ ]
+}
